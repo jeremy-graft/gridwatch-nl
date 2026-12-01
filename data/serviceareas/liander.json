@@ -1,9 +1,9 @@
 {
   "Amstelveen": {
-    "bboxBottom": 52.24201349017287,
-    "bboxLeft": 4.8297659302081914,
-    "bboxRight": 4.95524052492509,
-    "bboxTop": 52.324551535925835,
+    "bboxBottom": 52.24201349017285,
+    "bboxLeft": 4.829765930208191,
+    "bboxRight": 4.955240524925091,
+    "bboxTop": 52.32455153592582,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "63 MW",
     "existingTransportCapacityWithdrawal": "56 MW",
@@ -463,10 +463,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "Amstelveen Bolwerk 10-1i + 10-2i": {
-    "bboxBottom": 52.275498072956694,
+    "bboxBottom": 52.27549807295667,
     "bboxLeft": 4.738437856230027,
     "bboxRight": 4.875115592674595,
-    "bboxTop": 52.35165533074148,
+    "bboxTop": 52.35165533074144,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -896,9 +896,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "Bijlmer Noord 10kV totaal": {
-    "bboxBottom": 52.30424117281447,
-    "bboxLeft": 4.913609371609399,
-    "bboxRight": 4.972444242416685,
+    "bboxBottom": 52.30424117281444,
+    "bboxLeft": 4.9136093716093985,
+    "bboxRight": 4.972444242416686,
     "bboxTop": 52.32908907086567,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "62 MW",
@@ -1359,7 +1359,7 @@
     "yearSolvedWithdrawal": "2029"
   },
   "Emmeloord inst. 2+3": {
-    "bboxBottom": 52.6729648905011,
+    "bboxBottom": 52.67296489050105,
     "bboxLeft": 5.594699151676935,
     "bboxRight": 5.836893008791658,
     "bboxTop": 52.767611032182224,
@@ -1432,10 +1432,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "Hilversum Noorderbegraafplaats 10 kV 1 + 2": {
-    "bboxBottom": 52.215670479833925,
-    "bboxLeft": 5.156112936928258,
-    "bboxRight": 5.270296265767377,
-    "bboxTop": 52.2714811395868,
+    "bboxBottom": 52.2156704798339,
+    "bboxLeft": 5.156112936928259,
+    "bboxRight": 5.270296265767376,
+    "bboxTop": 52.271481139586776,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "40 MW",
     "existingTransportCapacityWithdrawal": "40 MW",
@@ -1865,10 +1865,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "Lemmer 10kV": {
-    "bboxBottom": 52.79572673377781,
+    "bboxBottom": 52.79572673377779,
     "bboxLeft": 5.37927656950321,
     "bboxRight": 5.886898320046337,
-    "bboxTop": 52.97360825210853,
+    "bboxTop": 52.97360825210851,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
     "existingTransportCapacityWithdrawal": "36 MW",
@@ -1998,8 +1998,8 @@
     "yearSolvedWithdrawal": "2033"
   },
   "Medemblik Transformator 1": {
-    "bboxBottom": 52.768123710465495,
-    "bboxLeft": 4.987909970295883,
+    "bboxBottom": 52.768123710465474,
+    "bboxLeft": 4.987909970295882,
     "bboxRight": 5.11393620575401,
     "bboxTop": 52.862539223691456,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -2506,9 +2506,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS 'S-GRAVELAND 10-1i": {
-    "bboxBottom": 52.21504980967522,
+    "bboxBottom": 52.21504980967521,
     "bboxLeft": 5.021501081402816,
-    "bboxRight": 5.457408326435436,
+    "bboxRight": 5.457408326435437,
     "bboxTop": 52.54608612934587,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
@@ -2955,9 +2955,9 @@
   },
   "OS AALSMEER BLOEMENVEILING 10-1i": {
     "bboxBottom": 52.21324381815567,
-    "bboxLeft": 4.722896598410054,
+    "bboxLeft": 4.7228965984100535,
     "bboxRight": 4.831131509199228,
-    "bboxTop": 52.28945244392353,
+    "bboxTop": 52.289452443923494,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
     "existingTransportCapacityWithdrawal": "36 MW",
@@ -3420,7 +3420,7 @@
     "bboxBottom": 52.217261013863556,
     "bboxLeft": 4.73363644054972,
     "bboxRight": 4.792692429039473,
-    "bboxTop": 52.28715554557638,
+    "bboxTop": 52.287155545576375,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
     "existingTransportCapacityWithdrawal": "36 MW",
@@ -3850,10 +3850,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ALKMAAR 10-1i": {
-    "bboxBottom": 52.60182054191539,
+    "bboxBottom": 52.60182054191536,
     "bboxLeft": 4.6578671040816815,
-    "bboxRight": 4.7653578979460045,
-    "bboxTop": 52.70305106745893,
+    "bboxRight": 4.765357897946004,
+    "bboxTop": 52.7030510674589,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "40 MW",
     "existingTransportCapacityWithdrawal": "40 MW",
@@ -4388,10 +4388,10 @@
     "yearSolvedWithdrawal": "2035"
   },
   "OS ALMERE 10-1i": {
-    "bboxBottom": 52.31419091622665,
-    "bboxLeft": 5.166863386557658,
+    "bboxBottom": 52.314190916226615,
+    "bboxLeft": 5.166863386557659,
     "bboxRight": 5.337554903199522,
-    "bboxTop": 52.40239665086696,
+    "bboxTop": 52.40239665086692,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "104 MW",
     "existingTransportCapacityWithdrawal": "59 MW",
@@ -4837,7 +4837,7 @@
   },
   "OS ALPHEN CENTRUM 10-1i": {
     "bboxBottom": 52.08374880482738,
-    "bboxLeft": 4.619079105301656,
+    "bboxLeft": 4.6190791053016556,
     "bboxRight": 4.753130163934347,
     "bboxTop": 52.15759049357243,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -4855,7 +4855,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS ALPHEN CENTRUM 10-1i",
-        "projectPhase": "inProgress",
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "4",
         "scheduleDescription": "Eerste inschatting",
@@ -5044,7 +5044,7 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS ALPHEN CENTRUM 10-2i": {
-    "bboxBottom": 52.108090490886816,
+    "bboxBottom": 52.10809049088676,
     "bboxLeft": 4.626364023917201,
     "bboxRight": 4.758709639731744,
     "bboxTop": 52.19609225541876,
@@ -5252,10 +5252,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS ALPHEN WEST 10-1i": {
-    "bboxBottom": 52.06146108870451,
+    "bboxBottom": 52.061461088704505,
     "bboxLeft": 4.535729525869086,
     "bboxRight": 4.710966839669477,
-    "bboxTop": 52.18010316072974,
+    "bboxTop": 52.18010316072971,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "49 MW",
     "existingTransportCapacityWithdrawal": "42 MW",
@@ -5460,9 +5460,9 @@
     "yearSolvedWithdrawal": "2027"
   },
   "OS ANNA PAULOWNA 10-2i": {
-    "bboxBottom": 52.792368543285924,
-    "bboxLeft": 4.675987263500519,
-    "bboxRight": 4.881504890001753,
+    "bboxBottom": 52.792368543285896,
+    "bboxLeft": 4.6759872635005175,
+    "bboxRight": 4.881504890001752,
     "bboxTop": 52.92201472292005,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
@@ -5983,10 +5983,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS APELDOORN 10-1i": {
-    "bboxBottom": 52.172691234958,
+    "bboxBottom": 52.17269123495795,
     "bboxLeft": 5.835466072075701,
-    "bboxRight": 5.994974174642686,
-    "bboxTop": 52.25079136560604,
+    "bboxRight": 5.994974174642687,
+    "bboxTop": 52.25079136560601,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "86 MW",
     "existingTransportCapacityWithdrawal": "57 MW",
@@ -6416,10 +6416,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS APELDOORN 10-2i": {
-    "bboxBottom": 52.07205160203785,
-    "bboxLeft": 5.823295611895576,
+    "bboxBottom": 52.072051602037796,
+    "bboxLeft": 5.823295611895575,
     "bboxRight": 6.033250249842169,
-    "bboxTop": 52.220134769731295,
+    "bboxTop": 52.220134769731274,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "92 MW",
     "existingTransportCapacityWithdrawal": "64 MW",
@@ -6864,10 +6864,10 @@
     "yearSolvedWithdrawal": "2036"
   },
   "OS ARNHEM 10-1i": {
-    "bboxBottom": 51.94895822381799,
+    "bboxBottom": 51.948958223817954,
     "bboxLeft": 5.85660007248751,
     "bboxRight": 6.14653880769801,
-    "bboxTop": 52.00771473408853,
+    "bboxTop": 52.0077147340885,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "144 MW",
     "existingTransportCapacityWithdrawal": "72 MW",
@@ -7312,10 +7312,10 @@
     "yearSolvedWithdrawal": "2035"
   },
   "OS BASISWEG 10-1i": {
-    "bboxBottom": 52.36858761680179,
-    "bboxLeft": 4.738777886313532,
-    "bboxRight": 4.864956392694095,
-    "bboxTop": 52.41527862086732,
+    "bboxBottom": 52.36858761680177,
+    "bboxLeft": 4.738777886313531,
+    "bboxRight": 4.864956392694094,
+    "bboxTop": 52.41527862086727,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "74 MW",
     "existingTransportCapacityWithdrawal": "66 MW",
@@ -7760,10 +7760,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS BASISWEG 10-2i": {
-    "bboxBottom": 52.38487755412459,
+    "bboxBottom": 52.38487755412454,
     "bboxLeft": 4.819258509587134,
     "bboxRight": 4.847317669038945,
-    "bboxTop": 52.38914999638651,
+    "bboxTop": 52.389149996386514,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "41 MW",
     "existingTransportCapacityWithdrawal": "33 MW",
@@ -8208,10 +8208,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS BERGUM CENTRALE 10-1i": {
-    "bboxBottom": 53.13795010332753,
-    "bboxLeft": 5.89284723602432,
+    "bboxBottom": 53.13795010332749,
+    "bboxLeft": 5.892847236024322,
     "bboxRight": 6.224630709653135,
-    "bboxTop": 53.26144597930926,
+    "bboxTop": 53.26144597930925,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "45 MW",
     "existingTransportCapacityWithdrawal": "45 MW",
@@ -8311,10 +8311,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS BERGUM CENTRALE 10-2i": {
-    "bboxBottom": 53.16418100553748,
-    "bboxLeft": 5.931194509568455,
-    "bboxRight": 6.286901048804506,
-    "bboxTop": 53.357294888547045,
+    "bboxBottom": 53.16418100553746,
+    "bboxLeft": 5.9311945095684555,
+    "bboxRight": 6.286901048804505,
+    "bboxTop": 53.357294888547,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "17 MW",
     "existingTransportCapacityWithdrawal": "17 MW",
@@ -8429,10 +8429,10 @@
     "yearSolvedWithdrawal": "2028"
   },
   "OS BERGUM KOUMARWEI 20-1i": {
-    "bboxBottom": 53.238035246533784,
+    "bboxBottom": 53.23803524653376,
     "bboxLeft": 6.146927344350857,
     "bboxRight": 6.20427360246631,
-    "bboxTop": 53.284783780727025,
+    "bboxTop": 53.28478378072703,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -8532,8 +8532,8 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS BEVERWIJK 50-1i": {
-    "bboxBottom": 52.461886655286506,
-    "bboxLeft": 4.641111362449852,
+    "bboxBottom": 52.461886655286484,
+    "bboxLeft": 4.64111136244985,
     "bboxRight": 4.70767324536048,
     "bboxTop": 52.51444075253228,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -9055,10 +9055,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS BIJLMER NOORD 20-4i": {
-    "bboxBottom": 52.300198538604164,
-    "bboxLeft": 4.9164958737331865,
+    "bboxBottom": 52.30019853860411,
+    "bboxLeft": 4.916495873733187,
     "bboxRight": 4.96053154008523,
-    "bboxTop": 52.339638750013954,
+    "bboxTop": 52.339638750013926,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "145 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -9503,10 +9503,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS BIJLMER ZUID 10-1i": {
-    "bboxBottom": 52.273896386111666,
+    "bboxBottom": 52.273896386111645,
     "bboxLeft": 4.917711244038462,
-    "bboxRight": 5.0079519445915075,
-    "bboxTop": 52.317134601879836,
+    "bboxRight": 5.007951944591508,
+    "bboxTop": 52.317134601879786,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "112 MW",
     "existingTransportCapacityWithdrawal": "100 MW",
@@ -10369,7 +10369,7 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS BORCULO 20-3i": {
-    "bboxBottom": 52.00895300044385,
+    "bboxBottom": 52.008953000443796,
     "bboxLeft": 6.400538849296355,
     "bboxRight": 6.696867691090385,
     "bboxTop": 52.19911688783751,
@@ -10817,8 +10817,8 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS CRAILO 10-1i": {
-    "bboxBottom": 52.23386587469925,
-    "bboxLeft": 5.165435387525038,
+    "bboxBottom": 52.23386587469923,
+    "bboxLeft": 5.165435387525037,
     "bboxRight": 5.244949619601779,
     "bboxTop": 52.29112032319767,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -11266,9 +11266,9 @@
   },
   "OS CULEMBORG 10-1i": {
     "bboxBottom": 51.855317609878234,
-    "bboxLeft": 5.116985546483253,
+    "bboxLeft": 5.116985546483251,
     "bboxRight": 5.375484413372496,
-    "bboxTop": 51.97875747724224,
+    "bboxTop": 51.97875747724225,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "66 MW",
     "existingTransportCapacityWithdrawal": "49 MW",
@@ -11746,7 +11746,7 @@
     "bboxBottom": 51.896411967929666,
     "bboxLeft": 5.231880116203969,
     "bboxRight": 5.396714187986421,
-    "bboxTop": 51.966394837768696,
+    "bboxTop": 51.96639483776867,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
     "existingTransportCapacityWithdrawal": "18 MW",
@@ -12191,10 +12191,10 @@
     "yearSolvedWithdrawal": "2035"
   },
   "OS CULEMBORG 10-9i": {
-    "bboxBottom": 51.886638946104064,
+    "bboxBottom": 51.88663894610402,
     "bboxLeft": 5.17158107066519,
-    "bboxRight": 5.42560750452351,
-    "bboxTop": 51.96744832552891,
+    "bboxRight": 5.425607504523511,
+    "bboxTop": 51.967448325528885,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "23 MW",
     "existingTransportCapacityWithdrawal": "12 MW",
@@ -12639,10 +12639,10 @@
     "yearSolvedWithdrawal": "2035"
   },
   "OS DALE 10-1i": {
-    "bboxBottom": 51.88177775955427,
+    "bboxBottom": 51.88177775955421,
     "bboxLeft": 6.416570383029647,
     "bboxRight": 6.683443959823038,
-    "bboxTop": 52.03043045329816,
+    "bboxTop": 52.030430453298166,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "76 MW",
     "existingTransportCapacityWithdrawal": "57 MW",
@@ -13087,10 +13087,10 @@
     "yearSolvedWithdrawal": "2033"
   },
   "OS DE VAART 10-1i": {
-    "bboxBottom": 52.35589152391197,
+    "bboxBottom": 52.35589152391195,
     "bboxLeft": 5.12266587930594,
     "bboxRight": 5.305549274686524,
-    "bboxTop": 52.43542548079356,
+    "bboxTop": 52.43542548079353,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "116 MW",
     "existingTransportCapacityWithdrawal": "69 MW",
@@ -13535,10 +13535,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS DE VAART 10-3i": {
-    "bboxBottom": 52.39213067807187,
+    "bboxBottom": 52.39213067807185,
     "bboxLeft": 5.230882274203988,
     "bboxRight": 5.341147997067776,
-    "bboxTop": 52.42680607330562,
+    "bboxTop": 52.42680607330559,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "92 MW",
     "existingTransportCapacityWithdrawal": "57 MW",
@@ -13986,7 +13986,7 @@
     "bboxBottom": 52.641314226271064,
     "bboxLeft": 4.681650729344389,
     "bboxRight": 5.050457512368397,
-    "bboxTop": 52.80598856435785,
+    "bboxTop": 52.80598856435782,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "132 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -14506,9 +14506,9 @@
     "yearSolvedWithdrawal": "2026"
   },
   "OS DEN HELDER DE SCHOOTEN 10-2i": {
-    "bboxBottom": 52.8787626869325,
-    "bboxLeft": 4.713373481051108,
-    "bboxRight": 4.873673581915541,
+    "bboxBottom": 52.878762686932504,
+    "bboxLeft": 4.713373481051107,
+    "bboxRight": 4.873673581915542,
     "bboxTop": 52.96538332672962,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "89 MW",
@@ -15030,9 +15030,9 @@
   },
   "OS DEN HELDER VOGELWIJK 10-1i": {
     "bboxBottom": 52.93325754856979,
-    "bboxLeft": 4.718319794181613,
-    "bboxRight": 4.803420611357485,
-    "bboxTop": 52.96460440881358,
+    "bboxLeft": 4.718319794181612,
+    "bboxRight": 4.803420611357484,
+    "bboxTop": 52.96460440881355,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "20 MW",
     "existingTransportCapacityWithdrawal": "20 MW",
@@ -15552,10 +15552,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS DODEWAARD 10-1i": {
-    "bboxBottom": 51.8954376192586,
+    "bboxBottom": 51.89543761925858,
     "bboxLeft": 5.469739834144218,
     "bboxRight": 5.728178536870203,
-    "bboxTop": 51.97183653736816,
+    "bboxTop": 51.97183653736813,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "96 MW",
     "existingTransportCapacityWithdrawal": "48 MW",
@@ -16002,7 +16002,7 @@
   "OS DODEWAARD 10-3i": {
     "bboxBottom": 51.88980290319556,
     "bboxLeft": 5.652340175680795,
-    "bboxRight": 5.795420276846369,
+    "bboxRight": 5.795420276846368,
     "bboxTop": 51.96495458688601,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "96 MW",
@@ -17329,9 +17329,9 @@
     "yearSolvedWithdrawal": "2026"
   },
   "OS DOETINCHEM 150kV TenneT": {
-    "bboxBottom": 51.86762620408194,
-    "bboxLeft": 6.038915917061626,
-    "bboxRight": 6.42571258091432,
+    "bboxBottom": 51.86762620408191,
+    "bboxLeft": 6.038915917061625,
+    "bboxRight": 6.425712580914322,
     "bboxTop": 52.09788130178148,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
@@ -18210,10 +18210,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS DOETINCHEM 20-7i": {
-    "bboxBottom": 52.00155412402091,
-    "bboxLeft": 6.208773543826974,
-    "bboxRight": 6.414099712890742,
-    "bboxTop": 52.107568581629245,
+    "bboxBottom": 52.001554124020885,
+    "bboxLeft": 6.208773543826975,
+    "bboxRight": 6.414099712890743,
+    "bboxTop": 52.10756858162926,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -18643,10 +18643,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS DOKKUM 10-1i": {
-    "bboxBottom": 53.3109403797526,
+    "bboxBottom": 53.310940379752566,
     "bboxLeft": 5.757174175494063,
-    "bboxRight": 6.392576540930964,
-    "bboxTop": 53.517355017722,
+    "bboxRight": 6.392576540930965,
+    "bboxTop": 53.51735501772197,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "22 MW",
     "existingTransportCapacityWithdrawal": "22 MW",
@@ -18662,7 +18662,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS DOKKUM 10-1i",
-        "projectPhase": "inProgress",
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "3",
         "scheduleDescription": "Eerste inschatting",
@@ -18761,10 +18761,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS DOKKUM 20kV 20-1i": {
-    "bboxBottom": 53.224147894439355,
+    "bboxBottom": 53.22414789443933,
     "bboxLeft": 5.613529747010745,
     "bboxRight": 6.1632510604887845,
-    "bboxTop": 53.471479902502075,
+    "bboxTop": 53.4714799025021,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "55 MW",
     "existingTransportCapacityWithdrawal": "55 MW",
@@ -18879,10 +18879,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS DRACHTEN 10-1i": {
-    "bboxBottom": 53.01521076420037,
+    "bboxBottom": 53.01521076420033,
     "bboxLeft": 5.902337520005958,
     "bboxRight": 6.238716996969217,
-    "bboxTop": 53.15675600209238,
+    "bboxTop": 53.15675600209235,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "90 MW",
     "existingTransportCapacityWithdrawal": "45 MW",
@@ -18998,8 +18998,8 @@
   },
   "OS DRACHTEN 10-2i": {
     "bboxBottom": 53.061940278039316,
-    "bboxLeft": 6.008772178474943,
-    "bboxRight": 6.152902005873126,
+    "bboxLeft": 6.008772178474944,
+    "bboxRight": 6.152902005873125,
     "bboxTop": 53.13058030991892,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "50 MW",
@@ -19115,9 +19115,9 @@
     "yearSolvedWithdrawal": "2034"
   },
   "OS DRONTEN 10-1i": {
-    "bboxBottom": 52.3080391154323,
+    "bboxBottom": 52.30803911543227,
     "bboxLeft": 4.963563031347959,
-    "bboxRight": 5.857961681679322,
+    "bboxRight": 5.857961681679321,
     "bboxTop": 52.614459458552176,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "117 MW",
@@ -19548,10 +19548,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS DRONTEN 20KV 20-2i": {
-    "bboxBottom": 52.37033909405362,
-    "bboxLeft": 5.523502209419916,
-    "bboxRight": 5.855099418446823,
-    "bboxTop": 52.55019765846442,
+    "bboxBottom": 52.37033909405359,
+    "bboxLeft": 5.523502209419917,
+    "bboxRight": 5.855099418446824,
+    "bboxTop": 52.55019765846439,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -19981,10 +19981,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS DRUTEN 10-1i": {
-    "bboxBottom": 51.792449658859326,
-    "bboxLeft": 5.472216985775347,
+    "bboxBottom": 51.792449658859304,
+    "bboxLeft": 5.472216985775346,
     "bboxRight": 5.721895029739526,
-    "bboxTop": 51.90180355753512,
+    "bboxTop": 51.90180355753509,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
     "existingTransportCapacityWithdrawal": "44 MW",
@@ -20430,9 +20430,9 @@
   },
   "OS DUKENBURG 10-1i": {
     "bboxBottom": 51.79513686854864,
-    "bboxLeft": 5.807136815682313,
-    "bboxRight": 5.880168836445158,
-    "bboxTop": 51.85032044560159,
+    "bboxLeft": 5.807136815682312,
+    "bboxRight": 5.88016883644516,
+    "bboxTop": 51.850320445601575,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "54 MW",
     "existingTransportCapacityWithdrawal": "36 MW",
@@ -20877,10 +20877,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS EDAM 10-1i": {
-    "bboxBottom": 52.454482390274215,
+    "bboxBottom": 52.45448239027419,
     "bboxLeft": 4.917566962255573,
     "bboxRight": 5.0830656371577225,
-    "bboxTop": 52.608280462682885,
+    "bboxTop": 52.60828046268286,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "30 MW",
     "existingTransportCapacityWithdrawal": "20 MW",
@@ -21400,8 +21400,8 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS EDAM 10-2i": {
-    "bboxBottom": 52.41512927254889,
-    "bboxLeft": 4.959617835025468,
+    "bboxBottom": 52.41512927254887,
+    "bboxLeft": 4.959617835025467,
     "bboxRight": 5.139381651264863,
     "bboxTop": 52.628590109213164,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -21923,7 +21923,7 @@
     "yearSolvedWithdrawal": "2026"
   },
   "OS EDE 10-1i": {
-    "bboxBottom": 52.019499487290005,
+    "bboxBottom": 52.01949948728998,
     "bboxLeft": 5.015025095831887,
     "bboxRight": 5.696652028743759,
     "bboxTop": 52.35140620356432,
@@ -22357,9 +22357,9 @@
   },
   "OS EDE 10-2i": {
     "bboxBottom": 52.00106742381514,
-    "bboxLeft": 5.549879338705321,
+    "bboxLeft": 5.5498793387053205,
     "bboxRight": 5.870878599322371,
-    "bboxTop": 52.16871515757936,
+    "bboxTop": 52.168715157579335,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "91 MW",
     "existingTransportCapacityWithdrawal": "69 MW",
@@ -22789,10 +22789,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS EERBEEK 10-1i + 10-2i": {
-    "bboxBottom": 52.0196859595536,
-    "bboxLeft": 5.833050188505317,
-    "bboxRight": 6.2183805840966695,
-    "bboxTop": 52.180693618911505,
+    "bboxBottom": 52.01968595955358,
+    "bboxLeft": 5.833050188505318,
+    "bboxRight": 6.218380584096671,
+    "bboxTop": 52.18069361891149,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "104 MW",
     "existingTransportCapacityWithdrawal": "69 MW",
@@ -23222,9 +23222,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS EIBERGEN 10-3i": {
-    "bboxBottom": 52.0558494968506,
+    "bboxBottom": 52.05584949685057,
     "bboxLeft": 4.899093771591141,
-    "bboxRight": 6.768888045887078,
+    "bboxRight": 6.768888045887079,
     "bboxTop": 52.3640699438834,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "55 MW",
@@ -23295,10 +23295,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ELST 10-1i": {
-    "bboxBottom": 51.851313126006495,
-    "bboxLeft": 5.70634530100602,
+    "bboxBottom": 51.851313126006474,
+    "bboxLeft": 5.706345301006021,
     "bboxRight": 5.89575690643384,
-    "bboxTop": 51.9736486702748,
+    "bboxTop": 51.97364867027478,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "104 MW",
     "existingTransportCapacityWithdrawal": "69 MW",
@@ -23728,10 +23728,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ELST 10-2i": {
-    "bboxBottom": 51.922319733170575,
-    "bboxLeft": 5.85133452233905,
-    "bboxRight": 5.922350773763407,
-    "bboxTop": 51.969836000625165,
+    "bboxBottom": 51.922319733170546,
+    "bboxLeft": 5.851334522339051,
+    "bboxRight": 5.922350773763409,
+    "bboxTop": 51.969836000625136,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "80 MW",
     "existingTransportCapacityWithdrawal": "46 MW",
@@ -24163,8 +24163,8 @@
   "OS EMMELOORD 10-1i": {
     "bboxBottom": 52.61074430391646,
     "bboxLeft": 5.591471922281916,
-    "bboxRight": 5.856787749521779,
-    "bboxTop": 52.74800055411405,
+    "bboxRight": 5.85678774952178,
+    "bboxTop": 52.74800055411403,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "73 MW",
     "existingTransportCapacityWithdrawal": "46 MW",
@@ -24249,10 +24249,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS EMMELOORD 20-5i": {
-    "bboxBottom": 52.61486916754479,
-    "bboxLeft": 5.598748226080141,
+    "bboxBottom": 52.61486916754475,
+    "bboxLeft": 5.59874822608014,
     "bboxRight": 5.919110068758811,
-    "bboxTop": 52.70920878795803,
+    "bboxTop": 52.709208787958005,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "145 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -24339,8 +24339,8 @@
   "OS ENKHUIZEN 10-1i": {
     "bboxBottom": 52.523590498016894,
     "bboxLeft": 5.179043642758618,
-    "bboxRight": 5.435955084351746,
-    "bboxTop": 52.74701615822551,
+    "bboxRight": 5.435955084351747,
+    "bboxTop": 52.7470161582255,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "73 MW",
     "existingTransportCapacityWithdrawal": "36 MW",
@@ -24875,10 +24875,10 @@
     "yearSolvedWithdrawal": "2034"
   },
   "OS ENKHUIZEN 10-2i": {
-    "bboxBottom": 52.69549086206495,
+    "bboxBottom": 52.69549086206492,
     "bboxLeft": 5.2294142287343455,
-    "bboxRight": 5.307770445741997,
-    "bboxTop": 52.726942651629656,
+    "bboxRight": 5.307770445741998,
+    "bboxTop": 52.72694265162963,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "73 MW",
     "existingTransportCapacityWithdrawal": "36 MW",
@@ -25383,10 +25383,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS FRANKENENG 10-1i": {
-    "bboxBottom": 52.000809364811175,
-    "bboxLeft": 5.573469922496347,
+    "bboxBottom": 52.00080936481115,
+    "bboxLeft": 5.573469922496348,
     "bboxRight": 5.6524116812488545,
-    "bboxTop": 52.04470860870384,
+    "bboxTop": 52.04470860870381,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "29 MW",
     "existingTransportCapacityWithdrawal": "29 MW",
@@ -25831,10 +25831,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS FREDERIKSPLEIN 10-1i": {
-    "bboxBottom": 52.34796460300547,
-    "bboxLeft": 4.879986917498547,
-    "bboxRight": 4.905488209549085,
-    "bboxTop": 52.3716697824649,
+    "bboxBottom": 52.34796460300542,
+    "bboxLeft": 4.879986917498546,
+    "bboxRight": 4.905488209549084,
+    "bboxTop": 52.371669782464856,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "77 MW",
     "existingTransportCapacityWithdrawal": "57 MW",
@@ -26382,10 +26382,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS GORREDIJK 20-2i": {
-    "bboxBottom": 52.907399275668325,
-    "bboxLeft": 5.97390588181428,
-    "bboxRight": 6.205275338393521,
-    "bboxTop": 53.05605356641239,
+    "bboxBottom": 52.90739927566829,
+    "bboxLeft": 5.9739058818142805,
+    "bboxRight": 6.2052753383935215,
+    "bboxTop": 53.056053566412366,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "182 MW",
     "existingTransportCapacityWithdrawal": "91 MW",
@@ -26500,10 +26500,10 @@
     "yearSolvedWithdrawal": "2027"
   },
   "OS HAARLEMMERMEER 10-1i": {
-    "bboxBottom": 52.26708196498086,
-    "bboxLeft": 4.514019315874706,
-    "bboxRight": 4.711360113893546,
-    "bboxTop": 52.35336280425556,
+    "bboxBottom": 52.26708196498083,
+    "bboxLeft": 4.514019315874705,
+    "bboxRight": 4.711360113893545,
+    "bboxTop": 52.35336280425552,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "53 MW",
     "existingTransportCapacityWithdrawal": "47 MW",
@@ -26950,8 +26950,8 @@
   "OS HAARLEMMERMEER 20-2i": {
     "bboxBottom": 52.256602391712505,
     "bboxLeft": 4.688820908621623,
-    "bboxRight": 4.772782879547248,
-    "bboxTop": 52.28566516907006,
+    "bboxRight": 4.772782879547249,
+    "bboxTop": 52.285665169070015,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -27396,10 +27396,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS HARDERWIJK 10-1i": {
-    "bboxBottom": 52.30127381149703,
-    "bboxLeft": 5.577924917063736,
-    "bboxRight": 5.711775960087728,
-    "bboxTop": 52.38357077624034,
+    "bboxBottom": 52.301273811497005,
+    "bboxLeft": 5.577924917063737,
+    "bboxRight": 5.711775960087727,
+    "bboxTop": 52.38357077624028,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "72 MW",
     "existingTransportCapacityWithdrawal": "48 MW",
@@ -27846,8 +27846,8 @@
   "OS HARDERWIJK 10-2i": {
     "bboxBottom": 52.153539297873095,
     "bboxLeft": 5.524644963540035,
-    "bboxRight": 5.880581086650758,
-    "bboxTop": 52.34349406039313,
+    "bboxRight": 5.880581086650757,
+    "bboxTop": 52.343494060393084,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "97 MW",
     "existingTransportCapacityWithdrawal": "73 MW",
@@ -28277,10 +28277,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS HARSELAAR 10-1i": {
-    "bboxBottom": 52.12934830810663,
+    "bboxBottom": 52.12934830810659,
     "bboxLeft": 5.5581910194633455,
     "bboxRight": 5.892898275466123,
-    "bboxTop": 52.26524613987389,
+    "bboxTop": 52.265246139873874,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "70 MW",
     "existingTransportCapacityWithdrawal": "70 MW",
@@ -28710,10 +28710,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS HARSELAAR 20-3i": {
-    "bboxBottom": 52.06965639748653,
+    "bboxBottom": 52.06965639748651,
     "bboxLeft": 5.4243348045047375,
-    "bboxRight": 5.631699847651635,
-    "bboxTop": 52.210004379058454,
+    "bboxRight": 5.6316998476516344,
+    "bboxTop": 52.2100043790584,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "94 MW",
     "existingTransportCapacityWithdrawal": "94 MW",
@@ -29158,10 +29158,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS HATTEM 10-1i": {
-    "bboxBottom": 52.351481767216576,
-    "bboxLeft": 5.924150415321141,
+    "bboxBottom": 52.35148176721655,
+    "bboxLeft": 5.924150415321142,
     "bboxRight": 6.1354257919006745,
-    "bboxTop": 52.52413779491519,
+    "bboxTop": 52.5241377949152,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "89 MW",
     "existingTransportCapacityWithdrawal": "60 MW",
@@ -29606,10 +29606,10 @@
     "yearSolvedWithdrawal": "2028"
   },
   "OS HEERENVEEN 10-1i": {
-    "bboxBottom": 52.925983921419736,
-    "bboxLeft": 5.880978350312531,
-    "bboxRight": 6.054837360666633,
-    "bboxTop": 53.015439594188855,
+    "bboxBottom": 52.92598392141969,
+    "bboxLeft": 5.880978350312533,
+    "bboxRight": 6.054837360666632,
+    "bboxTop": 53.015439594188805,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "83 MW",
     "existingTransportCapacityWithdrawal": "55 MW",
@@ -29712,7 +29712,7 @@
     "bboxBottom": 52.657118573441686,
     "bboxLeft": 4.79967276489751,
     "bboxRight": 4.8736249721879155,
-    "bboxTop": 52.71021168071247,
+    "bboxTop": 52.71021168071245,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -30218,7 +30218,7 @@
   },
   "OS HEILOO 10-1i": {
     "bboxBottom": 52.5357866690873,
-    "bboxLeft": 4.616594956381532,
+    "bboxLeft": 4.616594956381533,
     "bboxRight": 4.761652290991854,
     "bboxTop": 52.64692203140047,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -30741,9 +30741,9 @@
   },
   "OS HEILOO 10-2i": {
     "bboxBottom": 52.530978458355165,
-    "bboxLeft": 4.59830267319716,
+    "bboxLeft": 4.598302673197161,
     "bboxRight": 4.744661312066702,
-    "bboxTop": 52.61639379691559,
+    "bboxTop": 52.61639379691561,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -31248,9 +31248,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS HERBAYUM 10-1i": {
-    "bboxBottom": 53.1137813440772,
+    "bboxBottom": 53.113781344077175,
     "bboxLeft": 5.402803260418419,
-    "bboxRight": 5.620833839020182,
+    "bboxRight": 5.6208338390201815,
     "bboxTop": 53.25214358209185,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "55 MW",
@@ -31368,7 +31368,7 @@
   "OS HERBAYUM 10-2i": {
     "bboxBottom": 53.17519991078068,
     "bboxLeft": 5.405880067224717,
-    "bboxRight": 5.468149774629959,
+    "bboxRight": 5.46814977462996,
     "bboxTop": 53.218946748293135,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "57 MW",
@@ -31484,10 +31484,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS HERBAYUM 20KV 20-1i": {
-    "bboxBottom": 53.06067844167458,
+    "bboxBottom": 53.060678441674554,
     "bboxLeft": 4.845011938649826,
-    "bboxRight": 5.761107977666385,
-    "bboxTop": 53.44423995828983,
+    "bboxRight": 5.761107977666386,
+    "bboxTop": 53.444239958289764,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "65 MW",
     "existingTransportCapacityWithdrawal": "65 MW",
@@ -31602,10 +31602,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS HERBAYUM 20KV 20-2i": {
-    "bboxBottom": 53.082631487307296,
+    "bboxBottom": 53.082631487307324,
     "bboxLeft": 5.379932662929734,
     "bboxRight": 5.546844123944524,
-    "bboxTop": 53.18405276271901,
+    "bboxTop": 53.18405276271903,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "139 MW",
     "existingTransportCapacityWithdrawal": "65 MW",
@@ -31705,10 +31705,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS HILLEGOM 10-1i": {
-    "bboxBottom": 52.26970367899863,
-    "bboxLeft": 4.533616077202909,
-    "bboxRight": 4.611676039331038,
-    "bboxTop": 52.318382361153425,
+    "bboxBottom": 52.26970367899862,
+    "bboxLeft": 4.53361607720291,
+    "bboxRight": 4.611676039331039,
+    "bboxTop": 52.318382361153404,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "23 MW",
     "existingTransportCapacityWithdrawal": "23 MW",
@@ -31928,8 +31928,8 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS HILVERSUM JONKERWEG 10-1i": {
-    "bboxBottom": 52.198029437009396,
-    "bboxLeft": 5.074212715660309,
+    "bboxBottom": 52.19802943700936,
+    "bboxLeft": 5.07421271566031,
     "bboxRight": 5.194958127957314,
     "bboxTop": 52.26248016196956,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -32391,10 +32391,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS HILVERSUM RAAFSTRAAT 10-1i": {
-    "bboxBottom": 52.177832945608316,
-    "bboxLeft": 5.121939002961221,
+    "bboxBottom": 52.177832945608294,
+    "bboxLeft": 5.121939002961222,
     "bboxRight": 5.224871697850849,
-    "bboxTop": 52.24858383250243,
+    "bboxTop": 52.24858383250241,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
     "existingTransportCapacityWithdrawal": "36 MW",
@@ -32855,8 +32855,8 @@
   },
   "OS HOOFDDORP 10-1i": {
     "bboxBottom": 52.251051224809,
-    "bboxLeft": 4.633530985710486,
-    "bboxRight": 4.849069587514479,
+    "bboxLeft": 4.633530985710485,
+    "bboxRight": 4.849069587514478,
     "bboxTop": 52.353657501169,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "34 MW",
@@ -32873,7 +32873,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS HOOFDDORP 10-1i",
-        "projectPhase": "scheduled",
+        "projectPhase": "inProgress",
         "projectUrl": null,
         "quarter": "1",
         "scheduleDescription": "Eerste inschatting",
@@ -33317,7 +33317,7 @@
     "yearSolvedWithdrawal": "2038"
   },
   "OS HOOFDDORP 10-2i": {
-    "bboxBottom": 52.281933068086765,
+    "bboxBottom": 52.281933068086744,
     "bboxLeft": 4.671445878709782,
     "bboxRight": 4.739018237053054,
     "bboxTop": 52.34405365102304,
@@ -33765,10 +33765,10 @@
     "yearSolvedWithdrawal": "2038"
   },
   "OS HOOGTE KADIJK 10-1i": {
-    "bboxBottom": 52.35827716760552,
+    "bboxBottom": 52.358277167605465,
     "bboxLeft": 4.903411500583539,
     "bboxRight": 4.971137780005102,
-    "bboxTop": 52.38003991987597,
+    "bboxTop": 52.38003991987595,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "52 MW",
     "existingTransportCapacityWithdrawal": "52 MW",
@@ -34198,10 +34198,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS HOOGTE KADIJK 10-2i": {
-    "bboxBottom": 52.351267746389254,
-    "bboxLeft": 4.905916653367949,
+    "bboxBottom": 52.35126774638924,
+    "bboxLeft": 4.905916653367948,
     "bboxRight": 4.984092034980612,
-    "bboxTop": 52.38358579109969,
+    "bboxTop": 52.38358579109967,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "28 MW",
     "existingTransportCapacityWithdrawal": "22 MW",
@@ -34631,10 +34631,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS HOORN GELDELOZEWEG 50-1i": {
-    "bboxBottom": 52.60968731001924,
-    "bboxLeft": 4.939820078019532,
+    "bboxBottom": 52.60968731001925,
+    "bboxLeft": 4.939820078019531,
     "bboxRight": 5.124241529091809,
-    "bboxTop": 52.70260529010596,
+    "bboxTop": 52.702605290105964,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -35169,10 +35169,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS HOORN HOLENWEG 10-1i": {
-    "bboxBottom": 52.619879701986775,
+    "bboxBottom": 52.61987970198676,
     "bboxLeft": 5.042399393910984,
     "bboxRight": 5.218944912551174,
-    "bboxTop": 52.68439320692433,
+    "bboxTop": 52.68439320692431,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
     "existingTransportCapacityWithdrawal": "20 MW",
@@ -35692,10 +35692,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS HOORN HOLENWEG 10-2i": {
-    "bboxBottom": 52.64435604983772,
-    "bboxLeft": 5.054396291656485,
-    "bboxRight": 5.118028053866453,
-    "bboxTop": 52.670510088512344,
+    "bboxBottom": 52.6443560498377,
+    "bboxLeft": 5.054396291656486,
+    "bboxRight": 5.118028053866452,
+    "bboxTop": 52.67051008851232,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "40 MW",
     "existingTransportCapacityWithdrawal": "20 MW",
@@ -36217,7 +36217,7 @@
   "OS HUIZEN 10-1i": {
     "bboxBottom": 52.25487217438293,
     "bboxLeft": 5.166099620257466,
-    "bboxRight": 5.317183610008848,
+    "bboxRight": 5.317183610008849,
     "bboxTop": 52.315913546979985,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
@@ -37186,10 +37186,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS IJBURG 20-2i": {
-    "bboxBottom": 52.34285217701096,
+    "bboxBottom": 52.34285217701093,
     "bboxLeft": 4.968912472798489,
-    "bboxRight": 5.024234492485346,
-    "bboxTop": 52.36639484173497,
+    "bboxRight": 5.024234492485344,
+    "bboxTop": 52.36639484173496,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "110 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -37620,9 +37620,9 @@
   },
   "OS IJMUIDEN 50-1i": {
     "bboxBottom": 52.42452610859538,
-    "bboxLeft": 4.532077898550852,
+    "bboxLeft": 4.532077898550851,
     "bboxRight": 4.702318690289532,
-    "bboxTop": 52.46729659931303,
+    "bboxTop": 52.46729659931302,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -38127,9 +38127,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS IJPOLDER 10-4i": {
-    "bboxBottom": 52.39858852436899,
+    "bboxBottom": 52.39858852436894,
     "bboxLeft": 4.764201719825077,
-    "bboxRight": 4.825736600377741,
+    "bboxRight": 4.82573660037774,
     "bboxTop": 52.42849810342334,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "56 MW",
@@ -38575,10 +38575,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS KARPERWEG 10-3i": {
-    "bboxBottom": 52.33192306661198,
+    "bboxBottom": 52.33192306661196,
     "bboxLeft": 4.846071844139911,
-    "bboxRight": 4.892393183370951,
-    "bboxTop": 52.358942918444214,
+    "bboxRight": 4.89239318337095,
+    "bboxTop": 52.358942918444164,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "60 MW",
     "existingTransportCapacityWithdrawal": "40 MW",
@@ -39010,8 +39010,8 @@
   "OS KARPERWEG 10-4i": {
     "bboxBottom": 52.33084084616722,
     "bboxLeft": 4.821586347636526,
-    "bboxRight": 4.886777999309754,
-    "bboxTop": 52.358121305615384,
+    "bboxRight": 4.8867779993097535,
+    "bboxTop": 52.35812130561534,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "60 MW",
     "existingTransportCapacityWithdrawal": "40 MW",
@@ -39441,10 +39441,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS KATTENBERG (D 219) 10-1i": {
-    "bboxBottom": 51.98154680861912,
+    "bboxBottom": 51.98154680861909,
     "bboxLeft": 5.802960558981933,
     "bboxRight": 6.146454741913698,
-    "bboxTop": 52.89547070288054,
+    "bboxTop": 52.8954707028805,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "51 MW",
     "existingTransportCapacityWithdrawal": "33 MW",
@@ -39889,10 +39889,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS KATWIJK 10-2i": {
-    "bboxBottom": 52.165264773095934,
+    "bboxBottom": 52.165264773095885,
     "bboxLeft": 4.38337829110151,
     "bboxRight": 4.445317869419114,
-    "bboxTop": 52.22153529918879,
+    "bboxTop": 52.22153529918876,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "22 MW",
     "existingTransportCapacityWithdrawal": "22 MW",
@@ -40098,9 +40098,9 @@
   },
   "OS KATWIJK 10-3i": {
     "bboxBottom": 52.18122170031318,
-    "bboxLeft": 4.374433483340406,
-    "bboxRight": 4.44630864826034,
-    "bboxTop": 52.21971990318276,
+    "bboxLeft": 4.374433483340405,
+    "bboxRight": 4.446308648260339,
+    "bboxTop": 52.21971990318275,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "22 MW",
     "existingTransportCapacityWithdrawal": "22 MW",
@@ -40290,9 +40290,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS KROMMENIE 50-1i": {
-    "bboxBottom": 52.43568791926484,
+    "bboxBottom": 52.4356879192648,
     "bboxLeft": 4.702336345426339,
-    "bboxRight": 4.831360109884856,
+    "bboxRight": 4.831360109884857,
     "bboxTop": 52.57347707670275,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
@@ -40828,10 +40828,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS LEEUWARDEN 10-1i": {
-    "bboxBottom": 53.1162088030973,
+    "bboxBottom": 53.11620880309725,
     "bboxLeft": 5.583266058743801,
-    "bboxRight": 5.965635513433003,
-    "bboxTop": 53.37211966608198,
+    "bboxRight": 5.965635513433004,
+    "bboxTop": 53.37211966608196,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "79 MW",
     "existingTransportCapacityWithdrawal": "53 MW",
@@ -41064,10 +41064,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS LEIDEN NOORD 10-1i": {
-    "bboxBottom": 52.1447327914627,
-    "bboxLeft": 4.46465622369763,
+    "bboxBottom": 52.14473279146268,
+    "bboxLeft": 4.464656223697629,
     "bboxRight": 4.540939619127012,
-    "bboxTop": 52.217279063783046,
+    "bboxTop": 52.21727906378303,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "70 MW",
     "existingTransportCapacityWithdrawal": "70 MW",
@@ -41272,10 +41272,10 @@
     "yearSolvedWithdrawal": "2035"
   },
   "OS LEIDEN ZUID WEST 10-1i": {
-    "bboxBottom": 52.094463283549196,
-    "bboxLeft": 4.401159065184216,
+    "bboxBottom": 52.09446328354917,
+    "bboxLeft": 4.401159065184215,
     "bboxRight": 4.513208008872303,
-    "bboxTop": 52.16091743644207,
+    "bboxTop": 52.16091743644205,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "40 MW",
     "existingTransportCapacityWithdrawal": "40 MW",
@@ -41510,10 +41510,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS LEIDERDORP 10-1i": {
-    "bboxBottom": 52.14157482511555,
-    "bboxLeft": 4.502911913673437,
+    "bboxBottom": 52.14157482511552,
+    "bboxLeft": 4.502911913673436,
     "bboxRight": 4.940327438638573,
-    "bboxTop": 52.51078328371863,
+    "bboxTop": 52.51078328371861,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "28 MW",
     "existingTransportCapacityWithdrawal": "22 MW",
@@ -41718,10 +41718,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS LEIMUIDEN 10-2i": {
-    "bboxBottom": 52.15973434995365,
+    "bboxBottom": 52.159734349953624,
     "bboxLeft": 4.572202191667557,
-    "bboxRight": 5.767068556863343,
-    "bboxTop": 52.71324104813238,
+    "bboxRight": 5.767068556863344,
+    "bboxTop": 52.71324104813232,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "60 MW",
     "existingTransportCapacityWithdrawal": "35 MW",
@@ -41911,10 +41911,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS LELYSTAD 10-1i": {
-    "bboxBottom": 52.426547951606935,
-    "bboxLeft": 5.396419088235259,
+    "bboxBottom": 52.42654795160691,
+    "bboxLeft": 5.396419088235258,
     "bboxRight": 5.695097553250291,
-    "bboxTop": 52.61483378507715,
+    "bboxTop": 52.61483378507714,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "66 MW",
     "existingTransportCapacityWithdrawal": "38 MW",
@@ -42344,10 +42344,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS LELYSTAD 20-3i": {
-    "bboxBottom": 52.55009763350201,
-    "bboxLeft": 5.457792961548896,
-    "bboxRight": 5.544346001680788,
-    "bboxTop": 52.58110329669929,
+    "bboxBottom": 52.550097633501984,
+    "bboxLeft": 5.457792961548897,
+    "bboxRight": 5.544346001680789,
+    "bboxTop": 52.58110329669923,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -42794,8 +42794,8 @@
   "OS LEMMER 20-4i": {
     "bboxBottom": 52.72425637868713,
     "bboxLeft": 5.352071945659858,
-    "bboxRight": 5.819792566386905,
-    "bboxTop": 52.93492143537622,
+    "bboxRight": 5.819792566386906,
+    "bboxTop": 52.9349214353762,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "145 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -42910,10 +42910,10 @@
     "yearSolvedWithdrawal": "2033"
   },
   "OS LISSE 10-1i": {
-    "bboxBottom": 52.21021925518764,
+    "bboxBottom": 52.21021925518762,
     "bboxLeft": 4.464353357019001,
     "bboxRight": 4.581448500779234,
-    "bboxTop": 52.32819808293771,
+    "bboxTop": 52.32819808293768,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "44 MW",
     "existingTransportCapacityWithdrawal": "44 MW",
@@ -43103,10 +43103,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS LISSE 10-2i": {
-    "bboxBottom": 52.23369655326391,
-    "bboxLeft": 4.49443532432036,
-    "bboxRight": 4.572749034624724,
-    "bboxTop": 52.2866441587391,
+    "bboxBottom": 52.23369655326388,
+    "bboxLeft": 4.494435324320358,
+    "bboxRight": 4.572749034624725,
+    "bboxTop": 52.286644158739094,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "22 MW",
     "existingTransportCapacityWithdrawal": "22 MW",
@@ -43299,7 +43299,7 @@
     "bboxBottom": 52.058494098342344,
     "bboxLeft": 6.306269982188121,
     "bboxRight": 6.534159879938942,
-    "bboxTop": 52.24611280613759,
+    "bboxTop": 52.246112806137575,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "91 MW",
     "existingTransportCapacityWithdrawal": "46 MW",
@@ -43744,10 +43744,10 @@
     "yearSolvedWithdrawal": "2028"
   },
   "OS LUTTELGEEST 20-1i": {
-    "bboxBottom": 52.74026820455138,
+    "bboxBottom": 52.74026820455136,
     "bboxLeft": 5.816650659092551,
-    "bboxRight": 5.888684449837585,
-    "bboxTop": 52.76964143017999,
+    "bboxRight": 5.888684449837587,
+    "bboxTop": 52.76964143017994,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "182 MW",
     "existingTransportCapacityWithdrawal": "91 MW",
@@ -43832,9 +43832,9 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS MARNEZIJL 10-2i": {
-    "bboxBottom": 53.03019731980374,
+    "bboxBottom": 53.03019731980369,
     "bboxLeft": 5.334875729342418,
-    "bboxRight": 5.659706365548706,
+    "bboxRight": 5.659706365548705,
     "bboxTop": 53.156071608697054,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "39 MW",
@@ -43935,10 +43935,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS MARNEZIJL 20-3i": {
-    "bboxBottom": 52.91557631262245,
+    "bboxBottom": 52.91557631262246,
     "bboxLeft": 5.165883070627196,
     "bboxRight": 5.6398145085760945,
-    "bboxTop": 53.14267124544827,
+    "bboxTop": 53.14267124544824,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "110 MW",
     "existingTransportCapacityWithdrawal": "62 MW",
@@ -44068,10 +44068,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS MARNIXSTRAAT 10-1i": {
-    "bboxBottom": 52.35605342120411,
+    "bboxBottom": 52.35605342120409,
     "bboxLeft": 4.849821185881078,
-    "bboxRight": 4.895940905915528,
-    "bboxTop": 52.51274234040237,
+    "bboxRight": 4.895940905915527,
+    "bboxTop": 52.512742340402326,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "74 MW",
     "existingTransportCapacityWithdrawal": "66 MW",
@@ -44503,8 +44503,8 @@
   "OS MARNIXSTRAAT 10-2i": {
     "bboxBottom": 52.35591798850857,
     "bboxLeft": 4.796957178797033,
-    "bboxRight": 4.892836279619,
-    "bboxTop": 52.400281056501576,
+    "bboxRight": 4.892836279619001,
+    "bboxTop": 52.40028105650154,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "28 MW",
     "existingTransportCapacityWithdrawal": "22 MW",
@@ -44934,10 +44934,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS MEDEMBLIK 10-1i": {
-    "bboxBottom": 52.72745144010639,
+    "bboxBottom": 52.72745144010637,
     "bboxLeft": 5.033397223969295,
-    "bboxRight": 5.170787971636344,
-    "bboxTop": 52.77961951893886,
+    "bboxRight": 5.170787971636343,
+    "bboxTop": 52.779619518938844,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "20 MW",
     "existingTransportCapacityWithdrawal": "20 MW",
@@ -45442,10 +45442,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS MEDEMBLIK 10-2i": {
-    "bboxBottom": 52.70960909030753,
-    "bboxLeft": 4.943322226460294,
-    "bboxRight": 5.143591746655361,
-    "bboxTop": 52.846450667438155,
+    "bboxBottom": 52.709609090307495,
+    "bboxLeft": 4.943322226460293,
+    "bboxRight": 5.143591746655362,
+    "bboxTop": 52.846450667438134,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "20 MW",
     "existingTransportCapacityWithdrawal": "20 MW",
@@ -45965,7 +45965,7 @@
     "yearSolvedWithdrawal": "2027"
   },
   "OS MIDDENMEER 20-2i": {
-    "bboxBottom": 52.785170205938684,
+    "bboxBottom": 52.785170205938655,
     "bboxLeft": 4.903655865144258,
     "bboxRight": 5.097154208551983,
     "bboxTop": 52.907213328588426,
@@ -46473,8 +46473,8 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS MIDDENMEER 20-5i": {
-    "bboxBottom": 52.75391217965121,
-    "bboxLeft": 4.9464192202188295,
+    "bboxBottom": 52.75391217965118,
+    "bboxLeft": 4.946419220218829,
     "bboxRight": 4.9954761242796675,
     "bboxTop": 52.79111000375197,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -46981,10 +46981,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS NAARDEN 50-1i": {
-    "bboxBottom": 52.26336842183115,
-    "bboxLeft": 5.047028379328385,
+    "bboxBottom": 52.26336842183113,
+    "bboxLeft": 5.047028379328383,
     "bboxRight": 5.221222809394163,
-    "bboxTop": 52.331272662445194,
+    "bboxTop": 52.3312726624452,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -47414,10 +47414,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS NIEUW VENNEP 10-1i": {
-    "bboxBottom": 52.21447576921382,
-    "bboxLeft": 4.550455092827417,
-    "bboxRight": 4.87074639702476,
-    "bboxTop": 52.352068241538575,
+    "bboxBottom": 52.21447576921383,
+    "bboxLeft": 4.550455092827416,
+    "bboxRight": 4.870746397024758,
+    "bboxTop": 52.352068241538554,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
     "existingTransportCapacityWithdrawal": "36 MW",
@@ -47877,10 +47877,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS NIEUWE MEER 10-1i": {
-    "bboxBottom": 52.326925114873546,
-    "bboxLeft": 4.75442595876601,
+    "bboxBottom": 52.326925114873504,
+    "bboxLeft": 4.754425958766009,
     "bboxRight": 4.86349214800557,
-    "bboxTop": 52.3710931622164,
+    "bboxTop": 52.37109316221637,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "45 MW",
     "existingTransportCapacityWithdrawal": "36 MW",
@@ -48325,10 +48325,10 @@
     "yearSolvedWithdrawal": "2027"
   },
   "OS NIEUWKOOP 10-1i": {
-    "bboxBottom": 52.12853928690605,
-    "bboxLeft": 4.703800564999515,
+    "bboxBottom": 52.12853928690601,
+    "bboxLeft": 4.703800564999514,
     "bboxRight": 4.868439631934894,
-    "bboxTop": 52.22874123571204,
+    "bboxTop": 52.22874123571202,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "61 MW",
     "existingTransportCapacityWithdrawal": "48 MW",
@@ -48518,10 +48518,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS NIJKERK 10-1i": {
-    "bboxBottom": 52.21651157362143,
+    "bboxBottom": 52.216511573621396,
     "bboxLeft": 5.413981293613569,
-    "bboxRight": 5.557065249626401,
-    "bboxTop": 52.284568312195155,
+    "bboxRight": 5.5570652496264,
+    "bboxTop": 52.284568312195134,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "65 MW",
     "existingTransportCapacityWithdrawal": "33 MW",
@@ -48982,9 +48982,9 @@
   },
   "OS NIJKERK 10-2i": {
     "bboxBottom": 52.149904816884494,
-    "bboxLeft": 5.382911077836767,
+    "bboxLeft": 5.382911077836766,
     "bboxRight": 5.616257332222825,
-    "bboxTop": 52.25948289041158,
+    "bboxTop": 52.25948289041155,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "65 MW",
     "existingTransportCapacityWithdrawal": "33 MW",
@@ -49429,10 +49429,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS NOORD PAPAVERWEG 10-1i": {
-    "bboxBottom": 52.38089242232396,
+    "bboxBottom": 52.38089242232393,
     "bboxLeft": 4.84158455644648,
-    "bboxRight": 4.99519510471391,
-    "bboxTop": 52.47897318130918,
+    "bboxRight": 4.995195104713911,
+    "bboxTop": 52.47897318130915,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "100 MW",
     "existingTransportCapacityWithdrawal": "68 MW",
@@ -49877,10 +49877,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS NOORDWIJK 10-1i": {
-    "bboxBottom": 51.936849316161,
+    "bboxBottom": 51.93684931616098,
     "bboxLeft": 4.4054640804249185,
     "bboxRight": 5.894067727809972,
-    "bboxTop": 52.26998530942544,
+    "bboxTop": 52.269985309425415,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "22 MW",
     "existingTransportCapacityWithdrawal": "22 MW",
@@ -50085,10 +50085,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS NUNSPEET 10-1i": {
-    "bboxBottom": 52.29076045343829,
-    "bboxLeft": 5.678921586770259,
-    "bboxRight": 5.879833940150957,
-    "bboxTop": 52.424525349011404,
+    "bboxBottom": 52.29076045343827,
+    "bboxLeft": 5.678921586770261,
+    "bboxRight": 5.8798339401509585,
+    "bboxTop": 52.424525349011375,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "32 MW",
     "existingTransportCapacityWithdrawal": "32 MW",
@@ -50104,7 +50104,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS NUNSPEET 10-1i",
-        "projectPhase": "scheduled",
+        "projectPhase": "inProgress",
         "projectUrl": null,
         "quarter": "2",
         "scheduleDescription": "Eerste inschatting",
@@ -50533,10 +50533,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS NUNSPEET 10-2i": {
-    "bboxBottom": 52.37445677613766,
-    "bboxLeft": 5.738103761338386,
-    "bboxRight": 6.023537237514175,
-    "bboxTop": 52.52202501997813,
+    "bboxBottom": 52.374456776137635,
+    "bboxLeft": 5.738103761338387,
+    "bboxRight": 6.023537237514174,
+    "bboxTop": 52.52202501997811,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "29 MW",
     "existingTransportCapacityWithdrawal": "29 MW",
@@ -50552,7 +50552,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS NUNSPEET 10-2i",
-        "projectPhase": "scheduled",
+        "projectPhase": "inProgress",
         "projectUrl": null,
         "quarter": "2",
         "scheduleDescription": "Eerste inschatting",
@@ -50981,10 +50981,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS OOSTERBEEK 10-1i": {
-    "bboxBottom": 51.95755704523402,
+    "bboxBottom": 51.95755704523397,
     "bboxLeft": 5.679746854859657,
     "bboxRight": 5.896997719514849,
-    "bboxTop": 52.08466109902418,
+    "bboxTop": 52.08466109902417,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "55 MW",
     "existingTransportCapacityWithdrawal": "34 MW",
@@ -51414,9 +51414,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS OOSTERHOUT 20-1i": {
-    "bboxBottom": 51.84963094309213,
-    "bboxLeft": 5.866417232359998,
-    "bboxRight": 6.046284629898929,
+    "bboxBottom": 51.84963094309209,
+    "bboxLeft": 5.86641723236,
+    "bboxRight": 6.046284629898928,
     "bboxTop": 51.95835802775715,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "176 MW",
@@ -51908,9 +51908,9 @@
   },
   "OS OOSTERHOUT 20-2i": {
     "bboxBottom": 51.85154448526906,
-    "bboxLeft": 5.189289325622343,
+    "bboxLeft": 5.189289325622342,
     "bboxRight": 5.8934554982080725,
-    "bboxTop": 51.910735227348496,
+    "bboxTop": 51.91073522734844,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "176 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -52341,9 +52341,9 @@
   },
   "OS OOSTERWOLDE 10-1i": {
     "bboxBottom": 52.906356065205784,
-    "bboxLeft": 6.101482894509548,
-    "bboxRight": 6.43602563536469,
-    "bboxTop": 53.11430014007443,
+    "bboxLeft": 6.10148289450955,
+    "bboxRight": 6.436025635364691,
+    "bboxTop": 53.11430014007438,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
     "existingTransportCapacityWithdrawal": "36 MW",
@@ -52591,10 +52591,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS OTERLEEK 10-2i": {
-    "bboxBottom": 52.55703211249398,
-    "bboxLeft": 4.625936792202019,
-    "bboxRight": 4.950536472150567,
-    "bboxTop": 52.68371562524681,
+    "bboxBottom": 52.55703211249395,
+    "bboxLeft": 4.625936792202017,
+    "bboxRight": 4.950536472150569,
+    "bboxTop": 52.6837156252468,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "42 MW",
     "existingTransportCapacityWithdrawal": "23 MW",
@@ -53114,10 +53114,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS OTERLEEK 10-4i": {
-    "bboxBottom": 52.55305916865908,
+    "bboxBottom": 52.55305916865906,
     "bboxLeft": 4.7564950750221255,
-    "bboxRight": 4.9593207237905625,
-    "bboxTop": 52.692771828342366,
+    "bboxRight": 4.959320723790562,
+    "bboxTop": 52.692771828342345,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "41 MW",
     "existingTransportCapacityWithdrawal": "23 MW",
@@ -53637,10 +53637,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS OUDEHASKE 10-1i": {
-    "bboxBottom": 52.86454742762358,
+    "bboxBottom": 52.86454742762355,
     "bboxLeft": 5.726377603695575,
     "bboxRight": 5.954635629046973,
-    "bboxTop": 53.04683805444894,
+    "bboxTop": 53.046838054448926,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "73 MW",
     "existingTransportCapacityWithdrawal": "44 MW",
@@ -53756,9 +53756,9 @@
   },
   "OS OUDEHASKE 10-2i": {
     "bboxBottom": 52.957709685941495,
-    "bboxLeft": 5.759391575044743,
-    "bboxRight": 5.99323849611321,
-    "bboxTop": 53.08256138848135,
+    "bboxLeft": 5.759391575044745,
+    "bboxRight": 5.993238496113212,
+    "bboxTop": 53.082561388481324,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "73 MW",
     "existingTransportCapacityWithdrawal": "37 MW",
@@ -53875,7 +53875,7 @@
   "OS OUDEHASKE 20-4i": {
     "bboxBottom": 52.955946261082836,
     "bboxLeft": 5.869467127761757,
-    "bboxRight": 6.034056173778215,
+    "bboxRight": 6.034056173778214,
     "bboxTop": 52.9900305570072,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "145 MW",
@@ -53979,7 +53979,7 @@
     "bboxBottom": 52.94774720031526,
     "bboxLeft": 5.789807692519753,
     "bboxRight": 5.951957701706782,
-    "bboxTop": 52.98827748176573,
+    "bboxTop": 52.98827748176569,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "145 MW",
     "existingTransportCapacityWithdrawal": "91 MW",
@@ -54079,9 +54079,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS OUDORP 10-1i": {
-    "bboxBottom": 52.562475644354485,
-    "bboxLeft": 4.7285824235810425,
-    "bboxRight": 4.9539480893780645,
+    "bboxBottom": 52.56247564435446,
+    "bboxLeft": 4.728582423581041,
+    "bboxRight": 4.953948089378064,
     "bboxTop": 52.75027605638353,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
@@ -54617,10 +54617,10 @@
     "yearSolvedWithdrawal": "2033"
   },
   "OS OUDORP 10-2i": {
-    "bboxBottom": 52.605016781979025,
+    "bboxBottom": 52.605016781979,
     "bboxLeft": 4.7311948407951405,
-    "bboxRight": 4.822649345628611,
-    "bboxTop": 52.672810619098996,
+    "bboxRight": 4.822649345628612,
+    "bboxTop": 52.672810619098975,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "19 MW",
     "existingTransportCapacityWithdrawal": "19 MW",
@@ -55140,7 +55140,7 @@
     "yearSolvedWithdrawal": "2033"
   },
   "OS OVERVEEN 10-1i": {
-    "bboxBottom": 52.36295937998425,
+    "bboxBottom": 52.362959379984254,
     "bboxLeft": 4.605420842612976,
     "bboxRight": 4.69247802964046,
     "bboxTop": 52.45132735548869,
@@ -55575,8 +55575,8 @@
   "OS OVERVEEN 10-2i": {
     "bboxBottom": 52.32284406858035,
     "bboxLeft": 4.493971128476394,
-    "bboxRight": 4.644951289258303,
-    "bboxTop": 52.43803742170753,
+    "bboxRight": 4.644951289258302,
+    "bboxTop": 52.43803742170749,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "29 MW",
     "existingTransportCapacityWithdrawal": "29 MW",
@@ -56021,10 +56021,10 @@
     "yearSolvedWithdrawal": "2028"
   },
   "OS PAMPUS 10-1i": {
-    "bboxBottom": 52.324016458451005,
+    "bboxBottom": 52.32401645845098,
     "bboxLeft": 5.129713018152468,
-    "bboxRight": 5.227947131854207,
-    "bboxTop": 52.38456203691561,
+    "bboxRight": 5.227947131854208,
+    "bboxTop": 52.384562036915554,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "107 MW",
     "existingTransportCapacityWithdrawal": "72 MW",
@@ -56454,9 +56454,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS PLATVOET 10-1i": {
-    "bboxBottom": 52.21928790138497,
+    "bboxBottom": 52.219287901384945,
     "bboxLeft": 6.044927691541136,
-    "bboxRight": 6.1635714495429905,
+    "bboxRight": 6.16357144954299,
     "bboxTop": 52.31779483541127,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
@@ -56557,10 +56557,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS PRESIKHAAF 10-1i": {
-    "bboxBottom": 51.948753539148655,
-    "bboxLeft": 5.9136037331292055,
+    "bboxBottom": 51.94875353914862,
+    "bboxLeft": 5.913603733129206,
     "bboxRight": 5.976671316916731,
-    "bboxTop": 52.001459398397124,
+    "bboxTop": 52.00145939839713,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "51 MW",
     "existingTransportCapacityWithdrawal": "44 MW",
@@ -56991,9 +56991,9 @@
   },
   "OS PRESIKHAAF 10-2i": {
     "bboxBottom": 51.969465658578414,
-    "bboxLeft": 5.948003287314773,
-    "bboxRight": 6.081934380891538,
-    "bboxTop": 52.0372286657197,
+    "bboxLeft": 5.948003287314772,
+    "bboxRight": 6.081934380891539,
+    "bboxTop": 52.03722866571965,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
     "existingTransportCapacityWithdrawal": "29 MW",
@@ -57438,10 +57438,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS PURMEREND KWADIJKERKOOGWEG 50-1i": {
-    "bboxBottom": 52.483398094795966,
-    "bboxLeft": 4.943584242919988,
+    "bboxBottom": 52.483398094795945,
+    "bboxLeft": 4.9435842429199885,
     "bboxRight": 5.021162120290935,
-    "bboxTop": 52.57143395568781,
+    "bboxTop": 52.57143395568777,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -57977,9 +57977,9 @@
   },
   "OS PURMEREND SCHAEPMANSTRAAT 50-1i": {
     "bboxBottom": 52.424566675275706,
-    "bboxLeft": 4.778016267811632,
-    "bboxRight": 5.006290662233008,
-    "bboxTop": 52.614929976722344,
+    "bboxLeft": 4.77801626781163,
+    "bboxRight": 5.006290662233009,
+    "bboxTop": 52.61492997672231,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -58529,9 +58529,9 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS RAUWERD 10-1i": {
-    "bboxBottom": 53.0568132153098,
+    "bboxBottom": 53.056813215309774,
     "bboxLeft": 5.627208898206248,
-    "bboxRight": 5.950438767988169,
+    "bboxRight": 5.950438767988171,
     "bboxTop": 53.181481184149874,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "28 MW",
@@ -58632,10 +58632,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS RENKUM 10-1i": {
-    "bboxBottom": 51.909781573714895,
-    "bboxLeft": 5.593210735756932,
+    "bboxBottom": 51.9097815737149,
+    "bboxLeft": 5.593210735756933,
     "bboxRight": 5.790557583489899,
-    "bboxTop": 52.02565066645537,
+    "bboxTop": 52.02565066645533,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "55 MW",
     "existingTransportCapacityWithdrawal": "55 MW",
@@ -59065,10 +59065,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS RHIJNSPOOR 10-1i": {
-    "bboxBottom": 52.32178679128005,
-    "bboxLeft": 4.891074469621167,
-    "bboxRight": 5.0104490240141395,
-    "bboxTop": 52.37361372391021,
+    "bboxBottom": 52.32178679128002,
+    "bboxLeft": 4.891074469621166,
+    "bboxRight": 5.010449024014138,
+    "bboxTop": 52.373613723910175,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "84 MW",
     "existingTransportCapacityWithdrawal": "63 MW",
@@ -59513,10 +59513,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS RIJKSUNIVERSITEIT LEIDEN 10-1i": {
-    "bboxBottom": 52.14115818346425,
-    "bboxLeft": 4.4284170421060916,
-    "bboxRight": 4.478519986627271,
-    "bboxTop": 52.197190983369026,
+    "bboxBottom": 52.141158183464235,
+    "bboxLeft": 4.428417042106091,
+    "bboxRight": 4.47851998662727,
+    "bboxTop": 52.197190983369005,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "65 MW",
     "existingTransportCapacityWithdrawal": "22 MW",
@@ -59721,9 +59721,9 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS RIJKSUNIVERSITEIT LEIDEN 10-2i": {
-    "bboxBottom": 52.145908511264395,
-    "bboxLeft": 4.421535889890817,
-    "bboxRight": 4.481732019100828,
+    "bboxBottom": 52.14590851126437,
+    "bboxLeft": 4.4215358898908175,
+    "bboxRight": 4.4817320191008285,
     "bboxTop": 52.18704294639242,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
@@ -59932,7 +59932,7 @@
     "bboxBottom": 52.17217751464384,
     "bboxLeft": 4.4223089973191385,
     "bboxRight": 4.496026213323388,
-    "bboxTop": 52.22811814747021,
+    "bboxTop": 52.22811814747019,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "55 MW",
     "existingTransportCapacityWithdrawal": "44 MW",
@@ -60122,9 +60122,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ROZENBURG 10-1i": {
-    "bboxBottom": 52.21530132585871,
+    "bboxBottom": 52.215301325858654,
     "bboxLeft": 4.625845250088958,
-    "bboxRight": 4.771019811880829,
+    "bboxRight": 4.771019811880828,
     "bboxTop": 52.31529566692962,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "40 MW",
@@ -60555,9 +60555,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ROZENBURG 10-2i": {
-    "bboxBottom": 52.240694161607145,
+    "bboxBottom": 52.240694161607124,
     "bboxLeft": 4.66747548819986,
-    "bboxRight": 4.764591724741219,
+    "bboxRight": 4.764591724741218,
     "bboxTop": 52.2817354012233,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "40 MW",
@@ -60574,7 +60574,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS ROZENBURG 10-3i",
-        "projectPhase": "scheduled",
+        "projectPhase": "inProgress",
         "projectUrl": null,
         "quarter": "4",
         "scheduleDescription": "Eerste inschatting",
@@ -61003,10 +61003,10 @@
     "yearSolvedWithdrawal": "2027"
   },
   "OS RUIGOORD 10-1i": {
-    "bboxBottom": 52.38605957288217,
+    "bboxBottom": 52.386059572882154,
     "bboxLeft": 4.728124830512463,
-    "bboxRight": 4.78081497836897,
-    "bboxTop": 52.43106382971277,
+    "bboxRight": 4.780814978368971,
+    "bboxTop": 52.43106382971274,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "72 MW",
     "existingTransportCapacityWithdrawal": "41 MW",
@@ -61452,9 +61452,9 @@
   },
   "OS SASSENHEIM 10-1i": {
     "bboxBottom": 52.19266450045267,
-    "bboxLeft": 4.483982002307255,
-    "bboxRight": 4.552370231618165,
-    "bboxTop": 52.25087411981453,
+    "bboxLeft": 4.483982002307256,
+    "bboxRight": 4.552370231618164,
+    "bboxTop": 52.250874119814476,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "58 MW",
     "existingTransportCapacityWithdrawal": "29 MW",
@@ -61659,10 +61659,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS SASSENHEIM 10-2i": {
-    "bboxBottom": 52.20139842028133,
-    "bboxLeft": 4.445522125298401,
-    "bboxRight": 4.569354149172665,
-    "bboxTop": 52.2895699881501,
+    "bboxBottom": 52.20139842028127,
+    "bboxLeft": 4.4455221252984005,
+    "bboxRight": 4.569354149172666,
+    "bboxTop": 52.289569988150056,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "42 MW",
     "existingTransportCapacityWithdrawal": "42 MW",
@@ -61867,10 +61867,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS SCHAGEN 10-1i": {
-    "bboxBottom": 52.71635204739103,
+    "bboxBottom": 52.71635204739099,
     "bboxLeft": 4.6547887776132,
     "bboxRight": 4.928978923655108,
-    "bboxTop": 52.8683646189525,
+    "bboxTop": 52.86836461895248,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -62390,10 +62390,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS SCHAGEN 10-2i": {
-    "bboxBottom": 52.73498716532558,
-    "bboxLeft": 4.719052715996474,
+    "bboxBottom": 52.73498716532555,
+    "bboxLeft": 4.719052715996472,
     "bboxRight": 4.871673946872871,
-    "bboxTop": 52.84693510048912,
+    "bboxTop": 52.846935100489084,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -62913,10 +62913,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS SCHAGEN 10-4i": {
-    "bboxBottom": 52.74662817673631,
-    "bboxLeft": 4.653356914270095,
-    "bboxRight": 4.838580195935051,
-    "bboxTop": 52.858742669651086,
+    "bboxBottom": 52.74662817673629,
+    "bboxLeft": 4.653356914270096,
+    "bboxRight": 4.83858019593505,
+    "bboxTop": 52.858742669651065,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "18 MW",
     "existingTransportCapacityWithdrawal": "18 MW",
@@ -63424,7 +63424,7 @@
     "bboxBottom": 52.33797956226356,
     "bboxLeft": 4.608422822001112,
     "bboxRight": 4.676555039834959,
-    "bboxTop": 52.39185084230058,
+    "bboxTop": 52.391850842300556,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "34 MW",
     "existingTransportCapacityWithdrawal": "34 MW",
@@ -63869,10 +63869,10 @@
     "yearSolvedWithdrawal": "2034"
   },
   "OS SCHENKENSCHANS 10-1i": {
-    "bboxBottom": 53.14483871929804,
+    "bboxBottom": 53.14483871929802,
     "bboxLeft": 5.732551824975514,
     "bboxRight": 5.837990700318833,
-    "bboxTop": 53.23671169992745,
+    "bboxTop": 53.23671169992743,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "66 MW",
     "existingTransportCapacityWithdrawal": "33 MW",
@@ -63987,10 +63987,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS SCHENKENSCHANS 10-2i": {
-    "bboxBottom": 53.18019233912182,
-    "bboxLeft": 5.746933110826566,
+    "bboxBottom": 53.180192339121824,
+    "bboxLeft": 5.746933110826567,
     "bboxRight": 5.856990355740657,
-    "bboxTop": 53.243138840376005,
+    "bboxTop": 53.24313884037598,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "58 MW",
     "existingTransportCapacityWithdrawal": "29 MW",
@@ -64105,7 +64105,7 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS SCHENKENSCHANS 10-9i": {
-    "bboxBottom": 53.19217533897539,
+    "bboxBottom": 53.192175338975346,
     "bboxLeft": 5.750996845503987,
     "bboxRight": 5.767952962691824,
     "bboxTop": 53.20741039174357,
@@ -64208,10 +64208,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS SCHIPLUIDENLAAN 10-1i": {
-    "bboxBottom": 52.33753094660342,
+    "bboxBottom": 52.33753094660339,
     "bboxLeft": 4.78991517363578,
     "bboxRight": 4.901396157653585,
-    "bboxTop": 52.36523570264661,
+    "bboxTop": 52.365235702646586,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "60 MW",
     "existingTransportCapacityWithdrawal": "60 MW",
@@ -64656,9 +64656,9 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS SEXTANTWEG 10-1i": {
-    "bboxBottom": 52.385906063624326,
+    "bboxBottom": 52.3859060636243,
     "bboxLeft": 4.8207544435176075,
-    "bboxRight": 4.852908261262093,
+    "bboxRight": 4.852908261262091,
     "bboxTop": 52.40578153494714,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
@@ -65091,8 +65091,8 @@
   "OS SINT ANNAMOLEN 10-1i": {
     "bboxBottom": 51.77214896708735,
     "bboxLeft": 5.824504374262809,
-    "bboxRight": 5.901581623604367,
-    "bboxTop": 51.840941571239824,
+    "bboxRight": 5.9015816236043666,
+    "bboxTop": 51.840941571239796,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "44 MW",
     "existingTransportCapacityWithdrawal": "32 MW",
@@ -65522,10 +65522,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS SLOTERMEER 10-1i": {
-    "bboxBottom": 52.29655999081942,
+    "bboxBottom": 52.29655999081936,
     "bboxLeft": 4.763591647249656,
     "bboxRight": 4.858377896064977,
-    "bboxTop": 52.38501284130913,
+    "bboxTop": 52.385012841309106,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "50 MW",
     "existingTransportCapacityWithdrawal": "50 MW",
@@ -65970,10 +65970,10 @@
     "yearSolvedWithdrawal": "2033"
   },
   "OS SNEEK 10-1i": {
-    "bboxBottom": 52.94551827777537,
+    "bboxBottom": 52.94551827777536,
     "bboxLeft": 5.497983330563092,
     "bboxRight": 5.793991574492265,
-    "bboxTop": 53.09182994462073,
+    "bboxTop": 53.09182994462071,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "57 MW",
     "existingTransportCapacityWithdrawal": "57 MW",
@@ -66088,10 +66088,10 @@
     "yearSolvedWithdrawal": "2036"
   },
   "OS TEERSDIJK 10-1i": {
-    "bboxBottom": 51.75653393243786,
-    "bboxLeft": 5.643447847981365,
-    "bboxRight": 6.384318018145011,
-    "bboxTop": 51.88080881184643,
+    "bboxBottom": 51.756533932437826,
+    "bboxLeft": 5.643447847981366,
+    "bboxRight": 6.38431801814501,
+    "bboxTop": 51.8808088118464,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "69 MW",
     "existingTransportCapacityWithdrawal": "55 MW",
@@ -66536,10 +66536,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS TEERSDIJK 10-2i": {
-    "bboxBottom": 51.752211958434536,
+    "bboxBottom": 51.752211958434515,
     "bboxLeft": 5.543083023139087,
     "bboxRight": 5.865842790652225,
-    "bboxTop": 51.89567265284259,
+    "bboxTop": 51.895672652842535,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "65 MW",
     "existingTransportCapacityWithdrawal": "65 MW",
@@ -66987,7 +66987,7 @@
     "bboxBottom": 52.98374323829056,
     "bboxLeft": 4.708628083779922,
     "bboxRight": 4.9083369273576265,
-    "bboxTop": 53.18534005198239,
+    "bboxTop": 53.185340051982365,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "20 MW",
     "existingTransportCapacityWithdrawal": "20 MW",
@@ -67508,7 +67508,7 @@
   },
   "OS TIEL 10-1i": {
     "bboxBottom": 51.80967755103838,
-    "bboxLeft": 5.327830766893442,
+    "bboxLeft": 5.327830766893441,
     "bboxRight": 5.553876974278389,
     "bboxTop": 51.945536521700596,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -67955,10 +67955,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS TIEL 10-2i": {
-    "bboxBottom": 51.8337932435837,
-    "bboxLeft": 5.352424882845064,
-    "bboxRight": 6.250377499474474,
-    "bboxTop": 51.98377678894122,
+    "bboxBottom": 51.83379324358366,
+    "bboxLeft": 5.352424882845065,
+    "bboxRight": 6.2503774994744745,
+    "bboxTop": 51.98377678894117,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "83 MW",
     "existingTransportCapacityWithdrawal": "37 MW",
@@ -68403,10 +68403,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS TIEL 20-4i": {
-    "bboxBottom": 51.90351532805848,
+    "bboxBottom": 51.903515328058454,
     "bboxLeft": 5.331717211017137,
     "bboxRight": 5.51822213276476,
-    "bboxTop": 51.985947527843095,
+    "bboxTop": 51.98594752784307,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "181 MW",
     "existingTransportCapacityWithdrawal": "90 MW",
@@ -69269,10 +69269,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS UITGEEST 50-1i": {
-    "bboxBottom": 52.467913486312895,
+    "bboxBottom": 52.46791348631286,
     "bboxLeft": 4.616026197886473,
-    "bboxRight": 4.757077428393032,
-    "bboxTop": 52.5902660812626,
+    "bboxRight": 4.757077428393033,
+    "bboxTop": 52.59026608126258,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -69837,7 +69837,7 @@
     "yearSolvedWithdrawal": "2034"
   },
   "OS UITHOORN 50-1i": {
-    "bboxBottom": 52.22673066516722,
+    "bboxBottom": 52.226730665167196,
     "bboxLeft": 4.768994340417528,
     "bboxRight": 4.85215655257544,
     "bboxTop": 52.34132889562782,
@@ -70270,10 +70270,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ULFT 10-1i": {
-    "bboxBottom": 51.85382302023727,
-    "bboxLeft": 6.277191347187467,
-    "bboxRight": 6.550364675018717,
-    "bboxTop": 51.95412538190628,
+    "bboxBottom": 51.85382302023723,
+    "bboxLeft": 6.2771913471874665,
+    "bboxRight": 6.5503646750187166,
+    "bboxTop": 51.95412538190627,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "69 MW",
     "existingTransportCapacityWithdrawal": "69 MW",
@@ -70703,10 +70703,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ULFT 20-3i": {
-    "bboxBottom": 51.82726265344457,
-    "bboxLeft": 6.27698369336173,
-    "bboxRight": 6.531772639722244,
-    "bboxTop": 51.955076352575624,
+    "bboxBottom": 51.82726265344458,
+    "bboxLeft": 6.276983693361729,
+    "bboxRight": 6.531772639722245,
+    "bboxTop": 51.95507635257561,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "46 MW",
     "existingTransportCapacityWithdrawal": "46 MW",
@@ -71151,10 +71151,10 @@
     "yearSolvedWithdrawal": "2034"
   },
   "OS ULKESLUIS 10-1i": {
-    "bboxBottom": 52.80088994776675,
+    "bboxBottom": 52.80088994776673,
     "bboxLeft": 4.806632238057213,
-    "bboxRight": 5.166762438698238,
-    "bboxTop": 52.99986718892512,
+    "bboxRight": 5.166762438698237,
+    "bboxTop": 52.9998671889251,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "40 MW",
     "existingTransportCapacityWithdrawal": "20 MW",
@@ -71674,10 +71674,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS VAASSEN 10-1i": {
-    "bboxBottom": 52.24323754826004,
+    "bboxBottom": 52.243237548260026,
     "bboxLeft": 5.8034052351745675,
     "bboxRight": 6.083139618094582,
-    "bboxTop": 52.40140902211787,
+    "bboxTop": 52.40140902211783,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "63 MW",
     "existingTransportCapacityWithdrawal": "42 MW",
@@ -72616,9 +72616,9 @@
   },
   "OS VENSERWEG 10-11i": {
     "bboxBottom": 52.27524089193394,
-    "bboxLeft": 4.942693554599651,
+    "bboxLeft": 4.942693554599652,
     "bboxRight": 5.021867208979982,
-    "bboxTop": 52.34788573420646,
+    "bboxTop": 52.347885734206415,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "53 MW",
     "existingTransportCapacityWithdrawal": "53 MW",
@@ -73050,7 +73050,7 @@
   "OS VENSERWEG 10-12i": {
     "bboxBottom": 52.30153824918474,
     "bboxLeft": 4.936433802371793,
-    "bboxRight": 5.018518197759038,
+    "bboxRight": 5.018518197759039,
     "bboxTop": 52.35849011011259,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "53 MW",
@@ -73481,10 +73481,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS VIJFHUIZEN 20-3i": {
-    "bboxBottom": 52.3158417347593,
+    "bboxBottom": 52.315841734759246,
     "bboxLeft": 4.631222548897148,
-    "bboxRight": 4.772377231191526,
-    "bboxTop": 52.406526411923885,
+    "bboxRight": 4.772377231191525,
+    "bboxTop": 52.406526411923856,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "132 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -73960,9 +73960,9 @@
   },
   "OS VLIEGENBOS 10-1i": {
     "bboxBottom": 52.34858489066773,
-    "bboxLeft": 4.902922264687379,
+    "bboxLeft": 4.902922264687377,
     "bboxRight": 5.068263524147653,
-    "bboxTop": 52.434176233099144,
+    "bboxTop": 52.434176233099095,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "40 MW",
     "existingTransportCapacityWithdrawal": "40 MW",
@@ -74407,10 +74407,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS WAARDERPOLDER 10-1i": {
-    "bboxBottom": 52.37626412259991,
+    "bboxBottom": 52.37626412259986,
     "bboxLeft": 4.623361680929924,
     "bboxRight": 4.739208095839959,
-    "bboxTop": 52.4379459745386,
+    "bboxTop": 52.43794597453858,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "57 MW",
     "existingTransportCapacityWithdrawal": "57 MW",
@@ -74840,8 +74840,8 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS WAARDERPOLDER 10-2i": {
-    "bboxBottom": 52.38112474446732,
-    "bboxLeft": 4.62167056024889,
+    "bboxBottom": 52.3811247444673,
+    "bboxLeft": 4.621670560248892,
     "bboxRight": 4.721983094012953,
     "bboxTop": 52.4554818611209,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -75275,8 +75275,8 @@
   "OS WAGENINGEN 10-1i": {
     "bboxBottom": 51.9396674044038,
     "bboxLeft": 5.601561485155175,
-    "bboxRight": 5.722605558506184,
-    "bboxTop": 51.999705387092085,
+    "bboxRight": 5.722605558506185,
+    "bboxTop": 51.99970538709207,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "32 MW",
     "existingTransportCapacityWithdrawal": "32 MW",
@@ -75723,8 +75723,8 @@
   "OS WARMENHUIZEN 10-1i": {
     "bboxBottom": 52.45949206302541,
     "bboxLeft": 4.623029717381028,
-    "bboxRight": 4.833767398996702,
-    "bboxTop": 52.777218204912806,
+    "bboxRight": 4.833767398996703,
+    "bboxTop": 52.77721820491278,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
     "existingTransportCapacityWithdrawal": "36 MW",
@@ -76244,10 +76244,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS WASSENAAR 10-1i": {
-    "bboxBottom": 52.09296615409662,
-    "bboxLeft": 4.302636673318461,
-    "bboxRight": 4.4408413836013105,
-    "bboxTop": 52.18687382638784,
+    "bboxBottom": 52.09296615409658,
+    "bboxLeft": 4.30263667331846,
+    "bboxRight": 4.44084138360131,
+    "bboxTop": 52.18687382638779,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "49 MW",
     "existingTransportCapacityWithdrawal": "44 MW",
@@ -76437,7 +76437,7 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS WATERGRAAFSMEER 10-2i": {
-    "bboxBottom": 52.33459198772242,
+    "bboxBottom": 52.334591987722405,
     "bboxLeft": 4.918344502200421,
     "bboxRight": 4.960428536081116,
     "bboxTop": 52.36596618433539,
@@ -76870,10 +76870,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS WEESP 10-1i": {
-    "bboxBottom": 52.213052939991464,
+    "bboxBottom": 52.21305293999141,
     "bboxLeft": 5.017932845893998,
-    "bboxRight": 5.182687222859423,
-    "bboxTop": 52.334050334777665,
+    "bboxRight": 5.182687222859424,
+    "bboxTop": 52.33405033477764,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -77766,10 +77766,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS WEESP 10-9i": {
-    "bboxBottom": 52.313498568425075,
+    "bboxBottom": 52.313498568425054,
     "bboxLeft": 5.011058566615242,
     "bboxRight": 5.109101821471941,
-    "bboxTop": 52.339811949010716,
+    "bboxTop": 52.33981194901067,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "20 MW",
     "existingTransportCapacityWithdrawal": "0 MW",
@@ -78214,7 +78214,7 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS WERVERSHOOF 10-1i": {
-    "bboxBottom": 52.692133540360686,
+    "bboxBottom": 52.69213354036066,
     "bboxLeft": 5.115815086431347,
     "bboxRight": 5.282950813190072,
     "bboxTop": 52.75503024055317,
@@ -78722,9 +78722,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS WESTHAVEN 10-1i": {
-    "bboxBottom": 52.39636861022891,
+    "bboxBottom": 52.396368610228855,
     "bboxLeft": 4.818871365584914,
-    "bboxRight": 4.877770529512772,
+    "bboxRight": 4.877770529512774,
     "bboxTop": 52.421073984423955,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "72 MW",
@@ -79172,8 +79172,8 @@
   "OS WESTHAVEN 10-2i": {
     "bboxBottom": 52.3898924981377,
     "bboxLeft": 4.847082650418532,
-    "bboxRight": 4.86971396540173,
-    "bboxTop": 52.409351995584196,
+    "bboxRight": 4.869713965401731,
+    "bboxTop": 52.409351995584146,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "72 MW",
     "existingTransportCapacityWithdrawal": "39 MW",
@@ -79618,9 +79618,9 @@
     "yearSolvedWithdrawal": "2035"
   },
   "OS WESTWOUD 10-4i": {
-    "bboxBottom": 52.63588035284299,
+    "bboxBottom": 52.63588035284296,
     "bboxLeft": 5.036066714491565,
-    "bboxRight": 5.226407338218706,
+    "bboxRight": 5.226407338218705,
     "bboxTop": 52.74371433765783,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "39 MW",
@@ -80144,7 +80144,7 @@
     "bboxBottom": 52.36746068863601,
     "bboxLeft": 4.7950919699835355,
     "bboxRight": 4.904696652390366,
-    "bboxTop": 52.4052528534433,
+    "bboxTop": 52.40525285344329,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "68 MW",
     "existingTransportCapacityWithdrawal": "68 MW",
@@ -80589,9 +80589,9 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS WINSELINGSEWEG 10-1i": {
-    "bboxBottom": 51.82421392102254,
+    "bboxBottom": 51.824213921022555,
     "bboxLeft": 5.5656359365508115,
-    "bboxRight": 5.8964152611806515,
+    "bboxRight": 5.896415261180651,
     "bboxTop": 51.91138508865026,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "98 MW",
@@ -81022,10 +81022,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS WINSELINGSEWEG 10-2i": {
-    "bboxBottom": 51.73882312041791,
+    "bboxBottom": 51.738823120417884,
     "bboxLeft": 5.816917913125846,
-    "bboxRight": 5.992066971936541,
-    "bboxTop": 51.84569641118411,
+    "bboxRight": 5.9920669719365405,
+    "bboxTop": 51.84569641118409,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "55 MW",
     "existingTransportCapacityWithdrawal": "27 MW",
@@ -81455,10 +81455,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS WINSELINGSEWEG 10-3i": {
-    "bboxBottom": 51.799750795194264,
-    "bboxLeft": 5.723747735429299,
+    "bboxBottom": 51.79975079519423,
+    "bboxLeft": 5.7237477354293,
     "bboxRight": 6.063485553200236,
-    "bboxTop": 51.88535272557553,
+    "bboxTop": 51.88535272557554,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "65 MW",
     "existingTransportCapacityWithdrawal": "33 MW",
@@ -81905,8 +81905,8 @@
   "OS WINTERSWIJK 10-1i": {
     "bboxBottom": 51.89606333668845,
     "bboxLeft": 6.552460463830549,
-    "bboxRight": 6.832801617279237,
-    "bboxTop": 52.05792612667931,
+    "bboxRight": 6.832801617279239,
+    "bboxTop": 52.05792612667929,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "114 MW",
     "existingTransportCapacityWithdrawal": "57 MW",
@@ -82336,10 +82336,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS WOLVEGA 10-2i": {
-    "bboxBottom": 52.80085487188023,
+    "bboxBottom": 52.80085487188022,
     "bboxLeft": 5.840016418897893,
-    "bboxRight": 6.233824101763738,
-    "bboxTop": 52.9430136540547,
+    "bboxRight": 6.233824101763739,
+    "bboxTop": 52.943013654054674,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "83 MW",
     "existingTransportCapacityWithdrawal": "55 MW",
@@ -82439,8 +82439,8 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS WORMERVEER 50-1i": {
-    "bboxBottom": 52.46985011781848,
-    "bboxLeft": 4.771001598667688,
+    "bboxBottom": 52.46985011781846,
+    "bboxLeft": 4.771001598667686,
     "bboxRight": 4.877156065576447,
     "bboxTop": 52.52483027395301,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -82947,9 +82947,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS WOUDHUIS 10-1i": {
-    "bboxBottom": 51.99200781151943,
-    "bboxLeft": 5.980895517718039,
-    "bboxRight": 6.116461210568853,
+    "bboxBottom": 51.992007811519414,
+    "bboxLeft": 5.98089551771804,
+    "bboxRight": 6.116461210568855,
     "bboxTop": 52.23887553612515,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "109 MW",
@@ -83395,10 +83395,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS WOUDHUIS 10-2i": {
-    "bboxBottom": 52.1523696751878,
-    "bboxLeft": 5.946173445009422,
-    "bboxRight": 6.194369727525949,
-    "bboxTop": 52.279589033231,
+    "bboxBottom": 52.152369675187785,
+    "bboxLeft": 5.946173445009423,
+    "bboxRight": 6.19436972752595,
+    "bboxTop": 52.27958903323102,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "109 MW",
     "existingTransportCapacityWithdrawal": "73 MW",
@@ -83843,10 +83843,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "OS ZAANDAM NOORD 50-1i": {
-    "bboxBottom": 52.41666216730581,
-    "bboxLeft": 4.80641996833792,
-    "bboxRight": 4.862805016717145,
-    "bboxTop": 52.482553608738826,
+    "bboxBottom": 52.41666216730576,
+    "bboxLeft": 4.806419968337919,
+    "bboxRight": 4.862805016717144,
+    "bboxTop": 52.482553608738804,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -83862,7 +83862,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS ZAANDAM NOORD 10-1i",
-        "projectPhase": "inProgress",
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "2",
         "scheduleDescription": "Eerste inschatting",
@@ -84306,8 +84306,8 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS ZAANDAM WEST 10-1i": {
-    "bboxBottom": 52.41853645101001,
-    "bboxLeft": 4.726099463195226,
+    "bboxBottom": 52.41853645101,
+    "bboxLeft": 4.726099463195225,
     "bboxRight": 4.857177958898459,
     "bboxTop": 52.447314484825206,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -84754,10 +84754,10 @@
     "yearSolvedWithdrawal": "2028"
   },
   "OS ZALTBOMMEL 10-1i": {
-    "bboxBottom": 51.73358070668235,
+    "bboxBottom": 51.73358070668233,
     "bboxLeft": 5.125709762904013,
     "bboxRight": 5.451612577228835,
-    "bboxTop": 51.852961080492385,
+    "bboxTop": 51.85296108049236,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "64 MW",
     "existingTransportCapacityWithdrawal": "64 MW",
@@ -85202,10 +85202,10 @@
     "yearSolvedWithdrawal": "2035"
   },
   "OS ZALTBOMMEL 10-2i": {
-    "bboxBottom": 51.7413745171912,
+    "bboxBottom": 51.74137451719117,
     "bboxLeft": 5.000363907649196,
     "bboxRight": 5.369285341253441,
-    "bboxTop": 51.83403639152105,
+    "bboxTop": 51.83403639152109,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "58 MW",
     "existingTransportCapacityWithdrawal": "58 MW",
@@ -85637,8 +85637,8 @@
   "OS ZALTBOMMEL 20-4i": {
     "bboxBottom": 51.78878895783571,
     "bboxLeft": 5.078692836985859,
-    "bboxRight": 5.275206229534415,
-    "bboxTop": 51.8588238323075,
+    "bboxRight": 5.275206229534416,
+    "bboxTop": 51.858823832307465,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "145 MW",
     "existingTransportCapacityWithdrawal": "94 MW",
@@ -86068,10 +86068,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ZALTBOMMEL 20-5i": {
-    "bboxBottom": 51.73671787213978,
-    "bboxLeft": 5.142364068643187,
-    "bboxRight": 5.391790840535805,
-    "bboxTop": 51.88785461999833,
+    "bboxBottom": 51.73671787213976,
+    "bboxLeft": 5.142364068643188,
+    "bboxRight": 5.3917908405358075,
+    "bboxTop": 51.88785461999829,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "145 MW",
     "existingTransportCapacityWithdrawal": "94 MW",
@@ -86502,9 +86502,9 @@
   },
   "OS ZEEWOLDE 10-1i": {
     "bboxBottom": 52.26280910532788,
-    "bboxLeft": 5.293976183300543,
+    "bboxLeft": 5.293976183300544,
     "bboxRight": 5.595658044831059,
-    "bboxTop": 52.41080429189937,
+    "bboxTop": 52.41080429189931,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "42 MW",
     "existingTransportCapacityWithdrawal": "42 MW",
@@ -86935,9 +86935,9 @@
   },
   "OS ZEEWOLDE 20KV 20-7i": {
     "bboxBottom": 52.25261251562151,
-    "bboxLeft": 5.2546696371189405,
+    "bboxLeft": 5.254669637118941,
     "bboxRight": 5.591699926255499,
-    "bboxTop": 52.49804415735503,
+    "bboxTop": 52.49804415735502,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "100 MW",
     "existingTransportCapacityWithdrawal": "100 MW",
@@ -87368,9 +87368,9 @@
   },
   "OS ZEEWOLDE 20KV 20-8i": {
     "bboxBottom": 52.30880529001686,
-    "bboxLeft": 5.301244499218823,
+    "bboxLeft": 5.301244499218822,
     "bboxRight": 5.54522462189671,
-    "bboxTop": 52.44174353433585,
+    "bboxTop": 52.44174353433582,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -87800,10 +87800,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ZEEWOLDE 20KV 20-9i": {
-    "bboxBottom": 52.32109791229786,
+    "bboxBottom": 52.32109791229783,
     "bboxLeft": 5.347883104755576,
-    "bboxRight": 5.54716077628422,
-    "bboxTop": 52.44467533485368,
+    "bboxRight": 5.547160776284221,
+    "bboxTop": 52.44467533485365,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -88234,7 +88234,7 @@
   },
   "OS ZEVENAAR 10-1i": {
     "bboxBottom": 51.88531022081052,
-    "bboxLeft": 5.988201792841626,
+    "bboxLeft": 5.988201792841625,
     "bboxRight": 6.200801271822871,
     "bboxTop": 51.99620308306105,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -88666,10 +88666,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ZEVENAAR 10-3i": {
-    "bboxBottom": 51.84072164075818,
-    "bboxLeft": 5.953049434021771,
-    "bboxRight": 6.236537273052749,
-    "bboxTop": 52.01502445025287,
+    "bboxBottom": 51.84072164075813,
+    "bboxLeft": 5.95304943402177,
+    "bboxRight": 6.236537273052748,
+    "bboxTop": 52.01502445025283,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "127 MW",
     "existingTransportCapacityWithdrawal": "64 MW",
@@ -89114,9 +89114,9 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS ZEVENHUIZEN 10-1i": {
-    "bboxBottom": 51.96761414513254,
+    "bboxBottom": 51.967614145132515,
     "bboxLeft": 4.542954243737708,
-    "bboxRight": 4.6303688729332775,
+    "bboxRight": 4.630368872933276,
     "bboxTop": 52.065540909290604,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "30 MW",
@@ -89307,10 +89307,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ZEVENHUIZEN 10-2i": {
-    "bboxBottom": 52.007640218846596,
+    "bboxBottom": 52.00764021884658,
     "bboxLeft": 4.55641647256896,
     "bboxRight": 6.346977042780277,
-    "bboxTop": 53.12619524206217,
+    "bboxTop": 53.126195242062124,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "30 MW",
     "existingTransportCapacityWithdrawal": "30 MW",
@@ -89515,7 +89515,7 @@
     "yearSolvedWithdrawal": "2027"
   },
   "OS ZOETERWOUDE 10-2i": {
-    "bboxBottom": 52.04977979363973,
+    "bboxBottom": 52.04977979363974,
     "bboxLeft": 4.467344093260084,
     "bboxRight": 4.603990546501355,
     "bboxTop": 52.16578067082205,
@@ -90156,10 +90156,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ZORGVLIED 20-4i": {
-    "bboxBottom": 52.31824801066659,
+    "bboxBottom": 52.31824801066658,
     "bboxLeft": 4.844208627920078,
     "bboxRight": 4.9142814976782265,
-    "bboxTop": 52.35144989108434,
+    "bboxTop": 52.35144989108432,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "110 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -90606,8 +90606,8 @@
   "OS ZUIDBROEK 20-1i": {
     "bboxBottom": 52.215056614940764,
     "bboxLeft": 5.881353743678566,
-    "bboxRight": 6.040028603505862,
-    "bboxTop": 52.276813250456506,
+    "bboxRight": 6.040028603505863,
+    "bboxTop": 52.27681325045647,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "132 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -91037,10 +91037,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ZUIDERVELD 10-1i": {
-    "bboxBottom": 52.444899536298315,
+    "bboxBottom": 52.444899536298294,
     "bboxLeft": 5.405939101528388,
     "bboxRight": 5.65299481441901,
-    "bboxTop": 52.549578417973,
+    "bboxTop": 52.549578417972995,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "69 MW",
     "existingTransportCapacityWithdrawal": "69 MW",
@@ -91485,10 +91485,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "OS ZUILICHEM 20-1i": {
-    "bboxBottom": 51.77907006688782,
+    "bboxBottom": 51.779070066887805,
     "bboxLeft": 4.999934089803545,
     "bboxRight": 5.229923683111688,
-    "bboxTop": 51.9016903289214,
+    "bboxTop": 51.90169032892137,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -91934,9 +91934,9 @@
   },
   "OS ZUTPHEN 10-1i": {
     "bboxBottom": 52.099146484224754,
-    "bboxLeft": 6.08992018120049,
-    "bboxRight": 6.237693980443639,
-    "bboxTop": 52.185842620382914,
+    "bboxLeft": 6.089920181200491,
+    "bboxRight": 6.23769398044364,
+    "bboxTop": 52.185842620382886,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "57 MW",
     "existingTransportCapacityWithdrawal": "57 MW",
@@ -92381,10 +92381,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ZUTPHEN 10-2i": {
-    "bboxBottom": 52.061337046409264,
+    "bboxBottom": 52.06133704640927,
     "bboxLeft": 6.156078707465875,
     "bboxRight": 6.407053219371549,
-    "bboxTop": 52.24536240504851,
+    "bboxTop": 52.24536240504846,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -92814,8 +92814,8 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ZUTPHEN 20-3i": {
-    "bboxBottom": 52.14809849389595,
-    "bboxLeft": 6.178297626129802,
+    "bboxBottom": 52.1480984938959,
+    "bboxLeft": 6.178297626129805,
     "bboxRight": 6.215912715394486,
     "bboxTop": 52.239657866076655,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -93249,8 +93249,8 @@
   "OS Zaandijk 10kV totaal": {
     "bboxBottom": 52.42929121021181,
     "bboxLeft": 4.674848021085254,
-    "bboxRight": 4.87436169064885,
-    "bboxTop": 52.48714377627967,
+    "bboxRight": 4.874361690648849,
+    "bboxTop": 52.487143776279616,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -94278,10 +94278,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "Schiphol Oost": {
-    "bboxBottom": 52.2449018330615,
-    "bboxLeft": 4.73868244788976,
+    "bboxBottom": 52.24490183306148,
+    "bboxLeft": 4.738682447889758,
     "bboxRight": 4.859194790656306,
-    "bboxTop": 52.310945682459604,
+    "bboxTop": 52.31094568245963,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -94759,7 +94759,7 @@
     "bboxBottom": 52.62972949419265,
     "bboxLeft": 5.771892761283945,
     "bboxRight": 5.983828011805401,
-    "bboxTop": 52.81670324538665,
+    "bboxTop": 52.81670324538662,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",

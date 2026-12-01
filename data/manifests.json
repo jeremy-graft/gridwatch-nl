@@ -1,7 +1,7 @@
 {
   "dataUpdate": {
-    "executedOn": "2026-11-16T14:30:05.200121Z",
-    "id": "0acc8b7d-86ef-40fd-bf50-36031dba1aa5"
+    "executedOn": "2026-12-01T16:15:03.90278Z",
+    "id": "7166d931-8ba8-4562-86c8-a5202c298c12"
   },
   "gridOperatorUpdates": [
     {
@@ -92,13 +92,13 @@
       "category": "Jaartal congestie opgelost",
       "categoryShort": "JC",
       "gridOperator": "Stedin",
-      "updatedAt": "2026-10-30T01:00:00+01:00"
+      "updatedAt": "2026-11-24T01:00:00+01:00"
     },
     {
       "category": "Kleurinformatie",
       "categoryShort": "KI",
       "gridOperator": "Stedin",
-      "updatedAt": "2026-10-30T01:00:00+01:00"
+      "updatedAt": "2026-11-24T01:00:00+01:00"
     },
     {
       "category": "Netuitbreidingen",

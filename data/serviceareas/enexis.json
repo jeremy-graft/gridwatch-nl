@@ -1,9 +1,9 @@
 {
   "AMLM": {
-    "bboxBottom": 52.31648532441076,
+    "bboxBottom": 52.31648532441074,
     "bboxLeft": 6.498825011153093,
-    "bboxRight": 6.6814554253638185,
-    "bboxTop": 52.410161052208,
+    "bboxRight": 6.681455425363817,
+    "bboxTop": 52.410161052208004,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "78.5 MW",
     "existingTransportCapacityWithdrawal": "83.6 MW",
@@ -88,10 +88,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "AMLU": {
-    "bboxBottom": 52.26611659875732,
-    "bboxLeft": 6.57311807944469,
-    "bboxRight": 6.720563189813221,
-    "bboxTop": 52.39615066522014,
+    "bboxBottom": 52.26611659875729,
+    "bboxLeft": 6.573118079444691,
+    "bboxRight": 6.720563189813223,
+    "bboxTop": 52.39615066522011,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "62.4 MW",
     "existingTransportCapacityWithdrawal": "65.6 MW",
@@ -176,7 +176,7 @@
     "yearSolvedWithdrawal": "2028"
   },
   "ARI": {
-    "bboxBottom": 51.473636715405,
+    "bboxBottom": 51.47363671540498,
     "bboxLeft": 5.517576501269958,
     "bboxRight": 5.852573702735848,
     "bboxTop": 51.60857659910125,
@@ -492,7 +492,7 @@
     "bboxBottom": 51.72085108852641,
     "bboxLeft": 4.679152823527643,
     "bboxRight": 4.977336434143301,
-    "bboxTop": 51.828314499560456,
+    "bboxTop": 51.82831449956041,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "21.6 MW",
     "existingTransportCapacityWithdrawal": "21.6 MW",
@@ -802,10 +802,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "BD": {
-    "bboxBottom": 51.48143319964486,
+    "bboxBottom": 51.48143319964483,
     "bboxLeft": 4.685266511603096,
     "bboxRight": 4.901575907785271,
-    "bboxTop": 51.668138716873145,
+    "bboxTop": 51.66813871687312,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "174.2 MW",
     "existingTransportCapacityWithdrawal": "187.1 MW",
@@ -1115,10 +1115,10 @@
     "yearSolvedWithdrawal": "2028"
   },
   "BEEK": {
-    "bboxBottom": 50.76478889395585,
-    "bboxLeft": 5.725907170326456,
+    "bboxBottom": 50.7647888939558,
+    "bboxLeft": 5.7259071703264555,
     "bboxRight": 5.8531906072039215,
-    "bboxTop": 50.96503013334832,
+    "bboxTop": 50.965030133348286,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "129.2 MW",
     "existingTransportCapacityWithdrawal": "43.2 MW",
@@ -1308,10 +1308,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "BELF": {
-    "bboxBottom": 50.938464040847656,
+    "bboxBottom": 50.93846404084762,
     "bboxLeft": 5.798584677536182,
     "bboxRight": 6.173206572925555,
-    "bboxTop": 51.39122490296185,
+    "bboxTop": 51.391224902961795,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "79.8 MW",
     "existingTransportCapacityWithdrawal": "86.4 MW",
@@ -1486,8 +1486,8 @@
     "yearSolvedWithdrawal": "2026"
   },
   "BGMR": {
-    "bboxBottom": 52.71831433257609,
-    "bboxLeft": 6.711553460686699,
+    "bboxBottom": 52.718314332576064,
+    "bboxLeft": 6.711553460686701,
     "bboxRight": 7.047371060324252,
     "bboxTop": 52.84905992531837,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
@@ -1664,10 +1664,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "BL": {
-    "bboxBottom": 52.76446940710664,
+    "bboxBottom": 52.76446940710661,
     "bboxLeft": 6.129887926450186,
-    "bboxRight": 6.768786987367167,
-    "bboxTop": 53.002877604900696,
+    "bboxRight": 6.768786987367168,
+    "bboxTop": 53.00287760490067,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "172.8 MW",
     "existingTransportCapacityWithdrawal": "172.8 MW",
@@ -1827,10 +1827,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "BLER": {
-    "bboxBottom": 51.33301392348726,
-    "bboxLeft": 6.074050690251011,
+    "bboxBottom": 51.33301392348723,
+    "bboxLeft": 6.074050690251008,
     "bboxRight": 6.226769269148491,
-    "bboxTop": 51.44652774959864,
+    "bboxTop": 51.446527749598644,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "110.2 MW",
     "existingTransportCapacityWithdrawal": "122.4 MW",
@@ -2020,8 +2020,8 @@
     "yearSolvedWithdrawal": "2031"
   },
   "BOEK": {
-    "bboxBottom": 51.34231520043447,
-    "bboxLeft": 6.023444437035721,
+    "bboxBottom": 51.342315200434435,
+    "bboxLeft": 6.023444437035722,
     "bboxRight": 6.132816447210889,
     "bboxTop": 51.43604262143704,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
@@ -2214,9 +2214,9 @@
   },
   "BORN": {
     "bboxBottom": 50.995018376506216,
-    "bboxLeft": 5.75800232349278,
-    "bboxRight": 5.889750307651573,
-    "bboxTop": 51.10360168358106,
+    "bboxLeft": 5.758002323492781,
+    "bboxRight": 5.889750307651574,
+    "bboxTop": 51.10360168358104,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "140.4 MW",
     "existingTransportCapacityWithdrawal": "140.8 MW",
@@ -2407,7 +2407,7 @@
   },
   "BOSP": {
     "bboxBottom": 50.833218163637085,
-    "bboxLeft": 5.638866056305383,
+    "bboxLeft": 5.6388660563053845,
     "bboxRight": 5.69601436440306,
     "bboxTop": 50.88182049702889,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
@@ -2584,8 +2584,8 @@
     "yearSolvedWithdrawal": "2026"
   },
   "BOZ": {
-    "bboxBottom": 51.48144866995281,
-    "bboxLeft": 4.191684887533369,
+    "bboxBottom": 51.481448669952776,
+    "bboxLeft": 4.19168488753337,
     "bboxRight": 4.3879140548136695,
     "bboxTop": 51.63401442676382,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
@@ -2885,7 +2885,7 @@
     "bboxBottom": 51.42431151055924,
     "bboxLeft": 5.157975022899723,
     "bboxRight": 5.556999191512869,
-    "bboxTop": 51.552820793855695,
+    "bboxTop": 51.552820793855645,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "90.2 MW",
     "existingTransportCapacityWithdrawal": "101.1 MW",
@@ -3198,7 +3198,7 @@
     "bboxBottom": 51.14303305061477,
     "bboxLeft": 5.786879302668044,
     "bboxRight": 6.020190437587999,
-    "bboxTop": 51.33066527306972,
+    "bboxTop": 51.33066527306969,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "173.2 MW",
     "existingTransportCapacityWithdrawal": "174.9 MW",
@@ -3214,13 +3214,13 @@
         "gridOperator": "Enexis",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op Buggenum",
-        "projectPhase": "inProgress",
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "",
         "scheduleDescription": null,
         "source": "Laatste inzichten",
         "startDate": null,
-        "year": "2026"
+        "year": "2033"
       },
       {
         "dateString": "2035 - 2038",
@@ -3388,10 +3388,10 @@
     "yearSolvedWithdrawal": "2034"
   },
   "BXT": {
-    "bboxBottom": 51.51639526185224,
+    "bboxBottom": 51.51639526185223,
     "bboxLeft": 5.2410159745090095,
     "bboxRight": 5.405201303113507,
-    "bboxTop": 51.63651173590162,
+    "bboxTop": 51.6365117359016,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "37.5 MW",
     "existingTransportCapacityWithdrawal": "41.6 MW",
@@ -3701,10 +3701,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "CALF": {
-    "bboxBottom": 51.40238363546643,
-    "bboxLeft": 6.05686355069941,
-    "bboxRight": 6.105038688971101,
-    "bboxTop": 51.43410618794954,
+    "bboxBottom": 51.4023836354664,
+    "bboxLeft": 6.056863550699411,
+    "bboxRight": 6.105038688971102,
+    "bboxTop": 51.43410618794948,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "66.2 MW",
     "existingTransportCapacityWithdrawal": "79.5 MW",
@@ -3897,7 +3897,7 @@
     "bboxBottom": 51.73009448163147,
     "bboxLeft": 5.777121500978713,
     "bboxRight": 5.873130860524798,
-    "bboxTop": 51.75931737653253,
+    "bboxTop": 51.75931737653251,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "41.5 MW",
     "existingTransportCapacityWithdrawal": "41.5 MW",
@@ -4074,8 +4074,8 @@
   "CVD": {
     "bboxBottom": 52.58864024377669,
     "bboxLeft": 6.571901826067376,
-    "bboxRight": 6.8546801435819456,
-    "bboxTop": 52.77916158887458,
+    "bboxRight": 6.854680143581946,
+    "bboxTop": 52.77916158887455,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "154.4 MW",
     "existingTransportCapacityWithdrawal": "156.6 MW",
@@ -4235,10 +4235,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "DDV": {
-    "bboxBottom": 52.56886811347039,
+    "bboxBottom": 52.568868113470366,
     "bboxLeft": 6.366385809737707,
-    "bboxRight": 6.633382085128668,
-    "bboxTop": 52.67194172380954,
+    "bboxRight": 6.633382085128667,
+    "bboxTop": 52.67194172380952,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "43.2 MW",
     "existingTransportCapacityWithdrawal": "43.2 MW",
@@ -4338,7 +4338,7 @@
     "yearSolvedWithdrawal": "2026"
   },
   "DTO": {
-    "bboxBottom": 51.58929272409183,
+    "bboxBottom": 51.589292724091806,
     "bboxLeft": 4.252947716456062,
     "bboxRight": 4.447296838013163,
     "bboxTop": 51.68486596759043,
@@ -4651,10 +4651,10 @@
     "yearSolvedWithdrawal": "2028"
   },
   "DVTB": {
-    "bboxBottom": 52.21982058292051,
+    "bboxBottom": 52.21982058292049,
     "bboxLeft": 6.124533840458777,
-    "bboxRight": 6.381911745098492,
-    "bboxTop": 52.30881394327984,
+    "bboxRight": 6.381911745098491,
+    "bboxTop": 52.3088139432798,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "69.7 MW",
     "existingTransportCapacityWithdrawal": "72 MW",
@@ -4769,9 +4769,9 @@
     "yearSolvedWithdrawal": "2029"
   },
   "DVTP": {
-    "bboxBottom": 52.227128822925536,
+    "bboxBottom": 52.227128822925515,
     "bboxLeft": 6.101063932666167,
-    "bboxRight": 6.290731838191492,
+    "bboxRight": 6.290731838191493,
     "bboxTop": 52.322443491127956,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "62.4 MW",
@@ -4946,8 +4946,8 @@
   },
   "EHAVO": {
     "bboxBottom": 53.35003167953818,
-    "bboxLeft": 6.716807916713717,
-    "bboxRight": 6.8905763487656495,
+    "bboxLeft": 6.7168079167137185,
+    "bboxRight": 6.890576348765651,
     "bboxTop": 53.466012295630556,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "155.5 MW",
@@ -5018,10 +5018,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "EHVN": {
-    "bboxBottom": 51.42908101845448,
+    "bboxBottom": 51.42908101845445,
     "bboxLeft": 5.369559398308845,
-    "bboxRight": 5.497555752404822,
-    "bboxTop": 51.497939772739755,
+    "bboxRight": 5.497555752404823,
+    "bboxTop": 51.49793977273973,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "108.9 MW",
     "existingTransportCapacityWithdrawal": "111.1 MW",
@@ -5331,10 +5331,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "EHVO": {
-    "bboxBottom": 51.397385856155324,
-    "bboxLeft": 5.45457342219827,
+    "bboxBottom": 51.39738585615529,
+    "bboxLeft": 5.454573422198271,
     "bboxRight": 5.638798285545429,
-    "bboxTop": 51.51133430765492,
+    "bboxTop": 51.51133430765491,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "190.2 MW",
     "existingTransportCapacityWithdrawal": "207.3 MW",
@@ -5350,13 +5350,13 @@
         "gridOperator": "Enexis",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op Eindhoven Oost",
-        "projectPhase": "approved",
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "",
         "scheduleDescription": null,
         "source": "Laatste inzichten",
         "startDate": null,
-        "year": "2099"
+        "year": "2030"
       },
       {
         "dateString": "2026",
@@ -5645,9 +5645,9 @@
   },
   "EHVW": {
     "bboxBottom": 51.4029632479184,
-    "bboxLeft": 5.3109812548310416,
+    "bboxLeft": 5.310981254831041,
     "bboxRight": 5.481081844129197,
-    "bboxTop": 51.47340112856909,
+    "bboxTop": 51.47340112856906,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "68 MW",
     "existingTransportCapacityWithdrawal": "77.5 MW",
@@ -5957,10 +5957,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "EHVZ": {
-    "bboxBottom": 51.26228572985175,
+    "bboxBottom": 51.26228572985173,
     "bboxLeft": 5.363198710229986,
     "bboxRight": 5.54461253093181,
-    "bboxTop": 51.42205129546018,
+    "bboxTop": 51.42205129546017,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "158.4 MW",
     "existingTransportCapacityWithdrawal": "166.8 MW",
@@ -6273,7 +6273,7 @@
     "bboxBottom": 52.772824412728035,
     "bboxLeft": 6.716033396731893,
     "bboxRight": 7.092739665529197,
-    "bboxTop": 52.91404105583651,
+    "bboxTop": 52.91404105583648,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "43.7 MW",
     "existingTransportCapacityWithdrawal": "45.5 MW",
@@ -6448,10 +6448,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "ERD": {
-    "bboxBottom": 51.521296239629805,
-    "bboxLeft": 5.353454185971862,
+    "bboxBottom": 51.521296239629784,
+    "bboxLeft": 5.353454185971863,
     "bboxRight": 5.607865371487276,
-    "bboxTop": 51.70708283626572,
+    "bboxTop": 51.7070828362657,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "142.7 MW",
     "existingTransportCapacityWithdrawal": "151.8 MW",
@@ -6761,9 +6761,9 @@
     "yearSolvedWithdrawal": "2028"
   },
   "ESDH": {
-    "bboxBottom": 52.20519611860584,
-    "bboxLeft": 6.819538505709812,
-    "bboxRight": 6.903447458368923,
+    "bboxBottom": 52.2051961186058,
+    "bboxLeft": 6.819538505709814,
+    "bboxRight": 6.903447458368922,
     "bboxTop": 52.26291326198664,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "69.1 MW",
@@ -6851,8 +6851,8 @@
   "ESDM": {
     "bboxBottom": 52.15097342881974,
     "bboxLeft": 6.75589271015144,
-    "bboxRight": 6.867909101521267,
-    "bboxTop": 52.243657056133756,
+    "bboxRight": 6.867909101521268,
+    "bboxTop": 52.24365705613373,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "41.8 MW",
     "existingTransportCapacityWithdrawal": "41.8 MW",
@@ -6952,10 +6952,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "ESDV": {
-    "bboxBottom": 52.200589582444344,
+    "bboxBottom": 52.20058958244432,
     "bboxLeft": 6.8318475224651,
-    "bboxRight": 6.981100052502817,
-    "bboxTop": 52.283903483228514,
+    "bboxRight": 6.981100052502816,
+    "bboxTop": 52.283903483228485,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "62.4 MW",
     "existingTransportCapacityWithdrawal": "64.5 MW",
@@ -7055,10 +7055,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "ESDW": {
-    "bboxBottom": 52.16120591785049,
-    "bboxLeft": 6.831308963761095,
+    "bboxBottom": 52.16120591785044,
+    "bboxLeft": 6.831308963761093,
     "bboxRight": 6.9709031351130175,
-    "bboxTop": 52.228607569903694,
+    "bboxTop": 52.22860756990368,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "43.6 MW",
     "existingTransportCapacityWithdrawal": "43.6 MW",
@@ -7158,10 +7158,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "ETN": {
-    "bboxBottom": 51.42201444647587,
-    "bboxLeft": 4.4933484290143895,
-    "bboxRight": 4.760023281296754,
-    "bboxTop": 51.630406730082456,
+    "bboxBottom": 51.42201444647585,
+    "bboxLeft": 4.49334842901439,
+    "bboxRight": 4.760023281296753,
+    "bboxTop": 51.630406730082406,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "173.6 MW",
     "existingTransportCapacityWithdrawal": "181.3 MW",
@@ -7471,10 +7471,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "GENN": {
-    "bboxBottom": 51.63295758478641,
+    "bboxBottom": 51.63295758478638,
     "bboxLeft": 5.864468842426048,
-    "bboxRight": 6.070544901830923,
-    "bboxTop": 51.77859045457155,
+    "bboxRight": 6.0705449018309245,
+    "bboxTop": 51.778590454571535,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "86.4 MW",
     "existingTransportCapacityWithdrawal": "86.4 MW",
@@ -7649,10 +7649,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "GLTK": {
-    "bboxBottom": 52.87185335387707,
+    "bboxBottom": 52.87185335387704,
     "bboxLeft": 6.5502334495712935,
-    "bboxRight": 6.927946226945896,
-    "bboxTop": 53.06419193955015,
+    "bboxRight": 6.927946226945897,
+    "bboxTop": 53.06419193955012,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "113.2 MW",
     "existingTransportCapacityWithdrawal": "117 MW",
@@ -7752,10 +7752,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "GNBH": {
-    "bboxBottom": 53.18462903925559,
+    "bboxBottom": 53.18462903925557,
     "bboxLeft": 6.532057701895471,
-    "bboxRight": 6.662564721378179,
-    "bboxTop": 53.27411958206208,
+    "bboxRight": 6.66256472137818,
+    "bboxTop": 53.27411958206202,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "106.9 MW",
     "existingTransportCapacityWithdrawal": "108.1 MW",
@@ -7840,10 +7840,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "GNBS": {
-    "bboxBottom": 53.21569441327887,
+    "bboxBottom": 53.21569441327885,
     "bboxLeft": 6.542293774612148,
-    "bboxRight": 6.59826193944598,
-    "bboxTop": 53.242982336370616,
+    "bboxRight": 6.5982619394459805,
+    "bboxTop": 53.24298233637063,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "41 MW",
     "existingTransportCapacityWithdrawal": "41 MW",
@@ -7945,8 +7945,8 @@
   "GNHK": {
     "bboxBottom": 53.179480716933895,
     "bboxLeft": 6.463225756020283,
-    "bboxRight": 6.5757892676507606,
-    "bboxTop": 53.25904150838331,
+    "bboxRight": 6.575789267650762,
+    "bboxTop": 53.2590415083833,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "86.4 MW",
     "existingTransportCapacityWithdrawal": "86.4 MW",
@@ -8031,10 +8031,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "GNHU": {
-    "bboxBottom": 53.116297743680796,
-    "bboxLeft": 6.54955188251133,
-    "bboxRight": 6.835217795139012,
-    "bboxTop": 53.322274807981785,
+    "bboxBottom": 53.11629774368078,
+    "bboxLeft": 6.549551882511333,
+    "bboxRight": 6.835217795139013,
+    "bboxTop": 53.322274807981756,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "86.2 MW",
     "existingTransportCapacityWithdrawal": "86.2 MW",
@@ -8134,10 +8134,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "GO": {
-    "bboxBottom": 52.16316630338368,
-    "bboxLeft": 6.416395241612497,
+    "bboxBottom": 52.163166303383655,
+    "bboxLeft": 6.416395241612498,
     "bboxRight": 6.71238776634234,
-    "bboxTop": 52.335451954380574,
+    "bboxTop": 52.33545195438053,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "72.2 MW",
     "existingTransportCapacityWithdrawal": "72.2 MW",
@@ -8208,9 +8208,9 @@
   },
   "GT": {
     "bboxBottom": 51.634859543770006,
-    "bboxLeft": 4.698553145367008,
-    "bboxRight": 5.024909248855268,
-    "bboxTop": 51.80135698718003,
+    "bboxLeft": 4.698553145367009,
+    "bboxRight": 5.024909248855266,
+    "bboxTop": 51.80135698717999,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "127.7 MW",
     "existingTransportCapacityWithdrawal": "134.9 MW",
@@ -8520,9 +8520,9 @@
     "yearSolvedWithdrawal": "2030"
   },
   "HBG": {
-    "bboxBottom": 52.118104771700516,
-    "bboxLeft": 6.624347345011306,
-    "bboxRight": 6.889750259896986,
+    "bboxBottom": 52.118104771700494,
+    "bboxLeft": 6.624347345011307,
+    "bboxRight": 6.889750259896989,
     "bboxTop": 52.20633143274621,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "41 MW",
@@ -8608,10 +8608,10 @@
     "yearSolvedWithdrawal": "2030"
   },
   "HDB": {
-    "bboxBottom": 52.48358147896905,
-    "bboxLeft": 6.493268655083232,
+    "bboxBottom": 52.48358147896902,
+    "bboxLeft": 6.4932686550832335,
     "bboxRight": 6.766692023326292,
-    "bboxTop": 52.64359807578847,
+    "bboxTop": 52.643598075788454,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "47.1 MW",
     "existingTransportCapacityWithdrawal": "51 MW",
@@ -8728,7 +8728,7 @@
   "HEER": {
     "bboxBottom": 50.754765008014985,
     "bboxLeft": 5.68206195697431,
-    "bboxRight": 5.803695958179324,
+    "bboxRight": 5.803695958179323,
     "bboxTop": 50.9074592087421,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "40 MW",
@@ -8920,9 +8920,9 @@
   },
   "HELD": {
     "bboxBottom": 51.23030419591872,
-    "bboxLeft": 5.840193687883533,
+    "bboxLeft": 5.840193687883534,
     "bboxRight": 6.069315033134406,
-    "bboxTop": 51.394677035993794,
+    "bboxTop": 51.39467703599378,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "158.6 MW",
     "existingTransportCapacityWithdrawal": "172.8 MW",
@@ -9113,9 +9113,9 @@
   },
   "HGLB": {
     "bboxBottom": 52.191064897984056,
-    "bboxLeft": 6.681044667425653,
+    "bboxLeft": 6.681044667425654,
     "bboxRight": 6.862026995503651,
-    "bboxTop": 52.273246419223206,
+    "bboxTop": 52.27324641922318,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "37.9 MW",
     "existingTransportCapacityWithdrawal": "38.3 MW",
@@ -9200,10 +9200,10 @@
     "yearSolvedWithdrawal": "2028"
   },
   "HGLW": {
-    "bboxBottom": 52.20518030637361,
-    "bboxLeft": 6.616862125977796,
+    "bboxBottom": 52.20518030637362,
+    "bboxLeft": 6.616862125977798,
     "bboxRight": 6.9189623128381745,
-    "bboxTop": 52.36129101056615,
+    "bboxTop": 52.36129101056613,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "101.7 MW",
     "existingTransportCapacityWithdrawal": "102 MW",
@@ -9290,8 +9290,8 @@
   "HGV": {
     "bboxBottom": 52.61395567145393,
     "bboxLeft": 6.159030294491577,
-    "bboxRight": 6.685783688952584,
-    "bboxTop": 52.805829496808386,
+    "bboxRight": 6.6857836889525855,
+    "bboxTop": 52.80582949680837,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "97.5 MW",
     "existingTransportCapacityWithdrawal": "103.8 MW",
@@ -9481,10 +9481,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "HMO": {
-    "bboxBottom": 51.41776270589421,
-    "bboxLeft": 5.683071302732189,
+    "bboxBottom": 51.41776270589419,
+    "bboxLeft": 5.6830713027321895,
     "bboxRight": 5.878737190596867,
-    "bboxTop": 51.5041444246825,
+    "bboxTop": 51.50414442468245,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "156.7 MW",
     "existingTransportCapacityWithdrawal": "179.7 MW",
@@ -9794,10 +9794,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "HMZ": {
-    "bboxBottom": 51.350294748627356,
+    "bboxBottom": 51.350294748627334,
     "bboxLeft": 5.560648836457477,
-    "bboxRight": 5.931287515808568,
-    "bboxTop": 51.50921734784093,
+    "bboxRight": 5.931287515808569,
+    "bboxTop": 51.5092173478409,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "103.8 MW",
     "existingTransportCapacityWithdrawal": "105.9 MW",
@@ -10107,10 +10107,10 @@
     "yearSolvedWithdrawal": "2099"
   },
   "HPS": {
-    "bboxBottom": 51.5593746279843,
+    "bboxBottom": 51.559374627984255,
     "bboxLeft": 5.735275510888461,
     "bboxRight": 6.004470584958733,
-    "bboxTop": 51.75535490755885,
+    "bboxTop": 51.75535490755884,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "83.7 MW",
     "existingTransportCapacityWithdrawal": "92 MW",
@@ -10300,10 +10300,10 @@
     "yearSolvedWithdrawal": "2034"
   },
   "HPT": {
-    "bboxBottom": 51.26135314862724,
-    "bboxLeft": 5.071181694993064,
-    "bboxRight": 5.425605650639054,
-    "bboxTop": 51.47168193632227,
+    "bboxBottom": 51.26135314862721,
+    "bboxLeft": 5.071181694993063,
+    "bboxRight": 5.425605650639055,
+    "bboxTop": 51.471681936322234,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "186.9 MW",
     "existingTransportCapacityWithdrawal": "197.9 MW",
@@ -10613,10 +10613,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "HRST": {
-    "bboxBottom": 51.370115108585814,
-    "bboxLeft": 5.875012586143642,
+    "bboxBottom": 51.37011510858579,
+    "bboxLeft": 5.875012586143644,
     "bboxRight": 6.223675853950804,
-    "bboxTop": 51.538555385356176,
+    "bboxTop": 51.53855538535615,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "93.1 MW",
     "existingTransportCapacityWithdrawal": "102.4 MW",
@@ -10806,7 +10806,7 @@
     "yearSolvedWithdrawal": "2031"
   },
   "HTN": {
-    "bboxBottom": 51.60215696021224,
+    "bboxBottom": 51.60215696021222,
     "bboxLeft": 5.202246094244029,
     "bboxRight": 5.469849785362335,
     "bboxTop": 51.82254524656684,
@@ -11121,8 +11121,8 @@
   "HTW": {
     "bboxBottom": 51.678508240161754,
     "bboxLeft": 5.144073364448835,
-    "bboxRight": 5.289939894790359,
-    "bboxTop": 51.743451172921326,
+    "bboxRight": 5.289939894790357,
+    "bboxTop": 51.743451172921304,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "54.4 MW",
     "existingTransportCapacityWithdrawal": "54.4 MW",
@@ -11433,9 +11433,9 @@
   },
   "HUSK": {
     "bboxBottom": 50.8624406365166,
-    "bboxLeft": 5.923110877172264,
+    "bboxLeft": 5.923110877172263,
     "bboxRight": 6.009533819923453,
-    "bboxTop": 50.9342223060677,
+    "bboxTop": 50.93422230606768,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "55.1 MW",
     "existingTransportCapacityWithdrawal": "66.1 MW",
@@ -11610,7 +11610,7 @@
     "yearSolvedWithdrawal": "-"
   },
   "ISM": {
-    "bboxBottom": 52.51617093811493,
+    "bboxBottom": 52.51617093811489,
     "bboxLeft": 5.805555436148716,
     "bboxRight": 5.9932681864682635,
     "bboxTop": 52.624800124130395,
@@ -11775,7 +11775,7 @@
   "KELP": {
     "bboxBottom": 51.151303860860125,
     "bboxLeft": 5.649739956411067,
-    "bboxRight": 5.869720361630838,
+    "bboxRight": 5.86972036163084,
     "bboxTop": 51.274799162119876,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "17.6 MW",
@@ -11951,10 +11951,10 @@
     "yearSolvedWithdrawal": "2027"
   },
   "KP": {
-    "bboxBottom": 52.47405758598183,
+    "bboxBottom": 52.47405758598178,
     "bboxLeft": 5.814268865490313,
-    "bboxRight": 6.027857495881695,
-    "bboxTop": 52.58289812881551,
+    "bboxRight": 6.027857495881694,
+    "bboxTop": 52.582898128815486,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "46.8 MW",
     "existingTransportCapacityWithdrawal": "49.6 MW",
@@ -12115,9 +12115,9 @@
   },
   "KWD": {
     "bboxBottom": 53.049318963516185,
-    "bboxLeft": 6.542543785612646,
-    "bboxRight": 6.872801034738064,
-    "bboxTop": 53.263306022632584,
+    "bboxLeft": 6.5425437856126445,
+    "bboxRight": 6.872801034738065,
+    "bboxTop": 53.26330602263256,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "123.5 MW",
     "existingTransportCapacityWithdrawal": "123.5 MW",
@@ -12217,10 +12217,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "KZVZ": {
-    "bboxBottom": 52.65531006067007,
+    "bboxBottom": 52.65531006067005,
     "bboxLeft": 6.955634130092207,
     "bboxRight": 7.069074765659257,
-    "bboxTop": 52.79210648264499,
+    "bboxTop": 52.79210648264496,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "41.8 MW",
     "existingTransportCapacityWithdrawal": "41.8 MW",
@@ -12395,9 +12395,9 @@
     "yearSolvedWithdrawal": "2026"
   },
   "LIMM": {
-    "bboxBottom": 50.81162660742214,
+    "bboxBottom": 50.81162660742211,
     "bboxLeft": 5.648862164198813,
-    "bboxRight": 5.817276333810041,
+    "bboxRight": 5.817276333810042,
     "bboxTop": 50.91795488743257,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "222.1 MW",
@@ -12588,8 +12588,8 @@
     "yearSolvedWithdrawal": "2026"
   },
   "LS": {
-    "bboxBottom": 52.22073698627477,
-    "bboxLeft": 6.9361233775130176,
+    "bboxBottom": 52.22073698627476,
+    "bboxLeft": 6.936123377513018,
     "bboxRight": 7.065789503425257,
     "bboxTop": 52.34207472572693,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
@@ -12676,10 +12676,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "LUTT": {
-    "bboxBottom": 50.94639896748104,
-    "bboxLeft": 5.719903319952552,
+    "bboxBottom": 50.94639896748101,
+    "bboxLeft": 5.719903319952553,
     "bboxRight": 5.905517416588451,
-    "bboxTop": 51.02676925636006,
+    "bboxTop": 51.02676925636007,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "86.4 MW",
     "existingTransportCapacityWithdrawal": "88.8 MW",
@@ -12869,10 +12869,10 @@
     "yearSolvedWithdrawal": "2027"
   },
   "MAK": {
-    "bboxBottom": 52.92200789183418,
-    "bboxLeft": 6.4708837924992295,
-    "bboxRight": 6.7311193502454705,
-    "bboxTop": 53.138237236535716,
+    "bboxBottom": 52.92200789183414,
+    "bboxLeft": 6.470883792499231,
+    "bboxRight": 6.731119350245471,
+    "bboxTop": 53.138237236535694,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "56.4 MW",
     "existingTransportCapacityWithdrawal": "56.4 MW",
@@ -13047,8 +13047,8 @@
     "yearSolvedWithdrawal": "-"
   },
   "MDK": {
-    "bboxBottom": 51.594120540786115,
-    "bboxLeft": 4.389654304030373,
+    "bboxBottom": 51.594120540786086,
+    "bboxLeft": 4.389654304030371,
     "bboxRight": 4.781152875242051,
     "bboxTop": 51.72680460688724,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
@@ -13360,10 +13360,10 @@
     "yearSolvedWithdrawal": "2027"
   },
   "MEE": {
-    "bboxBottom": 52.92866032986283,
+    "bboxBottom": 52.928660329862765,
     "bboxLeft": 6.816035038390468,
     "bboxRight": 7.217445356723037,
-    "bboxTop": 53.22426954924753,
+    "bboxTop": 53.22426954924748,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "175.2 MW",
     "existingTransportCapacityWithdrawal": "172.8 MW",
@@ -13611,10 +13611,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "MP": {
-    "bboxBottom": 52.584284116996336,
-    "bboxLeft": 6.127972766101956,
+    "bboxBottom": 52.58428411699632,
+    "bboxLeft": 6.1279727661019585,
     "bboxRight": 6.3754530119697375,
-    "bboxTop": 52.754904805940704,
+    "bboxTop": 52.754904805940676,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "74.8 MW",
     "existingTransportCapacityWithdrawal": "79.8 MW",
@@ -13774,9 +13774,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "MRUM": {
-    "bboxBottom": 51.1605423131645,
+    "bboxBottom": 51.16054231316447,
     "bboxLeft": 5.956160820572288,
-    "bboxRight": 6.060175503560045,
+    "bboxRight": 6.060175503560046,
     "bboxTop": 51.176862751962794,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "128.8 MW",
@@ -13952,10 +13952,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "MSBT": {
-    "bboxBottom": 51.03471400224058,
+    "bboxBottom": 51.034714002240555,
     "bboxLeft": 4.92678479701348,
-    "bboxRight": 6.089573177003464,
-    "bboxTop": 51.63472722299498,
+    "bboxRight": 6.089573177003466,
+    "bboxTop": 51.63472722299493,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "86.4 MW",
     "existingTransportCapacityWithdrawal": "92.8 MW",
@@ -14145,9 +14145,9 @@
     "yearSolvedWithdrawal": "2028"
   },
   "MSKZ": {
-    "bboxBottom": 52.82280175053362,
+    "bboxBottom": 52.82280175053359,
     "bboxLeft": 6.914567485522087,
-    "bboxRight": 7.182312628262755,
+    "bboxRight": 7.182312628262756,
     "bboxTop": 52.999883917536046,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "129.6 MW",
@@ -14323,10 +14323,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "MZ": {
-    "bboxBottom": 51.21663878462715,
+    "bboxBottom": 51.21663878462712,
     "bboxLeft": 5.499226328682499,
-    "bboxRight": 5.858466686004234,
-    "bboxTop": 51.46287023889679,
+    "bboxRight": 5.858466686004235,
+    "bboxTop": 51.46287023889676,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "81.9 MW",
     "existingTransportCapacityWithdrawal": "86.4 MW",
@@ -14636,10 +14636,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "NEDW": {
-    "bboxBottom": 51.20325136021267,
+    "bboxBottom": 51.20325136021262,
     "bboxLeft": 5.6590651020955764,
     "bboxRight": 5.8808494876740625,
-    "bboxTop": 51.34734800629994,
+    "bboxTop": 51.34734800629989,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "135.5 MW",
     "existingTransportCapacityWithdrawal": "136.6 MW",
@@ -14829,8 +14829,8 @@
     "yearSolvedWithdrawal": "2026"
   },
   "NVD": {
-    "bboxBottom": 52.31724115701456,
-    "bboxLeft": 6.35069682417009,
+    "bboxBottom": 52.31724115701453,
+    "bboxLeft": 6.350696824170091,
     "bboxRight": 6.541942054951338,
     "bboxTop": 52.46170246413973,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
@@ -14947,10 +14947,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "ODZ": {
-    "bboxBottom": 52.27025108435537,
-    "bboxLeft": 6.765362282552185,
+    "bboxBottom": 52.27025108435538,
+    "bboxLeft": 6.765362282552186,
     "bboxRight": 7.072763277819076,
-    "bboxTop": 52.469766794471596,
+    "bboxTop": 52.46976679447156,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "92 MW",
     "existingTransportCapacityWithdrawal": "94.5 MW",
@@ -15050,10 +15050,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "OL": {
-    "bboxBottom": 52.29817482110004,
+    "bboxBottom": 52.29817482110006,
     "bboxLeft": 6.066086975300347,
-    "bboxRight": 6.212486481032619,
-    "bboxTop": 52.4447041409278,
+    "bboxRight": 6.212486481032618,
+    "bboxTop": 52.444704140927776,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "43.2 MW",
     "existingTransportCapacityWithdrawal": "43.2 MW",
@@ -15153,7 +15153,7 @@
     "yearSolvedWithdrawal": "2026"
   },
   "OMD": {
-    "bboxBottom": 52.495433611468954,
+    "bboxBottom": 52.49543361146892,
     "bboxLeft": 6.186608014297536,
     "bboxRight": 6.542800401500175,
     "bboxTop": 52.670241424844804,
@@ -15172,13 +15172,13 @@
         "gridOperator": "Enexis",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op Ommen Dante",
-        "projectPhase": "approved",
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "",
         "scheduleDescription": null,
         "source": "Laatste inzichten",
         "startDate": null,
-        "year": "2018"
+        "year": "2028"
       },
       {
         "dateString": "2033 - 2036",
@@ -15271,10 +15271,10 @@
     "yearSolvedWithdrawal": "2028"
   },
   "OS": {
-    "bboxBottom": 51.68508680598732,
+    "bboxBottom": 51.685086805987304,
     "bboxLeft": 5.411371180256702,
-    "bboxRight": 5.7112299454905155,
-    "bboxTop": 51.830604485029006,
+    "bboxRight": 5.711229945490516,
+    "bboxTop": 51.83060448502899,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "132.4 MW",
     "existingTransportCapacityWithdrawal": "150.8 MW",
@@ -15586,8 +15586,8 @@
   "OTD": {
     "bboxBottom": 51.48172558470275,
     "bboxLeft": 4.784810689657343,
-    "bboxRight": 5.004496595081043,
-    "bboxTop": 51.69012697238978,
+    "bboxRight": 5.004496595081042,
+    "bboxTop": 51.6901269723898,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "96.5 MW",
     "existingTransportCapacityWithdrawal": "111.6 MW",
@@ -15897,10 +15897,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "PCH": {
-    "bboxBottom": 51.528061603526446,
+    "bboxBottom": 51.52806160352641,
     "bboxLeft": 4.657981262160656,
     "bboxRight": 4.783514861964182,
-    "bboxTop": 51.63807687161036,
+    "bboxTop": 51.63807687161031,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "40.1 MW",
     "existingTransportCapacityWithdrawal": "43.2 MW",
@@ -16403,10 +16403,10 @@
     "yearSolvedWithdrawal": "2034"
   },
   "RS": {
-    "bboxBottom": 52.242166351854756,
-    "bboxLeft": 6.326529854159442,
-    "bboxRight": 6.565028885418008,
-    "bboxTop": 52.35643555326404,
+    "bboxBottom": 52.242166351854735,
+    "bboxLeft": 6.326529854159441,
+    "bboxRight": 6.565028885418009,
+    "bboxTop": 52.35643555326401,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "43.6 MW",
     "existingTransportCapacityWithdrawal": "43.6 MW",
@@ -16523,8 +16523,8 @@
   "RSD": {
     "bboxBottom": 51.451479303030496,
     "bboxLeft": 4.306808899111024,
-    "bboxRight": 4.5708601259756145,
-    "bboxTop": 51.64177191788522,
+    "bboxRight": 4.570860125975614,
+    "bboxTop": 51.641771917885166,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "237 MW",
     "existingTransportCapacityWithdrawal": "245.9 MW",
@@ -16835,9 +16835,9 @@
   },
   "RT": {
     "bboxBottom": 52.29405892409047,
-    "bboxLeft": 6.135097919678018,
-    "bboxRight": 6.50840843989211,
-    "bboxTop": 52.53039812097082,
+    "bboxLeft": 6.135097919678017,
+    "bboxRight": 6.5084084398921105,
+    "bboxTop": 52.5303981209708,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "53 MW",
     "existingTransportCapacityWithdrawal": "53.5 MW",
@@ -16953,9 +16953,9 @@
   },
   "SBRN": {
     "bboxBottom": 50.75036749286343,
-    "bboxLeft": 5.762890773937712,
-    "bboxRight": 6.027865036746463,
-    "bboxTop": 50.902618840874574,
+    "bboxLeft": 5.762890773937713,
+    "bboxRight": 6.027865036746464,
+    "bboxTop": 50.90261884087454,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "76.3 MW",
     "existingTransportCapacityWithdrawal": "77.1 MW",
@@ -17131,9 +17131,9 @@
   },
   "SKN": {
     "bboxBottom": 52.90506046857218,
-    "bboxLeft": 6.854583425791421,
-    "bboxRight": 7.023457830173098,
-    "bboxTop": 53.0409087883468,
+    "bboxLeft": 6.8545834257914215,
+    "bboxRight": 7.0234578301731,
+    "bboxTop": 53.04090878834677,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "113.5 MW",
     "existingTransportCapacityWithdrawal": "113.5 MW",
@@ -17149,13 +17149,13 @@
         "gridOperator": "Enexis",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op Stadskanaal",
-        "projectPhase": "approved",
+        "projectPhase": "inProgress",
         "projectUrl": null,
         "quarter": "",
         "scheduleDescription": null,
         "source": "Laatste inzichten",
         "startDate": null,
-        "year": "2022"
+        "year": "2027"
       },
       {
         "dateString": "2034 - 2037",
@@ -17218,10 +17218,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "SW": {
-    "bboxBottom": 52.70067176150624,
+    "bboxBottom": 52.70067176150621,
     "bboxLeft": 5.8856852548994185,
-    "bboxRight": 6.313908129487585,
-    "bboxTop": 52.85894995517388,
+    "bboxRight": 6.313908129487584,
+    "bboxTop": 52.85894995517384,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "86 MW",
     "existingTransportCapacityWithdrawal": "86 MW",
@@ -17366,10 +17366,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "TBC": {
-    "bboxBottom": 51.551101995485006,
+    "bboxBottom": 51.551101995484984,
     "bboxLeft": 5.042509929522176,
-    "bboxRight": 5.114325916875119,
-    "bboxTop": 51.581042454992655,
+    "bboxRight": 5.114325916875121,
+    "bboxTop": 51.58104245499262,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "69.2 MW",
     "existingTransportCapacityWithdrawal": "69.2 MW",
@@ -17664,7 +17664,7 @@
     "yearSolvedWithdrawal": "-"
   },
   "TBG": {
-    "bboxBottom": 52.33558486519064,
+    "bboxBottom": 52.33558486519063,
     "bboxLeft": 6.669671715511719,
     "bboxRight": 6.9270043283468,
     "bboxTop": 52.492387262184394,
@@ -17737,8 +17737,8 @@
     "yearSolvedWithdrawal": "2026"
   },
   "TBN": {
-    "bboxBottom": 51.50148818187148,
-    "bboxLeft": 4.975548360455144,
+    "bboxBottom": 51.501488181871444,
+    "bboxLeft": 4.975548360455143,
     "bboxRight": 5.280790821935584,
     "bboxTop": 51.670094194945335,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
@@ -18051,9 +18051,9 @@
   },
   "TBW": {
     "bboxBottom": 51.56099330431148,
-    "bboxLeft": 4.970277151733384,
-    "bboxRight": 5.06515702420892,
-    "bboxTop": 51.612310824655005,
+    "bboxLeft": 4.970277151733385,
+    "bboxRight": 5.0651570242089194,
+    "bboxTop": 51.61231082465497,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "155.1 MW",
     "existingTransportCapacityWithdrawal": "155.5 MW",
@@ -18363,7 +18363,7 @@
     "yearSolvedWithdrawal": "2026"
   },
   "TBZ": {
-    "bboxBottom": 51.39368698248085,
+    "bboxBottom": 51.39368698248081,
     "bboxLeft": 4.787705510168699,
     "bboxRight": 5.231589941920444,
     "bboxTop": 51.5978568015456,
@@ -18676,10 +18676,10 @@
     "yearSolvedWithdrawal": "2027"
   },
   "TERW": {
-    "bboxBottom": 50.801471549565534,
-    "bboxLeft": 5.925881771123655,
-    "bboxRight": 6.094148939738206,
-    "bboxTop": 50.95677655638227,
+    "bboxBottom": 50.80147154956551,
+    "bboxLeft": 5.925881771123657,
+    "bboxRight": 6.094148939738207,
+    "bboxTop": 50.956776556382245,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "151.3 MW",
     "existingTransportCapacityWithdrawal": "156.9 MW",
@@ -18869,10 +18869,10 @@
     "yearSolvedWithdrawal": "2032"
   },
   "TRBK": {
-    "bboxBottom": 50.88775035064228,
+    "bboxBottom": 50.88775035064224,
     "bboxLeft": 5.835878716187989,
-    "bboxRight": 6.026802266195732,
-    "bboxTop": 50.98841699817623,
+    "bboxRight": 6.026802266195734,
+    "bboxTop": 50.988416998176234,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "54.9 MW",
     "existingTransportCapacityWithdrawal": "65.8 MW",
@@ -19063,9 +19063,9 @@
   },
   "UD": {
     "bboxBottom": 51.56483961347972,
-    "bboxLeft": 5.495774327604214,
-    "bboxRight": 5.951854072347736,
-    "bboxTop": 51.775033862332954,
+    "bboxLeft": 5.495774327604213,
+    "bboxRight": 5.951854072347735,
+    "bboxTop": 51.77503386233291,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "99 MW",
     "existingTransportCapacityWithdrawal": "111.3 MW",
@@ -19081,7 +19081,7 @@
         "gridOperator": "Enexis",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op Uden",
-        "projectPhase": "scheduled",
+        "projectPhase": "approved",
         "projectUrl": null,
         "quarter": "",
         "scheduleDescription": null,
@@ -19375,10 +19375,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "VDM": {
-    "bboxBottom": 53.010185790271066,
-    "bboxLeft": 6.715487305055636,
+    "bboxBottom": 53.01018579027102,
+    "bboxLeft": 6.71548730505564,
     "bboxRight": 6.934063606208283,
-    "bboxTop": 53.14281885148464,
+    "bboxTop": 53.14281885148462,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "154.7 MW",
     "existingTransportCapacityWithdrawal": "155.4 MW",
@@ -19509,9 +19509,9 @@
   },
   "VENR": {
     "bboxBottom": 51.44650769000786,
-    "bboxLeft": 5.83823846425486,
-    "bboxRight": 6.21336126397044,
-    "bboxTop": 51.66650864094996,
+    "bboxLeft": 5.838238464254861,
+    "bboxRight": 6.213361263970441,
+    "bboxTop": 51.66650864094993,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "195.8 MW",
     "existingTransportCapacityWithdrawal": "203.9 MW",
@@ -19701,10 +19701,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "VH": {
-    "bboxBottom": 52.36696056374084,
-    "bboxLeft": 6.419844678142666,
+    "bboxBottom": 52.36696056374081,
+    "bboxLeft": 6.419844678142667,
     "bboxRight": 6.705332478360745,
-    "bboxTop": 52.539219102016695,
+    "bboxTop": 52.5392191020167,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "68.5 MW",
     "existingTransportCapacityWithdrawal": "72.3 MW",
@@ -19789,9 +19789,9 @@
     "yearSolvedWithdrawal": "2028"
   },
   "VLH": {
-    "bboxBottom": 52.63951218572227,
-    "bboxLeft": 5.931014047253116,
-    "bboxRight": 6.066887470660699,
+    "bboxBottom": 52.63951218572222,
+    "bboxLeft": 5.931014047253117,
+    "bboxRight": 6.0668874706607,
     "bboxTop": 52.784624773203326,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "33.7 MW",
@@ -19939,8 +19939,8 @@
   "VO": {
     "bboxBottom": 52.632710083742964,
     "bboxLeft": 6.7555679068267,
-    "bboxRight": 7.05604802346236,
-    "bboxTop": 52.749180711611984,
+    "bboxRight": 7.056048023462361,
+    "bboxTop": 52.74918071161199,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "23.9 MW",
     "existingTransportCapacityWithdrawal": "23.9 MW",
@@ -20115,10 +20115,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "VVL10": {
-    "bboxBottom": 53.07212154408448,
-    "bboxLeft": 6.17523487026117,
-    "bboxRight": 6.637102774274596,
-    "bboxTop": 53.32881347409891,
+    "bboxBottom": 53.07212154408445,
+    "bboxLeft": 6.175234870261171,
+    "bboxRight": 6.637102774274598,
+    "bboxTop": 53.32881347409887,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "174.3 MW",
     "existingTransportCapacityWithdrawal": "174.3 MW",
@@ -20219,9 +20219,9 @@
   },
   "WDT": {
     "bboxBottom": 51.3543518928455,
-    "bboxLeft": 4.235650152019071,
+    "bboxLeft": 4.23565015201907,
     "bboxRight": 4.431691671750893,
-    "bboxTop": 51.51819353595039,
+    "bboxTop": 51.51819353595036,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "83.6 MW",
     "existingTransportCapacityWithdrawal": "91.9 MW",
@@ -20531,10 +20531,10 @@
     "yearSolvedWithdrawal": "2028"
   },
   "WEW": {
-    "bboxBottom": 53.17203390995152,
-    "bboxLeft": 6.6496212642076,
-    "bboxRight": 7.099966264667084,
-    "bboxTop": 53.384392205450204,
+    "bboxBottom": 53.172033909951466,
+    "bboxLeft": 6.6496212642076005,
+    "bboxRight": 7.099966264667086,
+    "bboxTop": 53.384392205450176,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "509.1 MW",
     "existingTransportCapacityWithdrawal": "518 MW",
@@ -20605,7 +20605,7 @@
   },
   "WRTH": {
     "bboxBottom": 51.19424170428324,
-    "bboxLeft": 5.582788024477841,
+    "bboxLeft": 5.582788024477843,
     "bboxRight": 5.719509848000421,
     "bboxTop": 51.30390851344373,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
@@ -20797,10 +20797,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "WS": {
-    "bboxBottom": 53.09953183560181,
-    "bboxLeft": 6.957940874981608,
-    "bboxRight": 7.2274983732244085,
-    "bboxTop": 53.25735414654867,
+    "bboxBottom": 53.09953183560179,
+    "bboxLeft": 6.95794087498161,
+    "bboxRight": 7.227498373224411,
+    "bboxTop": 53.25735414654864,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "52.8 MW",
     "existingTransportCapacityWithdrawal": "58 MW",
@@ -20885,10 +20885,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "WSMR": {
-    "bboxBottom": 53.256419917611105,
-    "bboxLeft": 6.17944527615592,
-    "bboxRight": 6.777163394171178,
-    "bboxTop": 53.45178701529184,
+    "bboxBottom": 53.25641991761107,
+    "bboxLeft": 6.179445276155919,
+    "bboxRight": 6.77716339417118,
+    "bboxTop": 53.45178701529181,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "171.8 MW",
     "existingTransportCapacityWithdrawal": "176.8 MW",
@@ -20989,9 +20989,9 @@
   },
   "WVV": {
     "bboxBottom": 50.828142719353195,
-    "bboxLeft": 5.6955824482007795,
-    "bboxRight": 5.838459694801591,
-    "bboxTop": 50.873876779941796,
+    "bboxLeft": 5.695582448200779,
+    "bboxRight": 5.83845969480159,
+    "bboxTop": 50.87387677994177,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "33 MW",
     "existingTransportCapacityWithdrawal": "36.6 MW",
@@ -21166,7 +21166,7 @@
     "yearSolvedWithdrawal": "-"
   },
   "WW": {
-    "bboxBottom": 51.63536043075126,
+    "bboxBottom": 51.635360430751206,
     "bboxLeft": 4.962912144484719,
     "bboxRight": 5.225758940801542,
     "bboxTop": 51.82365436611186,
@@ -21479,10 +21479,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "ZLF": {
-    "bboxBottom": 52.489925336012654,
-    "bboxLeft": 5.942320399473698,
+    "bboxBottom": 52.48992533601264,
+    "bboxLeft": 5.942320399473699,
     "bboxRight": 6.123983839897694,
-    "bboxTop": 52.58575950846357,
+    "bboxTop": 52.58575950846352,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "65.6 MW",
     "existingTransportCapacityWithdrawal": "65.6 MW",
@@ -21642,10 +21642,10 @@
     "yearSolvedWithdrawal": "2029"
   },
   "ZLH": {
-    "bboxBottom": 52.45177161094461,
+    "bboxBottom": 52.45177161094457,
     "bboxLeft": 6.100786796544726,
     "bboxRight": 6.3440353022049045,
-    "bboxTop": 52.61026102438706,
+    "bboxTop": 52.61026102438704,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "90.7 MW",
     "existingTransportCapacityWithdrawal": "90.7 MW",
@@ -21745,10 +21745,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "ZLW": {
-    "bboxBottom": 52.44053072787073,
+    "bboxBottom": 52.44053072787071,
     "bboxLeft": 6.0621081564668,
-    "bboxRight": 6.288210819759965,
-    "bboxTop": 52.52679010612917,
+    "bboxRight": 6.288210819759966,
+    "bboxTop": 52.52679010612915,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "85 MW",
     "existingTransportCapacityWithdrawal": "88.2 MW",
@@ -21764,13 +21764,13 @@
         "gridOperator": "Enexis",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op Zwolle Weteringkade",
-        "projectPhase": "approved",
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "",
         "scheduleDescription": null,
         "source": "Laatste inzichten",
         "startDate": null,
-        "year": "2030"
+        "year": "2031"
       },
       {
         "dateString": "2033 - 2036",
@@ -21863,10 +21863,10 @@
     "yearSolvedWithdrawal": "2031"
   },
   "ZS": {
-    "bboxBottom": 52.54773094223403,
+    "bboxBottom": 52.547730942234,
     "bboxLeft": 5.9713412286417435,
     "bboxRight": 6.175116078145822,
-    "bboxTop": 52.737844340684646,
+    "bboxTop": 52.73784434068462,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "62.1 MW",
     "existingTransportCapacityWithdrawal": "65.5 MW",
@@ -22026,10 +22026,10 @@
     "yearSolvedWithdrawal": "2026"
   },
   "ZYV": {
-    "bboxBottom": 52.92146550378348,
-    "bboxLeft": 6.305273761233356,
-    "bboxRight": 6.572835429069328,
-    "bboxTop": 53.120164473259294,
+    "bboxBottom": 52.92146550378349,
+    "bboxLeft": 6.305273761233355,
+    "bboxRight": 6.572835429069329,
+    "bboxTop": 53.12016447325927,
     "congestionUrl": "https://www.enexis.nl/zakelijk/netcapaciteit/congestie/congestie-onderzoeken",
     "existingTransportCapacityInjection": "35 MW",
     "existingTransportCapacityWithdrawal": "36.4 MW",
