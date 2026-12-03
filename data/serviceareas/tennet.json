@@ -237,9 +237,9 @@
   },
   "Eemshaven Midden": {
     "bboxBottom": 53.35754466808748,
-    "bboxLeft": 6.613145609746428,
-    "bboxRight": 6.840877010119821,
-    "bboxTop": 53.46549747998154,
+    "bboxLeft": 6.569172388408145,
+    "bboxRight": 6.873381445558498,
+    "bboxTop": 53.466012295630556,
     "congestionUrl": "https://www.tennet.eu/nl/de-elektriciteitsmarkt/congestiemanagement/onderzoeken-naar-congestiemanagement/congestieonderzoek-groningen",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "370 MW",
@@ -757,7 +757,7 @@
   "Friesland": {
     "bboxBottom": 52.72425637868713,
     "bboxLeft": 4.845011938649826,
-    "bboxRight": 6.436025635364691,
+    "bboxRight": 6.540086943456692,
     "bboxTop": 53.51735501772197,
     "congestionUrl": "https://www.tennet.eu/nl/de-elektriciteitsmarkt/congestiemanagement/onderzoeken-naar-congestiemanagement/congestieonderzoek-friesland",
     "existingTransportCapacityInjection": "699 MW",
@@ -858,10 +858,10 @@
     "yearSolvedWithdrawal": "-"
   },
   "Groningen 220/20": {
-    "bboxBottom": 52.928660329862765,
-    "bboxLeft": 6.6496212642076005,
+    "bboxBottom": 52.94326032563397,
+    "bboxLeft": 6.6972172051376155,
     "bboxRight": 7.217445356723037,
-    "bboxTop": 53.466012295630556,
+    "bboxTop": 53.46038380707258,
     "congestionUrl": null,
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -932,7 +932,7 @@
   },
   "Groningen Oost": {
     "bboxBottom": 52.90506046857218,
-    "bboxLeft": 6.71548730505564,
+    "bboxLeft": 6.718064419206279,
     "bboxRight": 7.227498373224411,
     "bboxTop": 53.25735414654864,
     "congestionUrl": "https://www.tennet.eu/nl/de-elektriciteitsmarkt/congestiemanagement/onderzoeken-naar-congestiemanagement/congestieonderzoek-groningen",
@@ -1006,8 +1006,8 @@
   "Groningen Oost ": {
     "bboxBottom": 52.90506046857218,
     "bboxLeft": 6.8545834257914215,
-    "bboxRight": 7.0234578301731,
-    "bboxTop": 53.04090878834677,
+    "bboxRight": 7.048948062757807,
+    "bboxTop": 53.055635777223095,
     "congestionUrl": null,
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -1031,9 +1031,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "Groningen West": {
-    "bboxBottom": 52.87185335387704,
-    "bboxLeft": 6.175234870261171,
-    "bboxRight": 6.934063606208283,
+    "bboxBottom": 52.85664959279769,
+    "bboxLeft": 6.179445276155919,
+    "bboxRight": 7.090124263829947,
     "bboxTop": 53.45178701529181,
     "congestionUrl": "https://www.tennet.eu/nl/de-elektriciteitsmarkt/congestiemanagement/onderzoeken-naar-congestiemanagement/congestieonderzoek-groningen",
     "existingTransportCapacityInjection": "376 MW",
@@ -1341,7 +1341,7 @@
   },
   "Limburg": {
     "bboxBottom": 50.75036749286343,
-    "bboxLeft": 4.92678479701348,
+    "bboxLeft": 5.582788024477843,
     "bboxRight": 6.226769269148491,
     "bboxTop": 51.778590454571535,
     "congestionUrl": "https://www.tennet.eu/nl/de-elektriciteitsmarkt/congestiemanagement/onderzoeken-naar-congestiemanagement/congestieonderzoek-limburg",
@@ -1562,8 +1562,8 @@
   },
   "Noord-Brabant": {
     "bboxBottom": 51.21663878462712,
-    "bboxLeft": 4.19168488753337,
-    "bboxRight": 5.951854072347735,
+    "bboxLeft": 4.185640188701555,
+    "bboxRight": 5.940191487913046,
     "bboxTop": 51.83060448502899,
     "congestionUrl": "https://www.tennet.eu/nl/de-elektriciteitsmarkt/congestiemanagement/onderzoeken-naar-congestiemanagement/congestieonderzoek-noord-brabant",
     "existingTransportCapacityInjection": "1611 MW",
@@ -3147,9 +3147,9 @@
     "yearSolvedWithdrawal": "-"
   },
   "Zwolle West": {
-    "bboxBottom": 52.47405758598178,
+    "bboxBottom": 52.47236391521262,
     "bboxLeft": 5.771892761283945,
-    "bboxRight": 6.3754530119697375,
+    "bboxRight": 6.400198909362961,
     "bboxTop": 52.85894995517384,
     "congestionUrl": null,
     "existingTransportCapacityInjection": "-",
