@@ -448,8 +448,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "34 MW",
-    "queueWithdrawal": "8.1 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "7.2 MW",
     "requiredTransportCapacityInjection": "16 MW",
     "requiredTransportCapacityWithdrawal": "53 MW",
     "rnb": "Liander",
@@ -458,7 +458,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "34",
+    "uniqueRequestsWithdrawal": "33",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2032"
   },
@@ -466,7 +466,7 @@
     "bboxBottom": 52.27549807295667,
     "bboxLeft": 4.738437856230027,
     "bboxRight": 4.875115592674595,
-    "bboxTop": 52.35165533074144,
+    "bboxTop": 52.35048437186734,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -881,7 +881,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "34 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "4.9 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
@@ -891,14 +891,14 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "34",
+    "uniqueRequestsWithdrawal": "33",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "Bijlmer Noord 10kV totaal": {
     "bboxBottom": 52.30424117281444,
     "bboxLeft": 4.9136093716093985,
-    "bboxRight": 4.972444242416686,
+    "bboxRight": 4.960910398710531,
     "bboxTop": 52.32908907086567,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "62 MW",
@@ -1344,8 +1344,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "35 MW",
-    "queueWithdrawal": "17.9 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "18.1 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "53 MW",
     "rnb": "Liander",
@@ -1354,15 +1354,15 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "35",
+    "uniqueRequestsWithdrawal": "36",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2029"
   },
   "Emmeloord inst. 2+3": {
-    "bboxBottom": 52.67296489050105,
+    "bboxBottom": 52.68475747360602,
     "bboxLeft": 5.594699151676935,
-    "bboxRight": 5.836893008791658,
-    "bboxTop": 52.767611032182224,
+    "bboxRight": 5.818728072614304,
+    "bboxTop": 52.762410205971854,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "44 MW",
     "existingTransportCapacityWithdrawal": "44 MW",
@@ -1417,8 +1417,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "49 MW",
-    "queueWithdrawal": "16.6 MW",
+    "queueInjection": "9.3 MW",
+    "queueWithdrawal": "17.9 MW",
     "requiredTransportCapacityInjection": "34 MW",
     "requiredTransportCapacityWithdrawal": "38 MW",
     "rnb": "Liander",
@@ -1426,16 +1426,16 @@
     "tennetWithdrawalMax": 0.0,
     "tennetYearSolvedInjection": "2032",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "35",
-    "uniqueRequestsWithdrawal": "49",
+    "uniqueRequestsInjection": "36",
+    "uniqueRequestsWithdrawal": "52",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "Hilversum Noorderbegraafplaats 10 kV 1 + 2": {
     "bboxBottom": 52.2156704798339,
-    "bboxLeft": 5.156112936928259,
+    "bboxLeft": 5.158667682115743,
     "bboxRight": 5.270296265767376,
-    "bboxTop": 52.271481139586776,
+    "bboxTop": 52.270899995627786,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "40 MW",
     "existingTransportCapacityWithdrawal": "40 MW",
@@ -1850,7 +1850,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "5 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "8.8 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "31 MW",
@@ -1983,8 +1983,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "25 MW",
-    "queueWithdrawal": "8.7 MW",
+    "queueInjection": "9.4 MW",
+    "queueWithdrawal": "8.9 MW",
     "requiredTransportCapacityInjection": "33 MW",
     "requiredTransportCapacityWithdrawal": "39 MW",
     "rnb": "Liander",
@@ -1992,14 +1992,14 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "29",
-    "uniqueRequestsWithdrawal": "25",
+    "uniqueRequestsInjection": "25",
+    "uniqueRequestsWithdrawal": "23",
     "yearSolvedInjection": "2033",
     "yearSolvedWithdrawal": "2033"
   },
   "Medemblik Transformator 1": {
-    "bboxBottom": 52.768123710465474,
-    "bboxLeft": 4.987909970295882,
+    "bboxBottom": 52.77335637992118,
+    "bboxLeft": 5.030385730338644,
     "bboxRight": 5.11393620575401,
     "bboxTop": 52.862539223691456,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -2491,7 +2491,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "4 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "1.2 MW",
     "requiredTransportCapacityInjection": "14 MW",
     "requiredTransportCapacityWithdrawal": "1 MW",
@@ -2939,8 +2939,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "4 MW",
-    "queueWithdrawal": "3.4 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "4.4 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -2949,13 +2949,13 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "4",
+    "uniqueRequestsWithdrawal": "5",
     "yearSolvedInjection": "2029",
     "yearSolvedWithdrawal": "2029"
   },
   "OS AALSMEER BLOEMENVEILING 10-1i": {
-    "bboxBottom": 52.21324381815567,
-    "bboxLeft": 4.7228965984100535,
+    "bboxBottom": 52.206555663896495,
+    "bboxLeft": 4.723091106008155,
     "bboxRight": 4.831131509199228,
     "bboxTop": 52.289452443923494,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -3402,8 +3402,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "38 MW",
-    "queueWithdrawal": "22 MW",
+    "queueInjection": "5.8 MW",
+    "queueWithdrawal": "21.9 MW",
     "requiredTransportCapacityInjection": "20 MW",
     "requiredTransportCapacityWithdrawal": "51 MW",
     "rnb": "Liander",
@@ -3411,14 +3411,14 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "9",
-    "uniqueRequestsWithdrawal": "38",
+    "uniqueRequestsInjection": "7",
+    "uniqueRequestsWithdrawal": "37",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2034"
   },
   "OS AALSMEER BLOEMENVEILING 10-2i": {
-    "bboxBottom": 52.217261013863556,
-    "bboxLeft": 4.73363644054972,
+    "bboxBottom": 52.21635386511619,
+    "bboxLeft": 4.7228965984100535,
     "bboxRight": 4.792692429039473,
     "bboxTop": 52.287155545576375,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -3835,8 +3835,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "11 MW",
-    "queueWithdrawal": "13 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "13.1 MW",
     "requiredTransportCapacityInjection": "14 MW",
     "requiredTransportCapacityWithdrawal": "32 MW",
     "rnb": "Liander",
@@ -3845,7 +3845,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "11",
+    "uniqueRequestsWithdrawal": "12",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -3853,7 +3853,7 @@
     "bboxBottom": 52.60182054191536,
     "bboxLeft": 4.6578671040816815,
     "bboxRight": 4.765357897946004,
-    "bboxTop": 52.7030510674589,
+    "bboxTop": 52.701832800354815,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "40 MW",
     "existingTransportCapacityWithdrawal": "40 MW",
@@ -3876,21 +3876,6 @@
         "source": "Laatste Inzichten",
         "startDate": null,
         "year": "2035"
-      },
-      {
-        "dateString": "2029 - Q2",
-        "description": null,
-        "endDate": null,
-        "gridOperator": "Liander",
-        "gridOperatorType": "RNB",
-        "name": "Extra capaciteit op knooppunt OS OTERLEEK 50-1i",
-        "projectPhase": "scheduled",
-        "projectUrl": null,
-        "quarter": "2",
-        "scheduleDescription": "Eerste inschatting",
-        "source": "Laatste Inzichten",
-        "startDate": null,
-        "year": "2029"
       },
       {
         "dateString": "2032 - 2035",
@@ -4373,8 +4358,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "25 MW",
-    "queueWithdrawal": "5.5 MW",
+    "queueInjection": "0.8 MW",
+    "queueWithdrawal": "5.7 MW",
     "requiredTransportCapacityInjection": "11 MW",
     "requiredTransportCapacityWithdrawal": "40 MW",
     "rnb": "Liander",
@@ -4382,16 +4367,16 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "5",
-    "uniqueRequestsWithdrawal": "25",
-    "yearSolvedInjection": "2029",
+    "uniqueRequestsInjection": "4",
+    "uniqueRequestsWithdrawal": "27",
+    "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2035"
   },
   "OS ALMERE 10-1i": {
     "bboxBottom": 52.314190916226615,
     "bboxLeft": 5.166863386557659,
-    "bboxRight": 5.337554903199522,
-    "bboxTop": 52.40239665086692,
+    "bboxRight": 5.40501594694922,
+    "bboxTop": 52.42658133341393,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "104 MW",
     "existingTransportCapacityWithdrawal": "59 MW",
@@ -4821,7 +4806,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "42 MW",
+    "queueInjection": "7.6 MW",
     "queueWithdrawal": "7.8 MW",
     "requiredTransportCapacityInjection": "30 MW",
     "requiredTransportCapacityWithdrawal": "67 MW",
@@ -4831,7 +4816,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "34",
-    "uniqueRequestsWithdrawal": "42",
+    "uniqueRequestsWithdrawal": "41",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2030"
   },
@@ -5029,8 +5014,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "5 MW",
-    "queueWithdrawal": "3.6 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "5.3 MW",
     "requiredTransportCapacityInjection": "9 MW",
     "requiredTransportCapacityWithdrawal": "21 MW",
     "rnb": "Liander",
@@ -5039,7 +5024,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2034",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "5",
+    "uniqueRequestsWithdrawal": "7",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2029"
   },
@@ -5237,7 +5222,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "8 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "3.7 MW",
     "requiredTransportCapacityInjection": "6 MW",
     "requiredTransportCapacityWithdrawal": "20 MW",
@@ -5445,7 +5430,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "38 MW",
+    "queueInjection": "39.5 MW",
     "queueWithdrawal": "69.9 MW",
     "requiredTransportCapacityInjection": "34 MW",
     "requiredTransportCapacityWithdrawal": "43 MW",
@@ -5968,8 +5953,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "31 MW",
-    "queueWithdrawal": "8.8 MW",
+    "queueInjection": "7.9 MW",
+    "queueWithdrawal": "8 MW",
     "requiredTransportCapacityInjection": "44 MW",
     "requiredTransportCapacityWithdrawal": "29 MW",
     "rnb": "Liander",
@@ -5977,8 +5962,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "40",
-    "uniqueRequestsWithdrawal": "31",
+    "uniqueRequestsInjection": "41",
+    "uniqueRequestsWithdrawal": "32",
     "yearSolvedInjection": "2030",
     "yearSolvedWithdrawal": "2032"
   },
@@ -6401,8 +6386,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "45 MW",
-    "queueWithdrawal": "9.9 MW",
+    "queueInjection": "5.5 MW",
+    "queueWithdrawal": "10.2 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "47 MW",
     "rnb": "Liander",
@@ -6410,8 +6395,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "23",
-    "uniqueRequestsWithdrawal": "45",
+    "uniqueRequestsInjection": "24",
+    "uniqueRequestsWithdrawal": "46",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -6849,8 +6834,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "60 MW",
-    "queueWithdrawal": "13.5 MW",
+    "queueInjection": "2.6 MW",
+    "queueWithdrawal": "14.1 MW",
     "requiredTransportCapacityInjection": "6 MW",
     "requiredTransportCapacityWithdrawal": "51 MW",
     "rnb": "Liander",
@@ -6859,7 +6844,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "20",
-    "uniqueRequestsWithdrawal": "60",
+    "uniqueRequestsWithdrawal": "62",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2036"
   },
@@ -7297,7 +7282,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "81 MW",
+    "queueInjection": "6.9 MW",
     "queueWithdrawal": "17.9 MW",
     "requiredTransportCapacityInjection": "17 MW",
     "requiredTransportCapacityWithdrawal": "64 MW",
@@ -7306,15 +7291,15 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "36",
-    "uniqueRequestsWithdrawal": "81",
+    "uniqueRequestsInjection": "37",
+    "uniqueRequestsWithdrawal": "80",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2035"
   },
   "OS BASISWEG 10-1i": {
-    "bboxBottom": 52.36858761680177,
+    "bboxBottom": 52.33893226422635,
     "bboxLeft": 4.738777886313531,
-    "bboxRight": 4.864956392694094,
+    "bboxRight": 4.8686118925524235,
     "bboxTop": 52.41527862086727,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "74 MW",
@@ -7745,8 +7730,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "42 MW",
-    "queueWithdrawal": "25.2 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "25.3 MW",
     "requiredTransportCapacityInjection": "5 MW",
     "requiredTransportCapacityWithdrawal": "53 MW",
     "rnb": "Liander",
@@ -7755,7 +7740,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "42",
+    "uniqueRequestsWithdrawal": "43",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2031"
   },
@@ -8296,7 +8281,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "12 MW",
+    "queueInjection": "7.7 MW",
     "queueWithdrawal": "4.5 MW",
     "requiredTransportCapacityInjection": "25 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
@@ -8330,7 +8315,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS BERGUM CENTRALE 10-2i",
-        "projectPhase": "inProgress",
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "3",
         "scheduleDescription": "Eerste inschatting",
@@ -8414,8 +8399,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "15 MW",
-    "queueWithdrawal": "3 MW",
+    "queueInjection": "4.6 MW",
+    "queueWithdrawal": "3.6 MW",
     "requiredTransportCapacityInjection": "24 MW",
     "requiredTransportCapacityWithdrawal": "32 MW",
     "rnb": "Liander",
@@ -8423,8 +8408,8 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "25",
-    "uniqueRequestsWithdrawal": "15",
+    "uniqueRequestsInjection": "27",
+    "uniqueRequestsWithdrawal": "17",
     "yearSolvedInjection": "2028",
     "yearSolvedWithdrawal": "2028"
   },
@@ -9040,8 +9025,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "27 MW",
-    "queueWithdrawal": "18.3 MW",
+    "queueInjection": "1.8 MW",
+    "queueWithdrawal": "18.7 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -9050,12 +9035,12 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "7",
-    "uniqueRequestsWithdrawal": "27",
+    "uniqueRequestsWithdrawal": "31",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2030"
   },
   "OS BIJLMER NOORD 20-4i": {
-    "bboxBottom": 52.30019853860411,
+    "bboxBottom": 52.298353643530206,
     "bboxLeft": 4.916495873733187,
     "bboxRight": 4.96053154008523,
     "bboxTop": 52.339638750013926,
@@ -9488,8 +9473,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "40 MW",
-    "queueWithdrawal": "56.3 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "55 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "62 MW",
     "rnb": "Liander",
@@ -9498,7 +9483,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "40",
+    "uniqueRequestsWithdrawal": "39",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2030"
   },
@@ -9506,7 +9491,7 @@
     "bboxBottom": 52.273896386111645,
     "bboxLeft": 4.917711244038462,
     "bboxRight": 5.007951944591508,
-    "bboxTop": 52.317134601879786,
+    "bboxTop": 52.32272876239701,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "112 MW",
     "existingTransportCapacityWithdrawal": "100 MW",
@@ -9921,7 +9906,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "34 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "18.9 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "65 MW",
@@ -9931,7 +9916,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "34",
+    "uniqueRequestsWithdrawal": "35",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -10802,8 +10787,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "33 MW",
-    "queueWithdrawal": "54.7 MW",
+    "queueInjection": "43.8 MW",
+    "queueWithdrawal": "54.8 MW",
     "requiredTransportCapacityInjection": "102 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
     "rnb": "Liander",
@@ -10811,8 +10796,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "21",
-    "uniqueRequestsWithdrawal": "33",
+    "uniqueRequestsInjection": "22",
+    "uniqueRequestsWithdrawal": "34",
     "yearSolvedInjection": "2036",
     "yearSolvedWithdrawal": "-"
   },
@@ -11250,7 +11235,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "7 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "0.6 MW",
     "requiredTransportCapacityInjection": "4 MW",
     "requiredTransportCapacityWithdrawal": "17 MW",
@@ -11265,9 +11250,9 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS CULEMBORG 10-1i": {
-    "bboxBottom": 51.855317609878234,
-    "bboxLeft": 5.116985546483251,
-    "bboxRight": 5.375484413372496,
+    "bboxBottom": 51.800497620330056,
+    "bboxLeft": 4.999934089803545,
+    "bboxRight": 5.908145556655848,
     "bboxTop": 51.97875747724225,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "66 MW",
@@ -11728,8 +11713,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "66 MW",
-    "queueWithdrawal": "21.8 MW",
+    "queueInjection": "13.3 MW",
+    "queueWithdrawal": "21.7 MW",
     "requiredTransportCapacityInjection": "45 MW",
     "requiredTransportCapacityWithdrawal": "39 MW",
     "rnb": "Liander",
@@ -11737,14 +11722,14 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "36",
-    "uniqueRequestsWithdrawal": "66",
+    "uniqueRequestsInjection": "37",
+    "uniqueRequestsWithdrawal": "65",
     "yearSolvedInjection": "2036",
     "yearSolvedWithdrawal": "2035"
   },
   "OS CULEMBORG 10-2i": {
-    "bboxBottom": 51.896411967929666,
-    "bboxLeft": 5.231880116203969,
+    "bboxBottom": 51.88962122461597,
+    "bboxLeft": 5.211368412526361,
     "bboxRight": 5.396714187986421,
     "bboxTop": 51.96639483776867,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -12176,7 +12161,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "8 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "0.9 MW",
     "requiredTransportCapacityInjection": "18 MW",
     "requiredTransportCapacityWithdrawal": "11 MW",
@@ -12191,10 +12176,10 @@
     "yearSolvedWithdrawal": "2035"
   },
   "OS CULEMBORG 10-9i": {
-    "bboxBottom": 51.88663894610402,
-    "bboxLeft": 5.17158107066519,
+    "bboxBottom": 51.891998340755535,
+    "bboxLeft": 5.154278422617168,
     "bboxRight": 5.425607504523511,
-    "bboxTop": 51.967448325528885,
+    "bboxTop": 51.9638985393096,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "23 MW",
     "existingTransportCapacityWithdrawal": "12 MW",
@@ -12624,8 +12609,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "19 MW",
-    "queueWithdrawal": "6.8 MW",
+    "queueInjection": "2.6 MW",
+    "queueWithdrawal": "7.2 MW",
     "requiredTransportCapacityInjection": "10 MW",
     "requiredTransportCapacityWithdrawal": "12 MW",
     "rnb": "Liander",
@@ -12633,8 +12618,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "10",
-    "uniqueRequestsWithdrawal": "19",
+    "uniqueRequestsInjection": "9",
+    "uniqueRequestsWithdrawal": "20",
     "yearSolvedInjection": "2035",
     "yearSolvedWithdrawal": "2035"
   },
@@ -13072,7 +13057,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "70 MW",
+    "queueInjection": "10.8 MW",
     "queueWithdrawal": "9.5 MW",
     "requiredTransportCapacityInjection": "61 MW",
     "requiredTransportCapacityWithdrawal": "68 MW",
@@ -13081,7 +13066,7 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "42",
+    "uniqueRequestsInjection": "41",
     "uniqueRequestsWithdrawal": "70",
     "yearSolvedInjection": "2033",
     "yearSolvedWithdrawal": "2033"
@@ -13520,8 +13505,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "57 MW",
-    "queueWithdrawal": "20 MW",
+    "queueInjection": "20.5 MW",
+    "queueWithdrawal": "19.7 MW",
     "requiredTransportCapacityInjection": "16 MW",
     "requiredTransportCapacityWithdrawal": "41 MW",
     "rnb": "Liander",
@@ -13529,8 +13514,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "47",
-    "uniqueRequestsWithdrawal": "57",
+    "uniqueRequestsInjection": "46",
+    "uniqueRequestsWithdrawal": "54",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2031"
   },
@@ -13968,8 +13953,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "11 MW",
-    "queueWithdrawal": "13.5 MW",
+    "queueInjection": "10.8 MW",
+    "queueWithdrawal": "33.8 MW",
     "requiredTransportCapacityInjection": "27 MW",
     "requiredTransportCapacityWithdrawal": "16 MW",
     "rnb": "Liander",
@@ -13978,13 +13963,13 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "6",
-    "uniqueRequestsWithdrawal": "11",
+    "uniqueRequestsWithdrawal": "15",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2031"
   },
   "OS DE WEEL 20-1i": {
     "bboxBottom": 52.641314226271064,
-    "bboxLeft": 4.681650729344389,
+    "bboxLeft": 4.785580261969571,
     "bboxRight": 5.050457512368397,
     "bboxTop": 52.80598856435782,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -14491,8 +14476,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "101 MW",
-    "queueWithdrawal": "80.9 MW",
+    "queueInjection": "55.2 MW",
+    "queueWithdrawal": "80.1 MW",
     "requiredTransportCapacityInjection": "84 MW",
     "requiredTransportCapacityWithdrawal": "54 MW",
     "rnb": "Liander",
@@ -14500,8 +14485,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "69",
-    "uniqueRequestsWithdrawal": "101",
+    "uniqueRequestsInjection": "60",
+    "uniqueRequestsWithdrawal": "99",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2026"
   },
@@ -14509,7 +14494,7 @@
     "bboxBottom": 52.878762686932504,
     "bboxLeft": 4.713373481051107,
     "bboxRight": 4.873673581915542,
-    "bboxTop": 52.96538332672962,
+    "bboxTop": 52.966096319529974,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "89 MW",
     "existingTransportCapacityWithdrawal": "44 MW",
@@ -15014,8 +14999,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "28 MW",
-    "queueWithdrawal": "12.3 MW",
+    "queueInjection": "3.6 MW",
+    "queueWithdrawal": "12.1 MW",
     "requiredTransportCapacityInjection": "28 MW",
     "requiredTransportCapacityWithdrawal": "18 MW",
     "rnb": "Liander",
@@ -15024,7 +15009,7 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "23",
-    "uniqueRequestsWithdrawal": "28",
+    "uniqueRequestsWithdrawal": "25",
     "yearSolvedInjection": "2030",
     "yearSolvedWithdrawal": "2032"
   },
@@ -15537,8 +15522,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "11 MW",
-    "queueWithdrawal": "14.6 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "14.9 MW",
     "requiredTransportCapacityInjection": "4 MW",
     "requiredTransportCapacityWithdrawal": "14 MW",
     "rnb": "Liander",
@@ -15547,14 +15532,14 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "11",
+    "uniqueRequestsWithdrawal": "12",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2032"
   },
   "OS DODEWAARD 10-1i": {
-    "bboxBottom": 51.89543761925858,
-    "bboxLeft": 5.469739834144218,
-    "bboxRight": 5.728178536870203,
+    "bboxBottom": 51.89219843512383,
+    "bboxLeft": 5.491746153266674,
+    "bboxRight": 5.743977966042051,
     "bboxTop": 51.97183653736813,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "96 MW",
@@ -15985,8 +15970,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "36 MW",
-    "queueWithdrawal": "5.2 MW",
+    "queueInjection": "15.2 MW",
+    "queueWithdrawal": "7 MW",
     "requiredTransportCapacityInjection": "35 MW",
     "requiredTransportCapacityWithdrawal": "38 MW",
     "rnb": "Liander",
@@ -15994,16 +15979,16 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "34",
-    "uniqueRequestsWithdrawal": "36",
+    "uniqueRequestsInjection": "35",
+    "uniqueRequestsWithdrawal": "39",
     "yearSolvedInjection": "2028",
     "yearSolvedWithdrawal": "2033"
   },
   "OS DODEWAARD 10-3i": {
     "bboxBottom": 51.88980290319556,
-    "bboxLeft": 5.652340175680795,
-    "bboxRight": 5.795420276846368,
-    "bboxTop": 51.96495458688601,
+    "bboxLeft": 5.668584326332891,
+    "bboxRight": 5.780328667396522,
+    "bboxTop": 51.96196491420271,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "96 MW",
     "existingTransportCapacityWithdrawal": "48 MW",
@@ -16433,8 +16418,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "26 MW",
-    "queueWithdrawal": "35.9 MW",
+    "queueInjection": "34.3 MW",
+    "queueWithdrawal": "37.2 MW",
     "requiredTransportCapacityInjection": "53 MW",
     "requiredTransportCapacityWithdrawal": "10 MW",
     "rnb": "Liander",
@@ -16442,8 +16427,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "9",
-    "uniqueRequestsWithdrawal": "26",
+    "uniqueRequestsInjection": "10",
+    "uniqueRequestsWithdrawal": "27",
     "yearSolvedInjection": "2033",
     "yearSolvedWithdrawal": "2033"
   },
@@ -17762,8 +17747,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "164 MW",
-    "queueWithdrawal": "54.2 MW",
+    "queueInjection": "48.2 MW",
+    "queueWithdrawal": "57.1 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -17771,14 +17756,14 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "105",
-    "uniqueRequestsWithdrawal": "164",
+    "uniqueRequestsInjection": "107",
+    "uniqueRequestsWithdrawal": "156",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2026"
   },
   "OS DOETINCHEM 20-6i": {
     "bboxBottom": 51.89508603386074,
-    "bboxLeft": 6.149856370237105,
+    "bboxLeft": 6.141109545831633,
     "bboxRight": 6.477937065305632,
     "bboxTop": 52.044874812645425,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -18195,8 +18180,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "75 MW",
-    "queueWithdrawal": "30.2 MW",
+    "queueInjection": "19.5 MW",
+    "queueWithdrawal": "27.5 MW",
     "requiredTransportCapacityInjection": "28 MW",
     "requiredTransportCapacityWithdrawal": "31 MW",
     "rnb": "Liander",
@@ -18205,15 +18190,15 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "40",
-    "uniqueRequestsWithdrawal": "75",
+    "uniqueRequestsWithdrawal": "70",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS DOETINCHEM 20-7i": {
-    "bboxBottom": 52.001554124020885,
-    "bboxLeft": 6.208773543826975,
+    "bboxBottom": 52.007154895668386,
+    "bboxLeft": 6.242955988165311,
     "bboxRight": 6.414099712890743,
-    "bboxTop": 52.10756858162926,
+    "bboxTop": 52.078102795688835,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -18628,8 +18613,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "13 MW",
-    "queueWithdrawal": "10.2 MW",
+    "queueInjection": "14.4 MW",
+    "queueWithdrawal": "15.1 MW",
     "requiredTransportCapacityInjection": "4 MW",
     "requiredTransportCapacityWithdrawal": "66 MW",
     "rnb": "Liander",
@@ -18638,12 +18623,12 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "15",
-    "uniqueRequestsWithdrawal": "13",
+    "uniqueRequestsWithdrawal": "14",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS DOKKUM 10-1i": {
-    "bboxBottom": 53.310940379752566,
+    "bboxBottom": 53.21037692059513,
     "bboxLeft": 5.757174175494063,
     "bboxRight": 6.392576540930965,
     "bboxTop": 53.51735501772197,
@@ -18662,7 +18647,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS DOKKUM 10-1i",
-        "projectPhase": "inProgress",
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "3",
         "scheduleDescription": "Eerste inschatting",
@@ -18746,7 +18731,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "5 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "3.1 MW",
     "requiredTransportCapacityInjection": "16 MW",
     "requiredTransportCapacityWithdrawal": "13 MW",
@@ -18761,7 +18746,7 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS DOKKUM 20kV 20-1i": {
-    "bboxBottom": 53.22414789443933,
+    "bboxBottom": 51.95839074935985,
     "bboxLeft": 5.613529747010745,
     "bboxRight": 6.1632510604887845,
     "bboxTop": 53.4714799025021,
@@ -18864,8 +18849,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "18 MW",
-    "queueWithdrawal": "33.4 MW",
+    "queueInjection": "18.1 MW",
+    "queueWithdrawal": "35.5 MW",
     "requiredTransportCapacityInjection": "41 MW",
     "requiredTransportCapacityWithdrawal": "44 MW",
     "rnb": "Liander",
@@ -18873,8 +18858,8 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "14",
-    "uniqueRequestsWithdrawal": "18",
+    "uniqueRequestsInjection": "15",
+    "uniqueRequestsWithdrawal": "19",
     "yearSolvedInjection": "2031",
     "yearSolvedWithdrawal": "2031"
   },
@@ -18982,8 +18967,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "23 MW",
-    "queueWithdrawal": "11.2 MW",
+    "queueInjection": "6.5 MW",
+    "queueWithdrawal": "9.2 MW",
     "requiredTransportCapacityInjection": "53 MW",
     "requiredTransportCapacityWithdrawal": "54 MW",
     "rnb": "Liander",
@@ -18991,8 +18976,8 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "15",
-    "uniqueRequestsWithdrawal": "23",
+    "uniqueRequestsInjection": "12",
+    "uniqueRequestsWithdrawal": "21",
     "yearSolvedInjection": "2034",
     "yearSolvedWithdrawal": "2034"
   },
@@ -19100,8 +19085,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "11 MW",
-    "queueWithdrawal": "3.3 MW",
+    "queueInjection": "9.1 MW",
+    "queueWithdrawal": "6.9 MW",
     "requiredTransportCapacityInjection": "24 MW",
     "requiredTransportCapacityWithdrawal": "43 MW",
     "rnb": "Liander",
@@ -19109,8 +19094,8 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "16",
-    "uniqueRequestsWithdrawal": "11",
+    "uniqueRequestsInjection": "19",
+    "uniqueRequestsWithdrawal": "14",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2034"
   },
@@ -19533,8 +19518,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "51 MW",
-    "queueWithdrawal": "6.5 MW",
+    "queueInjection": "10 MW",
+    "queueWithdrawal": "7.4 MW",
     "requiredTransportCapacityInjection": "45 MW",
     "requiredTransportCapacityWithdrawal": "57 MW",
     "rnb": "Liander",
@@ -19543,14 +19528,14 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "44",
-    "uniqueRequestsWithdrawal": "51",
+    "uniqueRequestsWithdrawal": "50",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS DRONTEN 20KV 20-2i": {
-    "bboxBottom": 52.37033909405359,
-    "bboxLeft": 5.523502209419917,
-    "bboxRight": 5.855099418446824,
+    "bboxBottom": 52.43689279477255,
+    "bboxLeft": 5.692039109825816,
+    "bboxRight": 5.769542758220529,
     "bboxTop": 52.55019765846439,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
@@ -19966,7 +19951,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "35 MW",
+    "queueInjection": "6.9 MW",
     "queueWithdrawal": "34.2 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
@@ -19976,13 +19961,13 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "23",
-    "uniqueRequestsWithdrawal": "35",
+    "uniqueRequestsWithdrawal": "36",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS DRUTEN 10-1i": {
     "bboxBottom": 51.792449658859304,
-    "bboxLeft": 5.472216985775346,
+    "bboxLeft": 5.429215153514584,
     "bboxRight": 5.721895029739526,
     "bboxTop": 51.90180355753509,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -20414,8 +20399,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "50 MW",
-    "queueWithdrawal": "8.5 MW",
+    "queueInjection": "51.2 MW",
+    "queueWithdrawal": "8.2 MW",
     "requiredTransportCapacityInjection": "81 MW",
     "requiredTransportCapacityWithdrawal": "36 MW",
     "rnb": "Liander",
@@ -20423,8 +20408,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "38",
-    "uniqueRequestsWithdrawal": "50",
+    "uniqueRequestsInjection": "39",
+    "uniqueRequestsWithdrawal": "48",
     "yearSolvedInjection": "2027",
     "yearSolvedWithdrawal": "-"
   },
@@ -20862,7 +20847,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "23 MW",
+    "queueInjection": "1.5 MW",
     "queueWithdrawal": "5.6 MW",
     "requiredTransportCapacityInjection": "9 MW",
     "requiredTransportCapacityWithdrawal": "35 MW",
@@ -21385,7 +21370,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "11 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "6.1 MW",
     "requiredTransportCapacityInjection": "8 MW",
     "requiredTransportCapacityWithdrawal": "20 MW",
@@ -21401,7 +21386,7 @@
   },
   "OS EDAM 10-2i": {
     "bboxBottom": 52.41512927254887,
-    "bboxLeft": 4.959617835025467,
+    "bboxLeft": 4.942081840881547,
     "bboxRight": 5.139381651264863,
     "bboxTop": 52.628590109213164,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -21908,8 +21893,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "23 MW",
-    "queueWithdrawal": "4.7 MW",
+    "queueInjection": "1.1 MW",
+    "queueWithdrawal": "4.4 MW",
     "requiredTransportCapacityInjection": "11 MW",
     "requiredTransportCapacityWithdrawal": "24 MW",
     "rnb": "Liander",
@@ -21918,14 +21903,14 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "8",
-    "uniqueRequestsWithdrawal": "23",
+    "uniqueRequestsWithdrawal": "22",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2026"
   },
   "OS EDE 10-1i": {
     "bboxBottom": 52.01949948728998,
     "bboxLeft": 5.015025095831887,
-    "bboxRight": 5.696652028743759,
+    "bboxRight": 5.974251609028763,
     "bboxTop": 52.35140620356432,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "66 MW",
@@ -22341,8 +22326,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "26 MW",
-    "queueWithdrawal": "3.5 MW",
+    "queueInjection": "1.7 MW",
+    "queueWithdrawal": "3.6 MW",
     "requiredTransportCapacityInjection": "12 MW",
     "requiredTransportCapacityWithdrawal": "34 MW",
     "rnb": "Liander",
@@ -22351,15 +22336,15 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "18",
-    "uniqueRequestsWithdrawal": "26",
+    "uniqueRequestsWithdrawal": "27",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS EDE 10-2i": {
     "bboxBottom": 52.00106742381514,
-    "bboxLeft": 5.5498793387053205,
+    "bboxLeft": 4.672002646872158,
     "bboxRight": 5.870878599322371,
-    "bboxTop": 52.168715157579335,
+    "bboxTop": 52.375697745576424,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "91 MW",
     "existingTransportCapacityWithdrawal": "69 MW",
@@ -22368,6 +22353,21 @@
     "information": "",
     "name": "OS EDE 10-2i",
     "projects": [
+      {
+        "dateString": "2028 - Q2",
+        "description": null,
+        "endDate": null,
+        "gridOperator": "Liander",
+        "gridOperatorType": "RNB",
+        "name": "Extra capaciteit op knooppunt OS EDE 10-2i",
+        "projectPhase": "inProgress",
+        "projectUrl": null,
+        "quarter": "2",
+        "scheduleDescription": "Eerste inschatting",
+        "source": "Laatste Inzichten",
+        "startDate": null,
+        "year": "2028"
+      },
       {
         "dateString": "2038 - 2041",
         "description": null,
@@ -22774,8 +22774,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "84 MW",
-    "queueWithdrawal": "24.3 MW",
+    "queueInjection": "16.3 MW",
+    "queueWithdrawal": "24 MW",
     "requiredTransportCapacityInjection": "52 MW",
     "requiredTransportCapacityWithdrawal": "73 MW",
     "rnb": "Liander",
@@ -22783,16 +22783,16 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "54",
+    "uniqueRequestsInjection": "57",
     "uniqueRequestsWithdrawal": "84",
     "yearSolvedInjection": "-",
-    "yearSolvedWithdrawal": "-"
+    "yearSolvedWithdrawal": "2028"
   },
   "OS EERBEEK 10-1i + 10-2i": {
     "bboxBottom": 52.01968595955358,
     "bboxLeft": 5.833050188505318,
     "bboxRight": 6.218380584096671,
-    "bboxTop": 52.18069361891149,
+    "bboxTop": 52.17044502910273,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "104 MW",
     "existingTransportCapacityWithdrawal": "69 MW",
@@ -23207,8 +23207,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "36 MW",
-    "queueWithdrawal": "25.2 MW",
+    "queueInjection": "23.7 MW",
+    "queueWithdrawal": "24.8 MW",
     "requiredTransportCapacityInjection": "51 MW",
     "requiredTransportCapacityWithdrawal": "70 MW",
     "rnb": "Liander",
@@ -23216,8 +23216,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "29",
-    "uniqueRequestsWithdrawal": "36",
+    "uniqueRequestsInjection": "28",
+    "uniqueRequestsWithdrawal": "32",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -23297,8 +23297,8 @@
   "OS ELST 10-1i": {
     "bboxBottom": 51.851313126006474,
     "bboxLeft": 5.706345301006021,
-    "bboxRight": 5.89575690643384,
-    "bboxTop": 51.97364867027478,
+    "bboxRight": 6.101260220189284,
+    "bboxTop": 53.10611760405322,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "104 MW",
     "existingTransportCapacityWithdrawal": "69 MW",
@@ -23713,7 +23713,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "37 MW",
+    "queueInjection": "5.9 MW",
     "queueWithdrawal": "8.1 MW",
     "requiredTransportCapacityInjection": "31 MW",
     "requiredTransportCapacityWithdrawal": "45 MW",
@@ -24146,8 +24146,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "46 MW",
-    "queueWithdrawal": "10.4 MW",
+    "queueInjection": "2.6 MW",
+    "queueWithdrawal": "9.1 MW",
     "requiredTransportCapacityInjection": "8 MW",
     "requiredTransportCapacityWithdrawal": "34 MW",
     "rnb": "Liander",
@@ -24155,7 +24155,7 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "27",
+    "uniqueRequestsInjection": "26",
     "uniqueRequestsWithdrawal": "46",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
@@ -24163,7 +24163,7 @@
   "OS EMMELOORD 10-1i": {
     "bboxBottom": 52.61074430391646,
     "bboxLeft": 5.591471922281916,
-    "bboxRight": 5.85678774952178,
+    "bboxRight": 5.853542006791303,
     "bboxTop": 52.74800055411403,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "73 MW",
@@ -24234,7 +24234,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "15 MW",
+    "queueInjection": "10.5 MW",
     "queueWithdrawal": "6 MW",
     "requiredTransportCapacityInjection": "32 MW",
     "requiredTransportCapacityWithdrawal": "24 MW",
@@ -24243,7 +24243,7 @@
     "tennetWithdrawalMax": 0.0,
     "tennetYearSolvedInjection": "2032",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "29",
+    "uniqueRequestsInjection": "27",
     "uniqueRequestsWithdrawal": "15",
     "yearSolvedInjection": "2031",
     "yearSolvedWithdrawal": "2031"
@@ -24252,7 +24252,7 @@
     "bboxBottom": 52.61486916754475,
     "bboxLeft": 5.59874822608014,
     "bboxRight": 5.919110068758811,
-    "bboxTop": 52.709208787958005,
+    "bboxTop": 52.71766746563493,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "145 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -24322,8 +24322,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "24 MW",
-    "queueWithdrawal": "26.2 MW",
+    "queueInjection": "20.7 MW",
+    "queueWithdrawal": "26.1 MW",
     "requiredTransportCapacityInjection": "39 MW",
     "requiredTransportCapacityWithdrawal": "51 MW",
     "rnb": "Liander",
@@ -24331,8 +24331,8 @@
     "tennetWithdrawalMax": 0.0,
     "tennetYearSolvedInjection": "2032",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "27",
-    "uniqueRequestsWithdrawal": "24",
+    "uniqueRequestsInjection": "26",
+    "uniqueRequestsWithdrawal": "23",
     "yearSolvedInjection": "2031",
     "yearSolvedWithdrawal": "2031"
   },
@@ -24340,7 +24340,7 @@
     "bboxBottom": 52.523590498016894,
     "bboxLeft": 5.179043642758618,
     "bboxRight": 5.435955084351747,
-    "bboxTop": 52.7470161582255,
+    "bboxTop": 52.75346352443555,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "73 MW",
     "existingTransportCapacityWithdrawal": "36 MW",
@@ -24860,7 +24860,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "17 MW",
+    "queueInjection": "4.3 MW",
     "queueWithdrawal": "12.7 MW",
     "requiredTransportCapacityInjection": "19 MW",
     "requiredTransportCapacityWithdrawal": "32 MW",
@@ -24869,7 +24869,7 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "10",
+    "uniqueRequestsInjection": "8",
     "uniqueRequestsWithdrawal": "17",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2034"
@@ -25368,7 +25368,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "10 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "8 MW",
     "requiredTransportCapacityInjection": "4 MW",
     "requiredTransportCapacityWithdrawal": "23 MW",
@@ -25816,8 +25816,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "50 MW",
-    "queueWithdrawal": "10.9 MW",
+    "queueInjection": "6.7 MW",
+    "queueWithdrawal": "11.1 MW",
     "requiredTransportCapacityInjection": "6 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
     "rnb": "Liander",
@@ -25826,7 +25826,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "17",
-    "uniqueRequestsWithdrawal": "50",
+    "uniqueRequestsWithdrawal": "52",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2029"
   },
@@ -25834,7 +25834,7 @@
     "bboxBottom": 52.34796460300542,
     "bboxLeft": 4.879986917498546,
     "bboxRight": 4.905488209549084,
-    "bboxTop": 52.371669782464856,
+    "bboxTop": 52.373728426012356,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "77 MW",
     "existingTransportCapacityWithdrawal": "57 MW",
@@ -26249,7 +26249,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "13 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "1.5 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "42 MW",
@@ -26485,7 +26485,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "7 MW",
+    "queueInjection": "2.1 MW",
     "queueWithdrawal": "4.1 MW",
     "requiredTransportCapacityInjection": "20 MW",
     "requiredTransportCapacityWithdrawal": "19 MW",
@@ -26494,7 +26494,7 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "8",
+    "uniqueRequestsInjection": "7",
     "uniqueRequestsWithdrawal": "7",
     "yearSolvedInjection": "2027",
     "yearSolvedWithdrawal": "2027"
@@ -26933,8 +26933,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "20 MW",
-    "queueWithdrawal": "5.5 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "5.7 MW",
     "requiredTransportCapacityInjection": "23 MW",
     "requiredTransportCapacityWithdrawal": "55 MW",
     "rnb": "Liander",
@@ -26943,14 +26943,14 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "20",
+    "uniqueRequestsWithdrawal": "21",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2032"
   },
   "OS HAARLEMMERMEER 20-2i": {
     "bboxBottom": 52.256602391712505,
     "bboxLeft": 4.688820908621623,
-    "bboxRight": 4.772782879547249,
+    "bboxRight": 4.77062696689211,
     "bboxTop": 52.285665169070015,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
@@ -27829,8 +27829,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "63 MW",
-    "queueWithdrawal": "13.6 MW",
+    "queueInjection": "9.3 MW",
+    "queueWithdrawal": "13.5 MW",
     "requiredTransportCapacityInjection": "22 MW",
     "requiredTransportCapacityWithdrawal": "47 MW",
     "rnb": "Liander",
@@ -28262,8 +28262,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "59 MW",
-    "queueWithdrawal": "11.2 MW",
+    "queueInjection": "8.3 MW",
+    "queueWithdrawal": "6.3 MW",
     "requiredTransportCapacityInjection": "37 MW",
     "requiredTransportCapacityWithdrawal": "67 MW",
     "rnb": "Liander",
@@ -28271,8 +28271,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "39",
-    "uniqueRequestsWithdrawal": "59",
+    "uniqueRequestsInjection": "38",
+    "uniqueRequestsWithdrawal": "52",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -28695,8 +28695,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "48 MW",
-    "queueWithdrawal": "6.6 MW",
+    "queueInjection": "9.3 MW",
+    "queueWithdrawal": "5.9 MW",
     "requiredTransportCapacityInjection": "32 MW",
     "requiredTransportCapacityWithdrawal": "44 MW",
     "rnb": "Liander",
@@ -28705,15 +28705,15 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "42",
-    "uniqueRequestsWithdrawal": "48",
+    "uniqueRequestsWithdrawal": "50",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS HARSELAAR 20-3i": {
     "bboxBottom": 52.06965639748651,
     "bboxLeft": 5.4243348045047375,
-    "bboxRight": 5.6316998476516344,
-    "bboxTop": 52.2100043790584,
+    "bboxRight": 5.657222154907934,
+    "bboxTop": 52.201892350611885,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "94 MW",
     "existingTransportCapacityWithdrawal": "94 MW",
@@ -28736,6 +28736,21 @@
         "source": "Laatste Inzichten",
         "startDate": null,
         "year": "2029"
+      },
+      {
+        "dateString": "2030 - Q4",
+        "description": null,
+        "endDate": null,
+        "gridOperator": "Liander",
+        "gridOperatorType": "RNB",
+        "name": "Extra capaciteit op knooppunt OS NIJKERK 50-1i",
+        "projectPhase": "scheduled",
+        "projectUrl": null,
+        "quarter": "4",
+        "scheduleDescription": "Eerste inschatting",
+        "source": "Laatste Inzichten",
+        "startDate": null,
+        "year": "2030"
       },
       {
         "dateString": "2038 - 2041",
@@ -29143,8 +29158,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "82 MW",
-    "queueWithdrawal": "71.7 MW",
+    "queueInjection": "64.2 MW",
+    "queueWithdrawal": "70.9 MW",
     "requiredTransportCapacityInjection": "64 MW",
     "requiredTransportCapacityWithdrawal": "76 MW",
     "rnb": "Liander",
@@ -29152,13 +29167,13 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "51",
-    "uniqueRequestsWithdrawal": "82",
+    "uniqueRequestsInjection": "49",
+    "uniqueRequestsWithdrawal": "77",
     "yearSolvedInjection": "-",
-    "yearSolvedWithdrawal": "2029"
+    "yearSolvedWithdrawal": "2030"
   },
   "OS HATTEM 10-1i": {
-    "bboxBottom": 52.35148176721655,
+    "bboxBottom": 52.329174871651624,
     "bboxLeft": 5.924150415321142,
     "bboxRight": 6.1354257919006745,
     "bboxTop": 52.5241377949152,
@@ -29591,8 +29606,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "43 MW",
-    "queueWithdrawal": "35 MW",
+    "queueInjection": "12.4 MW",
+    "queueWithdrawal": "34.4 MW",
     "requiredTransportCapacityInjection": "38 MW",
     "requiredTransportCapacityWithdrawal": "45 MW",
     "rnb": "Liander",
@@ -29601,7 +29616,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "40",
-    "uniqueRequestsWithdrawal": "43",
+    "uniqueRequestsWithdrawal": "41",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2028"
   },
@@ -29694,8 +29709,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "14 MW",
-    "queueWithdrawal": "10 MW",
+    "queueInjection": "17 MW",
+    "queueWithdrawal": "10.5 MW",
     "requiredTransportCapacityInjection": "32 MW",
     "requiredTransportCapacityWithdrawal": "34 MW",
     "rnb": "Liander",
@@ -29704,13 +29719,13 @@
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
     "uniqueRequestsInjection": "9",
-    "uniqueRequestsWithdrawal": "14",
+    "uniqueRequestsWithdrawal": "15",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS HEERHUGOWAARD 10-1i + 10-2i": {
-    "bboxBottom": 52.657118573441686,
-    "bboxLeft": 4.79967276489751,
+    "bboxBottom": 52.65846993981031,
+    "bboxLeft": 4.812131331035713,
     "bboxRight": 4.8736249721879155,
     "bboxTop": 52.71021168071245,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -30202,8 +30217,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "31 MW",
-    "queueWithdrawal": "5.6 MW",
+    "queueInjection": "3.1 MW",
+    "queueWithdrawal": "5.4 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -30212,14 +30227,14 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "11",
-    "uniqueRequestsWithdrawal": "31",
+    "uniqueRequestsWithdrawal": "29",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS HEILOO 10-1i": {
     "bboxBottom": 52.5357866690873,
     "bboxLeft": 4.616594956381533,
-    "bboxRight": 4.761652290991854,
+    "bboxRight": 4.765810767965218,
     "bboxTop": 52.64692203140047,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
@@ -30239,6 +30254,21 @@
         "projectPhase": null,
         "projectUrl": null,
         "quarter": "4",
+        "scheduleDescription": "Eerste inschatting",
+        "source": "Laatste Inzichten",
+        "startDate": null,
+        "year": "2033"
+      },
+      {
+        "dateString": "2033 - Q2",
+        "description": null,
+        "endDate": null,
+        "gridOperator": "Liander",
+        "gridOperatorType": "RNB",
+        "name": "Extra capaciteit op knooppunt OS OUDORP 50-1i",
+        "projectPhase": "scheduled",
+        "projectUrl": null,
+        "quarter": "2",
         "scheduleDescription": "Eerste inschatting",
         "source": "Laatste Inzichten",
         "startDate": null,
@@ -30725,8 +30755,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "14 MW",
-    "queueWithdrawal": "2.4 MW",
+    "queueInjection": "1.6 MW",
+    "queueWithdrawal": "2.6 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -30735,15 +30765,15 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "8",
-    "uniqueRequestsWithdrawal": "14",
+    "uniqueRequestsWithdrawal": "16",
     "yearSolvedInjection": "2033",
-    "yearSolvedWithdrawal": "2032"
+    "yearSolvedWithdrawal": "2033"
   },
   "OS HEILOO 10-2i": {
-    "bboxBottom": 52.530978458355165,
+    "bboxBottom": 52.52572484540919,
     "bboxLeft": 4.598302673197161,
     "bboxRight": 4.744661312066702,
-    "bboxTop": 52.61639379691561,
+    "bboxTop": 52.614442606489725,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -31233,7 +31263,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "12 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "1.2 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
@@ -31351,8 +31381,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "19 MW",
-    "queueWithdrawal": "8.2 MW",
+    "queueInjection": "12.5 MW",
+    "queueWithdrawal": "8.4 MW",
     "requiredTransportCapacityInjection": "40 MW",
     "requiredTransportCapacityWithdrawal": "32 MW",
     "rnb": "Liander",
@@ -31360,8 +31390,8 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "22",
-    "uniqueRequestsWithdrawal": "19",
+    "uniqueRequestsInjection": "20",
+    "uniqueRequestsWithdrawal": "20",
     "yearSolvedInjection": "2032",
     "yearSolvedWithdrawal": "2032"
   },
@@ -31469,8 +31499,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "4 MW",
-    "queueWithdrawal": "2 MW",
+    "queueInjection": "3.1 MW",
+    "queueWithdrawal": "-",
     "requiredTransportCapacityInjection": "16 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
     "rnb": "Liander",
@@ -31479,14 +31509,14 @@
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
     "uniqueRequestsInjection": "6",
-    "uniqueRequestsWithdrawal": "4",
+    "uniqueRequestsWithdrawal": "-",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2030"
   },
   "OS HERBAYUM 20KV 20-1i": {
     "bboxBottom": 53.060678441674554,
     "bboxLeft": 4.845011938649826,
-    "bboxRight": 5.761107977666386,
+    "bboxRight": 5.743915888773676,
     "bboxTop": 53.444239958289764,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "65 MW",
@@ -31587,8 +31617,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "9 MW",
-    "queueWithdrawal": "4 MW",
+    "queueInjection": "23.9 MW",
+    "queueWithdrawal": "5.6 MW",
     "requiredTransportCapacityInjection": "40 MW",
     "requiredTransportCapacityWithdrawal": "21 MW",
     "rnb": "Liander",
@@ -31596,8 +31626,8 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "13",
-    "uniqueRequestsWithdrawal": "9",
+    "uniqueRequestsInjection": "10",
+    "uniqueRequestsWithdrawal": "12",
     "yearSolvedInjection": "2029",
     "yearSolvedWithdrawal": "-"
   },
@@ -31705,7 +31735,7 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS HILLEGOM 10-1i": {
-    "bboxBottom": 52.26970367899862,
+    "bboxBottom": 52.2568033243674,
     "bboxLeft": 4.53361607720291,
     "bboxRight": 4.611676039331039,
     "bboxTop": 52.318382361153404,
@@ -31913,7 +31943,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "20 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "5 MW",
     "requiredTransportCapacityInjection": "12 MW",
     "requiredTransportCapacityWithdrawal": "22 MW",
@@ -31922,8 +31952,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2034",
-    "uniqueRequestsInjection": "4",
-    "uniqueRequestsWithdrawal": "20",
+    "uniqueRequestsInjection": "-",
+    "uniqueRequestsWithdrawal": "21",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2031"
   },
@@ -31931,7 +31961,7 @@
     "bboxBottom": 52.19802943700936,
     "bboxLeft": 5.07421271566031,
     "bboxRight": 5.194958127957314,
-    "bboxTop": 52.26248016196956,
+    "bboxTop": 52.326011527112655,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
     "existingTransportCapacityWithdrawal": "36 MW",
@@ -32376,7 +32406,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "26 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "4.1 MW",
     "requiredTransportCapacityInjection": "2 MW",
     "requiredTransportCapacityWithdrawal": "30 MW",
@@ -32839,8 +32869,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "20 MW",
-    "queueWithdrawal": "4.1 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "4.5 MW",
     "requiredTransportCapacityInjection": "4 MW",
     "requiredTransportCapacityWithdrawal": "28 MW",
     "rnb": "Liander",
@@ -32849,7 +32879,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "20",
+    "uniqueRequestsWithdrawal": "21",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2032"
   },
@@ -33302,8 +33332,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "50 MW",
-    "queueWithdrawal": "29.1 MW",
+    "queueInjection": "12.2 MW",
+    "queueWithdrawal": "28.8 MW",
     "requiredTransportCapacityInjection": "18 MW",
     "requiredTransportCapacityWithdrawal": "23 MW",
     "rnb": "Liander",
@@ -33312,7 +33342,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "11",
-    "uniqueRequestsWithdrawal": "50",
+    "uniqueRequestsWithdrawal": "48",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2038"
   },
@@ -33750,8 +33780,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "53 MW",
-    "queueWithdrawal": "28 MW",
+    "queueInjection": "20.3 MW",
+    "queueWithdrawal": "28.1 MW",
     "requiredTransportCapacityInjection": "8 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
     "rnb": "Liander",
@@ -33760,7 +33790,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "12",
-    "uniqueRequestsWithdrawal": "53",
+    "uniqueRequestsWithdrawal": "54",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2038"
   },
@@ -34183,8 +34213,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "10 MW",
-    "queueWithdrawal": "2.1 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "2.7 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "41 MW",
     "rnb": "Liander",
@@ -34193,7 +34223,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "10",
+    "uniqueRequestsWithdrawal": "11",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -34616,8 +34646,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "8 MW",
-    "queueWithdrawal": "3 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "2.9 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "20 MW",
     "rnb": "Liander",
@@ -34626,7 +34656,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "8",
+    "uniqueRequestsWithdrawal": "7",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -35154,8 +35184,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "32 MW",
-    "queueWithdrawal": "7.9 MW",
+    "queueInjection": "3.5 MW",
+    "queueWithdrawal": "8.8 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -35163,8 +35193,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "12",
-    "uniqueRequestsWithdrawal": "32",
+    "uniqueRequestsInjection": "8",
+    "uniqueRequestsWithdrawal": "33",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2029"
   },
@@ -35677,7 +35707,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "27 MW",
+    "queueInjection": "2.5 MW",
     "queueWithdrawal": "7.4 MW",
     "requiredTransportCapacityInjection": "16 MW",
     "requiredTransportCapacityWithdrawal": "24 MW",
@@ -35687,14 +35717,14 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "5",
-    "uniqueRequestsWithdrawal": "27",
+    "uniqueRequestsWithdrawal": "29",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2030"
   },
   "OS HOORN HOLENWEG 10-2i": {
-    "bboxBottom": 52.6443560498377,
-    "bboxLeft": 5.054396291656486,
-    "bboxRight": 5.118028053866452,
+    "bboxBottom": 52.63452955691121,
+    "bboxLeft": 5.059623636115206,
+    "bboxRight": 5.110925987187935,
     "bboxTop": 52.67051008851232,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "40 MW",
@@ -36200,7 +36230,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "6 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "3.5 MW",
     "requiredTransportCapacityInjection": "6 MW",
     "requiredTransportCapacityWithdrawal": "12 MW",
@@ -36215,8 +36245,8 @@
     "yearSolvedWithdrawal": "2030"
   },
   "OS HUIZEN 10-1i": {
-    "bboxBottom": 52.25487217438293,
-    "bboxLeft": 5.166099620257466,
+    "bboxBottom": 52.24699914904047,
+    "bboxLeft": 4.8131991449081655,
     "bboxRight": 5.317183610008849,
     "bboxTop": 52.315913546979985,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -36648,7 +36678,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "23 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "3 MW",
     "requiredTransportCapacityInjection": "13 MW",
     "requiredTransportCapacityWithdrawal": "30 MW",
@@ -37604,8 +37634,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "8 MW",
-    "queueWithdrawal": "3.3 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "3.6 MW",
     "requiredTransportCapacityInjection": "8 MW",
     "requiredTransportCapacityWithdrawal": "25 MW",
     "rnb": "Liander",
@@ -37614,7 +37644,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "8",
+    "uniqueRequestsWithdrawal": "9",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -38112,8 +38142,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "36 MW",
-    "queueWithdrawal": "18.4 MW",
+    "queueInjection": "2.2 MW",
+    "queueWithdrawal": "18.2 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -38122,7 +38152,7 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "11",
-    "uniqueRequestsWithdrawal": "36",
+    "uniqueRequestsWithdrawal": "35",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -38560,8 +38590,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "17 MW",
-    "queueWithdrawal": "19.7 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "20.4 MW",
     "requiredTransportCapacityInjection": "28 MW",
     "requiredTransportCapacityWithdrawal": "51 MW",
     "rnb": "Liander",
@@ -38570,7 +38600,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "17",
+    "uniqueRequestsWithdrawal": "18",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2029"
   },
@@ -38993,8 +39023,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "8 MW",
-    "queueWithdrawal": "0.8 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "0.9 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "25 MW",
     "rnb": "Liander",
@@ -39003,7 +39033,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "8",
+    "uniqueRequestsWithdrawal": "9",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -39426,8 +39456,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "12 MW",
-    "queueWithdrawal": "1.9 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "2.4 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "25 MW",
     "rnb": "Liander",
@@ -39436,7 +39466,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "12",
+    "uniqueRequestsWithdrawal": "13",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -39874,8 +39904,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "45 MW",
-    "queueWithdrawal": "8.5 MW",
+    "queueInjection": "3.3 MW",
+    "queueWithdrawal": "5.8 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "28 MW",
     "rnb": "Liander",
@@ -39884,7 +39914,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "26",
-    "uniqueRequestsWithdrawal": "45",
+    "uniqueRequestsWithdrawal": "41",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2029"
   },
@@ -39908,7 +39938,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS KATWIJK 10-2i",
-        "projectPhase": "inProgress",
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "1",
         "scheduleDescription": "Eerste inschatting",
@@ -40082,7 +40112,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "8 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "6.9 MW",
     "requiredTransportCapacityInjection": "1 MW",
     "requiredTransportCapacityWithdrawal": "19 MW",
@@ -40275,8 +40305,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "6 MW",
-    "queueWithdrawal": "0.9 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "1.3 MW",
     "requiredTransportCapacityInjection": "4 MW",
     "requiredTransportCapacityWithdrawal": "19 MW",
     "rnb": "Liander",
@@ -40285,7 +40315,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2034",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "6",
+    "uniqueRequestsWithdrawal": "7",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -40813,8 +40843,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "31 MW",
-    "queueWithdrawal": "8.2 MW",
+    "queueInjection": "0.3 MW",
+    "queueWithdrawal": "7 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -40823,13 +40853,13 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "4",
-    "uniqueRequestsWithdrawal": "31",
+    "uniqueRequestsWithdrawal": "29",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2032"
   },
   "OS LEEUWARDEN 10-1i": {
     "bboxBottom": 53.11620880309725,
-    "bboxLeft": 5.583266058743801,
+    "bboxLeft": 5.587403641150531,
     "bboxRight": 5.965635513433004,
     "bboxTop": 53.37211966608196,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -40931,8 +40961,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "20 MW",
-    "queueWithdrawal": "9.8 MW",
+    "queueInjection": "8.6 MW",
+    "queueWithdrawal": "6.3 MW",
     "requiredTransportCapacityInjection": "61 MW",
     "requiredTransportCapacityWithdrawal": "43 MW",
     "rnb": "Liander",
@@ -40940,8 +40970,8 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "32",
-    "uniqueRequestsWithdrawal": "20",
+    "uniqueRequestsInjection": "31",
+    "uniqueRequestsWithdrawal": "17",
     "yearSolvedInjection": "2027",
     "yearSolvedWithdrawal": "-"
   },
@@ -41049,8 +41079,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "33 MW",
-    "queueWithdrawal": "13.2 MW",
+    "queueInjection": "5.8 MW",
+    "queueWithdrawal": "13.1 MW",
     "requiredTransportCapacityInjection": "17 MW",
     "requiredTransportCapacityWithdrawal": "51 MW",
     "rnb": "Liander",
@@ -41059,15 +41089,15 @@
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
     "uniqueRequestsInjection": "13",
-    "uniqueRequestsWithdrawal": "33",
+    "uniqueRequestsWithdrawal": "32",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2032"
   },
   "OS LEIDEN NOORD 10-1i": {
-    "bboxBottom": 52.14473279146268,
-    "bboxLeft": 4.464656223697629,
-    "bboxRight": 4.540939619127012,
-    "bboxTop": 52.21727906378303,
+    "bboxBottom": 52.0933480575784,
+    "bboxLeft": 4.257047101466046,
+    "bboxRight": 5.426255478734606,
+    "bboxTop": 53.17696210234786,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "70 MW",
     "existingTransportCapacityWithdrawal": "70 MW",
@@ -41257,8 +41287,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "38 MW",
-    "queueWithdrawal": "14.3 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "14.7 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "61 MW",
     "rnb": "Liander",
@@ -41267,15 +41297,15 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2034",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "38",
+    "uniqueRequestsWithdrawal": "39",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2035"
   },
   "OS LEIDEN ZUID WEST 10-1i": {
-    "bboxBottom": 52.09446328354917,
+    "bboxBottom": 52.04977979363974,
     "bboxLeft": 4.401159065184215,
-    "bboxRight": 4.513208008872303,
-    "bboxTop": 52.16091743644205,
+    "bboxRight": 4.860891050644788,
+    "bboxTop": 52.674192795827786,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "40 MW",
     "existingTransportCapacityWithdrawal": "40 MW",
@@ -41495,8 +41525,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "17 MW",
-    "queueWithdrawal": "10.5 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "10.6 MW",
     "requiredTransportCapacityInjection": "9 MW",
     "requiredTransportCapacityWithdrawal": "39 MW",
     "rnb": "Liander",
@@ -41505,12 +41535,12 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2034",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "17",
+    "uniqueRequestsWithdrawal": "18",
     "yearSolvedInjection": "2033",
     "yearSolvedWithdrawal": "2030"
   },
   "OS LEIDERDORP 10-1i": {
-    "bboxBottom": 52.14157482511552,
+    "bboxBottom": 52.140431575912544,
     "bboxLeft": 4.502911913673436,
     "bboxRight": 4.940327438638573,
     "bboxTop": 52.51078328371861,
@@ -41703,7 +41733,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "13 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "2.5 MW",
     "requiredTransportCapacityInjection": "6 MW",
     "requiredTransportCapacityWithdrawal": "24 MW",
@@ -41896,8 +41926,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "16 MW",
-    "queueWithdrawal": "3.7 MW",
+    "queueInjection": "3.5 MW",
+    "queueWithdrawal": "3.9 MW",
     "requiredTransportCapacityInjection": "21 MW",
     "requiredTransportCapacityWithdrawal": "26 MW",
     "rnb": "Liander",
@@ -41906,13 +41936,13 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2034",
     "uniqueRequestsInjection": "4",
-    "uniqueRequestsWithdrawal": "16",
+    "uniqueRequestsWithdrawal": "17",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS LELYSTAD 10-1i": {
-    "bboxBottom": 52.42654795160691,
-    "bboxLeft": 5.396419088235258,
+    "bboxBottom": 52.43586299753251,
+    "bboxLeft": 5.454771999503342,
     "bboxRight": 5.695097553250291,
     "bboxTop": 52.61483378507714,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -42329,8 +42359,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "33 MW",
-    "queueWithdrawal": "10.9 MW",
+    "queueInjection": "14.5 MW",
+    "queueWithdrawal": "11.3 MW",
     "requiredTransportCapacityInjection": "12 MW",
     "requiredTransportCapacityWithdrawal": "18 MW",
     "rnb": "Liander",
@@ -42339,7 +42369,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "19",
-    "uniqueRequestsWithdrawal": "33",
+    "uniqueRequestsWithdrawal": "34",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -42895,8 +42925,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "12 MW",
-    "queueWithdrawal": "4.9 MW",
+    "queueInjection": "13 MW",
+    "queueWithdrawal": "8.3 MW",
     "requiredTransportCapacityInjection": "64 MW",
     "requiredTransportCapacityWithdrawal": "62 MW",
     "rnb": "Liander",
@@ -42904,8 +42934,8 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "26",
-    "uniqueRequestsWithdrawal": "12",
+    "uniqueRequestsInjection": "18",
+    "uniqueRequestsWithdrawal": "14",
     "yearSolvedInjection": "2033",
     "yearSolvedWithdrawal": "2033"
   },
@@ -43088,8 +43118,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "12 MW",
-    "queueWithdrawal": "3 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "2.9 MW",
     "requiredTransportCapacityInjection": "10 MW",
     "requiredTransportCapacityWithdrawal": "20 MW",
     "rnb": "Liander",
@@ -43098,7 +43128,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2034",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "12",
+    "uniqueRequestsWithdrawal": "11",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -43281,7 +43311,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "4 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "1.9 MW",
     "requiredTransportCapacityInjection": "4 MW",
     "requiredTransportCapacityWithdrawal": "7 MW",
@@ -43729,8 +43759,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "27 MW",
-    "queueWithdrawal": "19.6 MW",
+    "queueInjection": "10 MW",
+    "queueWithdrawal": "19.4 MW",
     "requiredTransportCapacityInjection": "50 MW",
     "requiredTransportCapacityWithdrawal": "33 MW",
     "rnb": "Liander",
@@ -43739,7 +43769,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "18",
-    "uniqueRequestsWithdrawal": "27",
+    "uniqueRequestsWithdrawal": "25",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2028"
   },
@@ -43832,8 +43862,8 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS MARNEZIJL 10-2i": {
-    "bboxBottom": 53.03019731980369,
-    "bboxLeft": 5.334875729342418,
+    "bboxBottom": 52.99925907791942,
+    "bboxLeft": 5.165883070627196,
     "bboxRight": 5.659706365548705,
     "bboxTop": 53.156071608697054,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -43843,109 +43873,6 @@
     "id": "OS MARNEZIJL 10-2i",
     "information": "",
     "name": "OS MARNEZIJL 10-2i",
-    "projects": [
-      {
-        "dateString": "2029 - 2030",
-        "description": null,
-        "endDate": "2030-12-31 00:00:00",
-        "gridOperator": "TenneT",
-        "gridOperatorType": "TENNET",
-        "name": "Boksumerdyk 110 kV realiseren station",
-        "projectPhase": "inProgress",
-        "projectUrl": null,
-        "quarter": "4",
-        "scheduleDescription": null,
-        "source": "Investeringsplan",
-        "startDate": "2029-01-01 00:00:00",
-        "year": "2030"
-      },
-      {
-        "dateString": "2028",
-        "description": null,
-        "endDate": null,
-        "gridOperator": "TenneT",
-        "gridOperatorType": "TENNET",
-        "name": "Bolsward 110 kV realiseren station en verbinding",
-        "projectPhase": "inProgress",
-        "projectUrl": null,
-        "quarter": "",
-        "scheduleDescription": null,
-        "source": "Investeringsplan",
-        "startDate": null,
-        "year": "2028"
-      },
-      {
-        "dateString": "2027",
-        "description": null,
-        "endDate": null,
-        "gridOperator": "TenneT",
-        "gridOperatorType": "TENNET",
-        "name": "Netversterking Friesland 110 kV",
-        "projectPhase": "inProgress",
-        "projectUrl": null,
-        "quarter": "",
-        "scheduleDescription": null,
-        "source": "Investeringsplan",
-        "startDate": null,
-        "year": "2027"
-      },
-      {
-        "dateString": "2029 - 2030",
-        "description": null,
-        "endDate": "2030-12-31 00:00:00",
-        "gridOperator": "TenneT",
-        "gridOperatorType": "TENNET",
-        "name": "Oostelijk Friesland verzwaren netwerk",
-        "projectPhase": "inProgress",
-        "projectUrl": null,
-        "quarter": "4",
-        "scheduleDescription": null,
-        "source": "Investeringsplan",
-        "startDate": "2029-01-01 00:00:00",
-        "year": "2030"
-      },
-      {
-        "dateString": "2032 - 2035",
-        "description": null,
-        "endDate": "2035-12-31 00:00:00",
-        "gridOperator": "TenneT",
-        "gridOperatorType": "TENNET",
-        "name": "Westring Friesland verzwaring 110 kV-net",
-        "projectPhase": "approved",
-        "projectUrl": null,
-        "quarter": "4",
-        "scheduleDescription": null,
-        "source": "Investeringsplan",
-        "startDate": "2032-01-01 00:00:00",
-        "year": "2035"
-      }
-    ],
-    "queueInjection": "7 MW",
-    "queueWithdrawal": "0.5 MW",
-    "requiredTransportCapacityInjection": "21 MW",
-    "requiredTransportCapacityWithdrawal": "6 MW",
-    "rnb": "Liander",
-    "tennetInjectionMax": 3.0,
-    "tennetWithdrawalMax": 1.0,
-    "tennetYearSolvedInjection": "2033",
-    "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "8",
-    "uniqueRequestsWithdrawal": "7",
-    "yearSolvedInjection": "-",
-    "yearSolvedWithdrawal": "-"
-  },
-  "OS MARNEZIJL 20-3i": {
-    "bboxBottom": 52.91557631262246,
-    "bboxLeft": 5.165883070627196,
-    "bboxRight": 5.6398145085760945,
-    "bboxTop": 53.14267124544824,
-    "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
-    "existingTransportCapacityInjection": "110 MW",
-    "existingTransportCapacityWithdrawal": "62 MW",
-    "history": null,
-    "id": "OS MARNEZIJL 20-3i",
-    "information": "",
-    "name": "OS MARNEZIJL 20-3i",
     "projects": [
       {
         "dateString": "2029 - Q2",
@@ -44053,6 +43980,109 @@
         "year": "2035"
       }
     ],
+    "queueInjection": "1.2 MW",
+    "queueWithdrawal": "0.6 MW",
+    "requiredTransportCapacityInjection": "21 MW",
+    "requiredTransportCapacityWithdrawal": "6 MW",
+    "rnb": "Liander",
+    "tennetInjectionMax": 3.0,
+    "tennetWithdrawalMax": 1.0,
+    "tennetYearSolvedInjection": "2033",
+    "tennetYearSolvedWithdrawal": "-",
+    "uniqueRequestsInjection": "8",
+    "uniqueRequestsWithdrawal": "8",
+    "yearSolvedInjection": "2029",
+    "yearSolvedWithdrawal": "2029"
+  },
+  "OS MARNEZIJL 20-3i": {
+    "bboxBottom": 52.91557631262246,
+    "bboxLeft": 5.395904884694818,
+    "bboxRight": 5.564778531057712,
+    "bboxTop": 53.02465397975065,
+    "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
+    "existingTransportCapacityInjection": "110 MW",
+    "existingTransportCapacityWithdrawal": "62 MW",
+    "history": null,
+    "id": "OS MARNEZIJL 20-3i",
+    "information": "",
+    "name": "OS MARNEZIJL 20-3i",
+    "projects": [
+      {
+        "dateString": "2029 - 2030",
+        "description": null,
+        "endDate": "2030-12-31 00:00:00",
+        "gridOperator": "TenneT",
+        "gridOperatorType": "TENNET",
+        "name": "Boksumerdyk 110 kV realiseren station",
+        "projectPhase": "inProgress",
+        "projectUrl": null,
+        "quarter": "4",
+        "scheduleDescription": null,
+        "source": "Investeringsplan",
+        "startDate": "2029-01-01 00:00:00",
+        "year": "2030"
+      },
+      {
+        "dateString": "2028",
+        "description": null,
+        "endDate": null,
+        "gridOperator": "TenneT",
+        "gridOperatorType": "TENNET",
+        "name": "Bolsward 110 kV realiseren station en verbinding",
+        "projectPhase": "inProgress",
+        "projectUrl": null,
+        "quarter": "",
+        "scheduleDescription": null,
+        "source": "Investeringsplan",
+        "startDate": null,
+        "year": "2028"
+      },
+      {
+        "dateString": "2027",
+        "description": null,
+        "endDate": null,
+        "gridOperator": "TenneT",
+        "gridOperatorType": "TENNET",
+        "name": "Netversterking Friesland 110 kV",
+        "projectPhase": "inProgress",
+        "projectUrl": null,
+        "quarter": "",
+        "scheduleDescription": null,
+        "source": "Investeringsplan",
+        "startDate": null,
+        "year": "2027"
+      },
+      {
+        "dateString": "2029 - 2030",
+        "description": null,
+        "endDate": "2030-12-31 00:00:00",
+        "gridOperator": "TenneT",
+        "gridOperatorType": "TENNET",
+        "name": "Oostelijk Friesland verzwaren netwerk",
+        "projectPhase": "inProgress",
+        "projectUrl": null,
+        "quarter": "4",
+        "scheduleDescription": null,
+        "source": "Investeringsplan",
+        "startDate": "2029-01-01 00:00:00",
+        "year": "2030"
+      },
+      {
+        "dateString": "2032 - 2035",
+        "description": null,
+        "endDate": "2035-12-31 00:00:00",
+        "gridOperator": "TenneT",
+        "gridOperatorType": "TENNET",
+        "name": "Westring Friesland verzwaring 110 kV-net",
+        "projectPhase": "approved",
+        "projectUrl": null,
+        "quarter": "4",
+        "scheduleDescription": null,
+        "source": "Investeringsplan",
+        "startDate": "2032-01-01 00:00:00",
+        "year": "2035"
+      }
+    ],
     "queueInjection": "-",
     "queueWithdrawal": "-",
     "requiredTransportCapacityInjection": "31 MW",
@@ -44064,8 +44094,8 @@
     "tennetYearSolvedWithdrawal": "-",
     "uniqueRequestsInjection": "-",
     "uniqueRequestsWithdrawal": "-",
-    "yearSolvedInjection": "2029",
-    "yearSolvedWithdrawal": "2029"
+    "yearSolvedInjection": "-",
+    "yearSolvedWithdrawal": "-"
   },
   "OS MARNIXSTRAAT 10-1i": {
     "bboxBottom": 52.35605342120409,
@@ -44486,7 +44516,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "7 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "0.2 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "43 MW",
@@ -44496,15 +44526,15 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "7",
+    "uniqueRequestsWithdrawal": "9",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS MARNIXSTRAAT 10-2i": {
     "bboxBottom": 52.35591798850857,
-    "bboxLeft": 4.796957178797033,
-    "bboxRight": 4.892836279619001,
-    "bboxTop": 52.40028105650154,
+    "bboxLeft": 4.863778736894633,
+    "bboxRight": 4.893394248293391,
+    "bboxTop": 52.377308623806954,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "28 MW",
     "existingTransportCapacityWithdrawal": "22 MW",
@@ -44919,7 +44949,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "4 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "0.2 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "19 MW",
@@ -44935,9 +44965,9 @@
   },
   "OS MEDEMBLIK 10-1i": {
     "bboxBottom": 52.72745144010637,
-    "bboxLeft": 5.033397223969295,
+    "bboxLeft": 4.987909970295882,
     "bboxRight": 5.170787971636343,
-    "bboxTop": 52.779619518938844,
+    "bboxTop": 52.785425527255654,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "20 MW",
     "existingTransportCapacityWithdrawal": "20 MW",
@@ -45427,7 +45457,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "6 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "2.1 MW",
     "requiredTransportCapacityInjection": "2 MW",
     "requiredTransportCapacityWithdrawal": "5 MW",
@@ -45437,14 +45467,14 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "6",
+    "uniqueRequestsWithdrawal": "7",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS MEDEMBLIK 10-2i": {
-    "bboxBottom": 52.709609090307495,
+    "bboxBottom": 52.0810569429915,
     "bboxLeft": 4.943322226460293,
-    "bboxRight": 5.143591746655362,
+    "bboxRight": 6.452228682487304,
     "bboxTop": 52.846450667438134,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "20 MW",
@@ -45950,7 +45980,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "20 MW",
+    "queueInjection": "4.7 MW",
     "queueWithdrawal": "5.6 MW",
     "requiredTransportCapacityInjection": "18 MW",
     "requiredTransportCapacityWithdrawal": "16 MW",
@@ -45959,7 +45989,7 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "16",
+    "uniqueRequestsInjection": "10",
     "uniqueRequestsWithdrawal": "20",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2027"
@@ -46458,7 +46488,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "31 MW",
+    "queueInjection": "17.6 MW",
     "queueWithdrawal": "15.9 MW",
     "requiredTransportCapacityInjection": "106 MW",
     "requiredTransportCapacityWithdrawal": "15 MW",
@@ -46468,7 +46498,7 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "31",
-    "uniqueRequestsWithdrawal": "31",
+    "uniqueRequestsWithdrawal": "32",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -46984,7 +47014,7 @@
     "bboxBottom": 52.26336842183113,
     "bboxLeft": 5.047028379328383,
     "bboxRight": 5.221222809394163,
-    "bboxTop": 52.3312726624452,
+    "bboxTop": 52.331988181334914,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -47399,7 +47429,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "23 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "4.2 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
@@ -47409,12 +47439,12 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "23",
+    "uniqueRequestsWithdrawal": "24",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS NIEUW VENNEP 10-1i": {
-    "bboxBottom": 52.21447576921383,
+    "bboxBottom": 52.213029891938106,
     "bboxLeft": 4.550455092827416,
     "bboxRight": 4.870746397024758,
     "bboxTop": 52.352068241538554,
@@ -47862,8 +47892,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "28 MW",
-    "queueWithdrawal": "8.2 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "8.9 MW",
     "requiredTransportCapacityInjection": "32 MW",
     "requiredTransportCapacityWithdrawal": "45 MW",
     "rnb": "Liander",
@@ -47872,14 +47902,14 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "28",
+    "uniqueRequestsWithdrawal": "30",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2032"
   },
   "OS NIEUWE MEER 10-1i": {
     "bboxBottom": 52.326925114873504,
     "bboxLeft": 4.754425958766009,
-    "bboxRight": 4.86349214800557,
+    "bboxRight": 4.868717639744831,
     "bboxTop": 52.37109316221637,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "45 MW",
@@ -48310,8 +48340,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "12 MW",
-    "queueWithdrawal": "7.8 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "7.5 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "37 MW",
     "rnb": "Liander",
@@ -48320,12 +48350,12 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "12",
+    "uniqueRequestsWithdrawal": "11",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2027"
   },
   "OS NIEUWKOOP 10-1i": {
-    "bboxBottom": 52.12853928690601,
+    "bboxBottom": 52.12839032974793,
     "bboxLeft": 4.703800564999514,
     "bboxRight": 4.868439631934894,
     "bboxTop": 52.22874123571202,
@@ -48503,7 +48533,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "11 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "5.9 MW",
     "requiredTransportCapacityInjection": "18 MW",
     "requiredTransportCapacityWithdrawal": "21 MW",
@@ -48518,7 +48548,7 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS NIJKERK 10-1i": {
-    "bboxBottom": 52.216511573621396,
+    "bboxBottom": 52.21551931652867,
     "bboxLeft": 5.413981293613569,
     "bboxRight": 5.5570652496264,
     "bboxTop": 52.284568312195134,
@@ -48538,21 +48568,6 @@
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS HARDERWIJK 50-1i",
         "projectPhase": "inProgress",
-        "projectUrl": null,
-        "quarter": "4",
-        "scheduleDescription": "Eerste inschatting",
-        "source": "Laatste Inzichten",
-        "startDate": null,
-        "year": "2030"
-      },
-      {
-        "dateString": "2030 - Q4",
-        "description": null,
-        "endDate": null,
-        "gridOperator": "Liander",
-        "gridOperatorType": "RNB",
-        "name": "Extra capaciteit op knooppunt OS NIJKERK 50-1i",
-        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "4",
         "scheduleDescription": "Eerste inschatting",
@@ -48966,8 +48981,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "39 MW",
-    "queueWithdrawal": "7.2 MW",
+    "queueInjection": "4.7 MW",
+    "queueWithdrawal": "5.6 MW",
     "requiredTransportCapacityInjection": "10 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
     "rnb": "Liander",
@@ -48976,7 +48991,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "22",
-    "uniqueRequestsWithdrawal": "39",
+    "uniqueRequestsWithdrawal": "36",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2030"
   },
@@ -49414,8 +49429,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "23 MW",
-    "queueWithdrawal": "2.7 MW",
+    "queueInjection": "3 MW",
+    "queueWithdrawal": "2.1 MW",
     "requiredTransportCapacityInjection": "27 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
     "rnb": "Liander",
@@ -49424,15 +49439,15 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "21",
-    "uniqueRequestsWithdrawal": "23",
+    "uniqueRequestsWithdrawal": "21",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2030"
   },
   "OS NOORD PAPAVERWEG 10-1i": {
-    "bboxBottom": 52.38089242232393,
+    "bboxBottom": 52.34171598030421,
     "bboxLeft": 4.84158455644648,
     "bboxRight": 4.995195104713911,
-    "bboxTop": 52.47897318130915,
+    "bboxTop": 52.47899726300812,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "100 MW",
     "existingTransportCapacityWithdrawal": "68 MW",
@@ -49862,8 +49877,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "88 MW",
-    "queueWithdrawal": "26.1 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "33.7 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "72 MW",
     "rnb": "Liander",
@@ -49872,7 +49887,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "88",
+    "uniqueRequestsWithdrawal": "108",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2031"
   },
@@ -50070,7 +50085,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "16 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "2.2 MW",
     "requiredTransportCapacityInjection": "8 MW",
     "requiredTransportCapacityWithdrawal": "20 MW",
@@ -50088,7 +50103,7 @@
     "bboxBottom": 52.29076045343827,
     "bboxLeft": 5.678921586770261,
     "bboxRight": 5.8798339401509585,
-    "bboxTop": 52.424525349011375,
+    "bboxTop": 52.70440188149186,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "32 MW",
     "existingTransportCapacityWithdrawal": "32 MW",
@@ -50104,7 +50119,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS NUNSPEET 10-1i",
-        "projectPhase": "inProgress",
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "2",
         "scheduleDescription": "Eerste inschatting",
@@ -50518,8 +50533,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "19 MW",
-    "queueWithdrawal": "5.8 MW",
+    "queueInjection": "2.9 MW",
+    "queueWithdrawal": "5.3 MW",
     "requiredTransportCapacityInjection": "6 MW",
     "requiredTransportCapacityWithdrawal": "26 MW",
     "rnb": "Liander",
@@ -50528,7 +50543,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "5",
-    "uniqueRequestsWithdrawal": "19",
+    "uniqueRequestsWithdrawal": "18",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2029"
   },
@@ -50966,7 +50981,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "26 MW",
+    "queueInjection": "14.8 MW",
     "queueWithdrawal": "14.7 MW",
     "requiredTransportCapacityInjection": "19 MW",
     "requiredTransportCapacityWithdrawal": "33 MW",
@@ -50976,7 +50991,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "18",
-    "uniqueRequestsWithdrawal": "26",
+    "uniqueRequestsWithdrawal": "25",
     "yearSolvedInjection": "2029",
     "yearSolvedWithdrawal": "2029"
   },
@@ -51399,8 +51414,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "16 MW",
-    "queueWithdrawal": "6.8 MW",
+    "queueInjection": "2.9 MW",
+    "queueWithdrawal": "6.3 MW",
     "requiredTransportCapacityInjection": "5 MW",
     "requiredTransportCapacityWithdrawal": "18 MW",
     "rnb": "Liander",
@@ -51409,13 +51424,13 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "12",
-    "uniqueRequestsWithdrawal": "16",
+    "uniqueRequestsWithdrawal": "13",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS OOSTERHOUT 20-1i": {
     "bboxBottom": 51.84963094309209,
-    "bboxLeft": 5.86641723236,
+    "bboxLeft": 5.851646134204326,
     "bboxRight": 6.046284629898928,
     "bboxTop": 51.95835802775715,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -51427,13 +51442,58 @@
     "name": "OS OOSTERHOUT 20-1i",
     "projects": [
       {
+        "dateString": "2027 - Q1",
+        "description": null,
+        "endDate": null,
+        "gridOperator": "Liander",
+        "gridOperatorType": "RNB",
+        "name": "Extra capaciteit op knooppunt OS BEMMEL 10-1i",
+        "projectPhase": "inProgress",
+        "projectUrl": null,
+        "quarter": "1",
+        "scheduleDescription": "Eerste inschatting",
+        "source": "Laatste Inzichten",
+        "startDate": null,
+        "year": "2027"
+      },
+      {
+        "dateString": "2026 - Q4",
+        "description": null,
+        "endDate": null,
+        "gridOperator": "Liander",
+        "gridOperatorType": "RNB",
+        "name": "Extra capaciteit op knooppunt OS BEMMEL 10-2i",
+        "projectPhase": "inProgress",
+        "projectUrl": null,
+        "quarter": "4",
+        "scheduleDescription": "Eerste inschatting",
+        "source": "Laatste Inzichten",
+        "startDate": null,
+        "year": "2026"
+      },
+      {
+        "dateString": "2032 - Q4",
+        "description": null,
+        "endDate": null,
+        "gridOperator": "Liander",
+        "gridOperatorType": "RNB",
+        "name": "Extra capaciteit op knooppunt OS BEMMEL 20-3i",
+        "projectPhase": "inProgress",
+        "projectUrl": null,
+        "quarter": "4",
+        "scheduleDescription": "Eerste inschatting",
+        "source": "Laatste Inzichten",
+        "startDate": null,
+        "year": "2032"
+      },
+      {
         "dateString": "2032 - Q4",
         "description": null,
         "endDate": null,
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS OOSTERHOUT 20-1i",
-        "projectPhase": null,
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "4",
         "scheduleDescription": "Eerste inschatting",
@@ -51892,8 +51952,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "44 MW",
-    "queueWithdrawal": "76.6 MW",
+    "queueInjection": "103.6 MW",
+    "queueWithdrawal": "87.7 MW",
     "requiredTransportCapacityInjection": "54 MW",
     "requiredTransportCapacityWithdrawal": "47 MW",
     "rnb": "Liander",
@@ -51901,8 +51961,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "35",
-    "uniqueRequestsWithdrawal": "44",
+    "uniqueRequestsInjection": "37",
+    "uniqueRequestsWithdrawal": "46",
     "yearSolvedInjection": "2032",
     "yearSolvedWithdrawal": "2032"
   },
@@ -51910,7 +51970,7 @@
     "bboxBottom": 51.85154448526906,
     "bboxLeft": 5.189289325622342,
     "bboxRight": 5.8934554982080725,
-    "bboxTop": 51.91073522734844,
+    "bboxTop": 51.912949131229816,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "176 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -52325,8 +52385,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "21 MW",
-    "queueWithdrawal": "127.9 MW",
+    "queueInjection": "114.4 MW",
+    "queueWithdrawal": "128.2 MW",
     "requiredTransportCapacityInjection": "81 MW",
     "requiredTransportCapacityWithdrawal": "23 MW",
     "rnb": "Liander",
@@ -52334,14 +52394,14 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "23",
-    "uniqueRequestsWithdrawal": "21",
+    "uniqueRequestsInjection": "24",
+    "uniqueRequestsWithdrawal": "22",
     "yearSolvedInjection": "2032",
     "yearSolvedWithdrawal": "-"
   },
   "OS OOSTERWOLDE 10-1i": {
-    "bboxBottom": 52.906356065205784,
-    "bboxLeft": 6.10148289450955,
+    "bboxBottom": 52.84412002406982,
+    "bboxLeft": 5.687819665669056,
     "bboxRight": 6.436025635364691,
     "bboxTop": 53.11430014007438,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -52458,8 +52518,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "12 MW",
-    "queueWithdrawal": "5.2 MW",
+    "queueInjection": "4.1 MW",
+    "queueWithdrawal": "3.4 MW",
     "requiredTransportCapacityInjection": "37 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
     "rnb": "Liander",
@@ -52467,8 +52527,8 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "17",
-    "uniqueRequestsWithdrawal": "12",
+    "uniqueRequestsInjection": "18",
+    "uniqueRequestsWithdrawal": "10",
     "yearSolvedInjection": "2033",
     "yearSolvedWithdrawal": "-"
   },
@@ -52592,9 +52652,9 @@
   },
   "OS OTERLEEK 10-2i": {
     "bboxBottom": 52.55703211249395,
-    "bboxLeft": 4.625936792202017,
+    "bboxLeft": 4.623730665898885,
     "bboxRight": 4.950536472150569,
-    "bboxTop": 52.6837156252468,
+    "bboxTop": 52.68560044009295,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "42 MW",
     "existingTransportCapacityWithdrawal": "23 MW",
@@ -53099,7 +53159,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "17 MW",
+    "queueInjection": "5.5 MW",
     "queueWithdrawal": "5.3 MW",
     "requiredTransportCapacityInjection": "20 MW",
     "requiredTransportCapacityWithdrawal": "24 MW",
@@ -53116,8 +53176,8 @@
   "OS OTERLEEK 10-4i": {
     "bboxBottom": 52.55305916865906,
     "bboxLeft": 4.7564950750221255,
-    "bboxRight": 4.959320723790562,
-    "bboxTop": 52.692771828342345,
+    "bboxRight": 4.986106823652333,
+    "bboxTop": 52.728541481897366,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "41 MW",
     "existingTransportCapacityWithdrawal": "23 MW",
@@ -53622,8 +53682,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "29 MW",
-    "queueWithdrawal": "8.1 MW",
+    "queueInjection": "8.5 MW",
+    "queueWithdrawal": "7.7 MW",
     "requiredTransportCapacityInjection": "21 MW",
     "requiredTransportCapacityWithdrawal": "23 MW",
     "rnb": "Liander",
@@ -53740,7 +53800,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "11 MW",
+    "queueInjection": "32 MW",
     "queueWithdrawal": "25 MW",
     "requiredTransportCapacityInjection": "38 MW",
     "requiredTransportCapacityWithdrawal": "24 MW",
@@ -53858,7 +53918,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "-",
+    "queueInjection": "12.4 MW",
     "queueWithdrawal": "-",
     "requiredTransportCapacityInjection": "12 MW",
     "requiredTransportCapacityWithdrawal": "18 MW",
@@ -53961,8 +54021,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "11 MW",
-    "queueWithdrawal": "10.6 MW",
+    "queueInjection": "5.2 MW",
+    "queueWithdrawal": "12.2 MW",
     "requiredTransportCapacityInjection": "20 MW",
     "requiredTransportCapacityWithdrawal": "71 MW",
     "rnb": "Liander",
@@ -53971,7 +54031,7 @@
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
     "uniqueRequestsInjection": "8",
-    "uniqueRequestsWithdrawal": "11",
+    "uniqueRequestsWithdrawal": "12",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -54079,7 +54139,7 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS OUDORP 10-1i": {
-    "bboxBottom": 52.56247564435446,
+    "bboxBottom": 52.56283366663963,
     "bboxLeft": 4.728582423581041,
     "bboxRight": 4.953948089378064,
     "bboxTop": 52.75027605638353,
@@ -54098,21 +54158,6 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS OUDORP 10-1i",
-        "projectPhase": "scheduled",
-        "projectUrl": null,
-        "quarter": "2",
-        "scheduleDescription": "Eerste inschatting",
-        "source": "Laatste Inzichten",
-        "startDate": null,
-        "year": "2033"
-      },
-      {
-        "dateString": "2033 - Q2",
-        "description": null,
-        "endDate": null,
-        "gridOperator": "Liander",
-        "gridOperatorType": "RNB",
-        "name": "Extra capaciteit op knooppunt OS OUDORP 50-1i",
         "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "2",
@@ -54602,8 +54647,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "73 MW",
-    "queueWithdrawal": "29.7 MW",
+    "queueInjection": "12.1 MW",
+    "queueWithdrawal": "30 MW",
     "requiredTransportCapacityInjection": "26 MW",
     "requiredTransportCapacityWithdrawal": "40 MW",
     "rnb": "Liander",
@@ -54612,12 +54657,12 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "20",
-    "uniqueRequestsWithdrawal": "73",
-    "yearSolvedInjection": "2033",
+    "uniqueRequestsWithdrawal": "78",
+    "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2033"
   },
   "OS OUDORP 10-2i": {
-    "bboxBottom": 52.605016781979,
+    "bboxBottom": 52.60756423661223,
     "bboxLeft": 4.7311948407951405,
     "bboxRight": 4.822649345628612,
     "bboxTop": 52.672810619098975,
@@ -55125,7 +55170,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "17 MW",
+    "queueInjection": "0.8 MW",
     "queueWithdrawal": "3 MW",
     "requiredTransportCapacityInjection": "6 MW",
     "requiredTransportCapacityWithdrawal": "17 MW",
@@ -55141,7 +55186,7 @@
   },
   "OS OVERVEEN 10-1i": {
     "bboxBottom": 52.362959379984254,
-    "bboxLeft": 4.605420842612976,
+    "bboxLeft": 4.60569977394311,
     "bboxRight": 4.69247802964046,
     "bboxTop": 52.45132735548869,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -55558,7 +55603,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "13 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "1.3 MW",
     "requiredTransportCapacityInjection": "5 MW",
     "requiredTransportCapacityWithdrawal": "31 MW",
@@ -56006,8 +56051,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "13 MW",
-    "queueWithdrawal": "2 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "2.1 MW",
     "requiredTransportCapacityInjection": "6 MW",
     "requiredTransportCapacityWithdrawal": "33 MW",
     "rnb": "Liander",
@@ -56016,14 +56061,14 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "13",
+    "uniqueRequestsWithdrawal": "14",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2028"
   },
   "OS PAMPUS 10-1i": {
     "bboxBottom": 52.32401645845098,
     "bboxLeft": 5.129713018152468,
-    "bboxRight": 5.227947131854208,
+    "bboxRight": 5.224193230021374,
     "bboxTop": 52.384562036915554,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "107 MW",
@@ -56033,6 +56078,21 @@
     "information": "",
     "name": "OS PAMPUS 10-1i",
     "projects": [
+      {
+        "dateString": "2036 - Q2",
+        "description": null,
+        "endDate": null,
+        "gridOperator": "Liander",
+        "gridOperatorType": "RNB",
+        "name": "Extra capaciteit op knooppunt OS PAMPUS 10-1i",
+        "projectPhase": null,
+        "projectUrl": null,
+        "quarter": "2",
+        "scheduleDescription": "Eerste inschatting",
+        "source": "Laatste Inzichten",
+        "startDate": null,
+        "year": "2036"
+      },
       {
         "dateString": "2038 - 2041",
         "description": null,
@@ -56439,8 +56499,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "60 MW",
-    "queueWithdrawal": "17.2 MW",
+    "queueInjection": "7.1 MW",
+    "queueWithdrawal": "17.4 MW",
     "requiredTransportCapacityInjection": "45 MW",
     "requiredTransportCapacityWithdrawal": "62 MW",
     "rnb": "Liander",
@@ -56449,9 +56509,9 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "34",
-    "uniqueRequestsWithdrawal": "60",
+    "uniqueRequestsWithdrawal": "62",
     "yearSolvedInjection": "-",
-    "yearSolvedWithdrawal": "-"
+    "yearSolvedWithdrawal": "2036"
   },
   "OS PLATVOET 10-1i": {
     "bboxBottom": 52.219287901384945,
@@ -56542,7 +56602,7 @@
         "year": "2034"
       }
     ],
-    "queueInjection": "5 MW",
+    "queueInjection": "1.1 MW",
     "queueWithdrawal": "2.5 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
@@ -56975,8 +57035,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "38 MW",
-    "queueWithdrawal": "4.6 MW",
+    "queueInjection": "4.7 MW",
+    "queueWithdrawal": "3.3 MW",
     "requiredTransportCapacityInjection": "1 MW",
     "requiredTransportCapacityWithdrawal": "25 MW",
     "rnb": "Liander",
@@ -56984,8 +57044,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "22",
-    "uniqueRequestsWithdrawal": "38",
+    "uniqueRequestsInjection": "23",
+    "uniqueRequestsWithdrawal": "33",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -57423,8 +57483,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "44 MW",
-    "queueWithdrawal": "10.4 MW",
+    "queueInjection": "5.9 MW",
+    "queueWithdrawal": "7.6 MW",
     "requiredTransportCapacityInjection": "12 MW",
     "requiredTransportCapacityWithdrawal": "24 MW",
     "rnb": "Liander",
@@ -57433,15 +57493,15 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "25",
-    "uniqueRequestsWithdrawal": "44",
+    "uniqueRequestsWithdrawal": "36",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2030"
   },
   "OS PURMEREND KWADIJKERKOOGWEG 50-1i": {
     "bboxBottom": 52.483398094795945,
-    "bboxLeft": 4.9435842429199885,
+    "bboxLeft": 4.946122147673323,
     "bboxRight": 5.021162120290935,
-    "bboxTop": 52.57143395568777,
+    "bboxTop": 52.53628982422534,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -57961,8 +58021,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "34 MW",
-    "queueWithdrawal": "4.7 MW",
+    "queueInjection": "2.7 MW",
+    "queueWithdrawal": "5.5 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -57971,7 +58031,7 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "9",
-    "uniqueRequestsWithdrawal": "34",
+    "uniqueRequestsWithdrawal": "38",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2026"
   },
@@ -58514,8 +58574,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "35 MW",
-    "queueWithdrawal": "9 MW",
+    "queueInjection": "3.2 MW",
+    "queueWithdrawal": "9.6 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -58524,7 +58584,7 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "7",
-    "uniqueRequestsWithdrawal": "35",
+    "uniqueRequestsWithdrawal": "38",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2029"
   },
@@ -58617,8 +58677,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "5 MW",
-    "queueWithdrawal": "0.9 MW",
+    "queueInjection": "3.5 MW",
+    "queueWithdrawal": "1 MW",
     "requiredTransportCapacityInjection": "12 MW",
     "requiredTransportCapacityWithdrawal": "12 MW",
     "rnb": "Liander",
@@ -58626,8 +58686,8 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "13",
-    "uniqueRequestsWithdrawal": "5",
+    "uniqueRequestsInjection": "11",
+    "uniqueRequestsWithdrawal": "6",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -58644,6 +58704,21 @@
     "information": "",
     "name": "OS RENKUM 10-1i",
     "projects": [
+      {
+        "dateString": "2036 - Q1",
+        "description": null,
+        "endDate": null,
+        "gridOperator": "Liander",
+        "gridOperatorType": "RNB",
+        "name": "Extra capaciteit op knooppunt OS RENKUM 10-1i",
+        "projectPhase": "scheduled",
+        "projectUrl": null,
+        "quarter": "1",
+        "scheduleDescription": "Eerste inschatting",
+        "source": "Laatste Inzichten",
+        "startDate": null,
+        "year": "2036"
+      },
       {
         "dateString": "2038 - 2041",
         "description": null,
@@ -59050,8 +59125,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "31 MW",
-    "queueWithdrawal": "15.1 MW",
+    "queueInjection": "28 MW",
+    "queueWithdrawal": "13.8 MW",
     "requiredTransportCapacityInjection": "12 MW",
     "requiredTransportCapacityWithdrawal": "43 MW",
     "rnb": "Liander",
@@ -59059,14 +59134,14 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "29",
-    "uniqueRequestsWithdrawal": "31",
+    "uniqueRequestsInjection": "30",
+    "uniqueRequestsWithdrawal": "30",
     "yearSolvedInjection": "-",
-    "yearSolvedWithdrawal": "-"
+    "yearSolvedWithdrawal": "2036"
   },
   "OS RHIJNSPOOR 10-1i": {
-    "bboxBottom": 52.32178679128002,
-    "bboxLeft": 4.891074469621166,
+    "bboxBottom": 52.309538987531,
+    "bboxLeft": 4.884788754820401,
     "bboxRight": 5.010449024014138,
     "bboxTop": 52.373613723910175,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -59498,8 +59573,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "24 MW",
-    "queueWithdrawal": "4.2 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "4.3 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "62 MW",
     "rnb": "Liander",
@@ -59516,7 +59591,7 @@
     "bboxBottom": 52.141158183464235,
     "bboxLeft": 4.428417042106091,
     "bboxRight": 4.47851998662727,
-    "bboxTop": 52.197190983369005,
+    "bboxTop": 52.19578817058817,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "65 MW",
     "existingTransportCapacityWithdrawal": "22 MW",
@@ -59706,8 +59781,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "5 MW",
-    "queueWithdrawal": "1.1 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "11.6 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "23 MW",
     "rnb": "Liander",
@@ -59716,7 +59791,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2034",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "5",
+    "uniqueRequestsWithdrawal": "6",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2030"
   },
@@ -59724,7 +59799,7 @@
     "bboxBottom": 52.14590851126437,
     "bboxLeft": 4.4215358898908175,
     "bboxRight": 4.4817320191008285,
-    "bboxTop": 52.18704294639242,
+    "bboxTop": 52.197190983369005,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
     "existingTransportCapacityWithdrawal": "44 MW",
@@ -59914,8 +59989,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "9 MW",
-    "queueWithdrawal": "6.9 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "5.1 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "47 MW",
     "rnb": "Liander",
@@ -59924,7 +59999,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2034",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "9",
+    "uniqueRequestsWithdrawal": "10",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2030"
   },
@@ -60107,8 +60182,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "12 MW",
-    "queueWithdrawal": "6.2 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "5.8 MW",
     "requiredTransportCapacityInjection": "12 MW",
     "requiredTransportCapacityWithdrawal": "30 MW",
     "rnb": "Liander",
@@ -60117,7 +60192,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2034",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "12",
+    "uniqueRequestsWithdrawal": "11",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -60540,7 +60615,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "13 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "6.9 MW",
     "requiredTransportCapacityInjection": "14 MW",
     "requiredTransportCapacityWithdrawal": "26 MW",
@@ -60555,8 +60630,8 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ROZENBURG 10-2i": {
-    "bboxBottom": 52.240694161607124,
-    "bboxLeft": 4.66747548819986,
+    "bboxBottom": 52.245965203731785,
+    "bboxLeft": 4.717212202652878,
     "bboxRight": 4.764591724741218,
     "bboxTop": 52.2817354012233,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -61436,8 +61511,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "15 MW",
-    "queueWithdrawal": "19.7 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "19.9 MW",
     "requiredTransportCapacityInjection": "33 MW",
     "requiredTransportCapacityWithdrawal": "35 MW",
     "rnb": "Liander",
@@ -61453,8 +61528,8 @@
   "OS SASSENHEIM 10-1i": {
     "bboxBottom": 52.19266450045267,
     "bboxLeft": 4.483982002307256,
-    "bboxRight": 4.552370231618164,
-    "bboxTop": 52.250874119814476,
+    "bboxRight": 4.55019907113805,
+    "bboxTop": 52.243159167495946,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "58 MW",
     "existingTransportCapacityWithdrawal": "29 MW",
@@ -61644,7 +61719,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "12 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "12.1 MW",
     "requiredTransportCapacityInjection": "4 MW",
     "requiredTransportCapacityWithdrawal": "10 MW",
@@ -61659,9 +61734,9 @@
     "yearSolvedWithdrawal": "2031"
   },
   "OS SASSENHEIM 10-2i": {
-    "bboxBottom": 52.20139842028127,
+    "bboxBottom": 52.166152839306456,
     "bboxLeft": 4.4455221252984005,
-    "bboxRight": 4.569354149172666,
+    "bboxRight": 4.827668318772683,
     "bboxTop": 52.289569988150056,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "42 MW",
@@ -61852,7 +61927,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "19 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "5.1 MW",
     "requiredTransportCapacityInjection": "17 MW",
     "requiredTransportCapacityWithdrawal": "33 MW",
@@ -61868,9 +61943,9 @@
   },
   "OS SCHAGEN 10-1i": {
     "bboxBottom": 52.71635204739099,
-    "bboxLeft": 4.6547887776132,
+    "bboxLeft": 4.658017428019808,
     "bboxRight": 4.928978923655108,
-    "bboxTop": 52.86836461895248,
+    "bboxTop": 52.867691624531695,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -62375,8 +62450,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "29 MW",
-    "queueWithdrawal": "5.6 MW",
+    "queueInjection": "1.8 MW",
+    "queueWithdrawal": "5.3 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -62384,8 +62459,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "13",
-    "uniqueRequestsWithdrawal": "29",
+    "uniqueRequestsInjection": "9",
+    "uniqueRequestsWithdrawal": "30",
     "yearSolvedInjection": "2032",
     "yearSolvedWithdrawal": "2032"
   },
@@ -62898,7 +62973,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "11 MW",
+    "queueInjection": "4.2 MW",
     "queueWithdrawal": "3.7 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
@@ -62908,7 +62983,7 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "14",
-    "uniqueRequestsWithdrawal": "11",
+    "uniqueRequestsWithdrawal": "12",
     "yearSolvedInjection": "2032",
     "yearSolvedWithdrawal": "2032"
   },
@@ -63406,7 +63481,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "6 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "3.8 MW",
     "requiredTransportCapacityInjection": "19 MW",
     "requiredTransportCapacityWithdrawal": "5 MW",
@@ -63854,8 +63929,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "17 MW",
-    "queueWithdrawal": "2.9 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "2.8 MW",
     "requiredTransportCapacityInjection": "6 MW",
     "requiredTransportCapacityWithdrawal": "42 MW",
     "rnb": "Liander",
@@ -63864,12 +63939,12 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "17",
+    "uniqueRequestsWithdrawal": "16",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2034"
   },
   "OS SCHENKENSCHANS 10-1i": {
-    "bboxBottom": 53.14483871929802,
+    "bboxBottom": 53.14134941210802,
     "bboxLeft": 5.732551824975514,
     "bboxRight": 5.837990700318833,
     "bboxTop": 53.23671169992743,
@@ -63972,8 +64047,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "25 MW",
-    "queueWithdrawal": "16.5 MW",
+    "queueInjection": "11.7 MW",
+    "queueWithdrawal": "14.9 MW",
     "requiredTransportCapacityInjection": "27 MW",
     "requiredTransportCapacityWithdrawal": "28 MW",
     "rnb": "Liander",
@@ -63981,8 +64056,8 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "20",
-    "uniqueRequestsWithdrawal": "25",
+    "uniqueRequestsInjection": "19",
+    "uniqueRequestsWithdrawal": "24",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2031"
   },
@@ -64090,8 +64165,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "6 MW",
-    "queueWithdrawal": "2 MW",
+    "queueInjection": "2.3 MW",
+    "queueWithdrawal": "0.4 MW",
     "requiredTransportCapacityInjection": "12 MW",
     "requiredTransportCapacityWithdrawal": "25 MW",
     "rnb": "Liander",
@@ -64099,16 +64174,16 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "11",
+    "uniqueRequestsInjection": "12",
     "uniqueRequestsWithdrawal": "6",
     "yearSolvedInjection": "2032",
     "yearSolvedWithdrawal": "-"
   },
   "OS SCHENKENSCHANS 10-9i": {
-    "bboxBottom": 53.192175338975346,
-    "bboxLeft": 5.750996845503987,
-    "bboxRight": 5.767952962691824,
-    "bboxTop": 53.20741039174357,
+    "bboxBottom": 53.18338260880697,
+    "bboxLeft": 5.757079864552885,
+    "bboxRight": 5.812160024036521,
+    "bboxTop": 53.1986457064103,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "40 MW",
     "existingTransportCapacityWithdrawal": "40 MW",
@@ -64193,7 +64268,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "11 MW",
+    "queueInjection": "1.5 MW",
     "queueWithdrawal": "1.7 MW",
     "requiredTransportCapacityInjection": "3 MW",
     "requiredTransportCapacityWithdrawal": "9 MW",
@@ -64210,7 +64285,7 @@
   "OS SCHIPLUIDENLAAN 10-1i": {
     "bboxBottom": 52.33753094660339,
     "bboxLeft": 4.78991517363578,
-    "bboxRight": 4.901396157653585,
+    "bboxRight": 4.8744343294680705,
     "bboxTop": 52.365235702646586,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "60 MW",
@@ -64641,8 +64716,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "16 MW",
-    "queueWithdrawal": "6.5 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "6.1 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "55 MW",
     "rnb": "Liander",
@@ -64651,15 +64726,15 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "16",
+    "uniqueRequestsWithdrawal": "22",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2032"
   },
   "OS SEXTANTWEG 10-1i": {
-    "bboxBottom": 52.3859060636243,
-    "bboxLeft": 4.8207544435176075,
-    "bboxRight": 4.852908261262091,
-    "bboxTop": 52.40578153494714,
+    "bboxBottom": 52.394486914133154,
+    "bboxLeft": 4.837110881708411,
+    "bboxRight": 4.849181607941932,
+    "bboxTop": 52.40248912915315,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -65074,7 +65149,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "8 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "20.4 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
@@ -65084,15 +65159,15 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "8",
+    "uniqueRequestsWithdrawal": "9",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS SINT ANNAMOLEN 10-1i": {
-    "bboxBottom": 51.77214896708735,
-    "bboxLeft": 5.824504374262809,
-    "bboxRight": 5.9015816236043666,
-    "bboxTop": 51.840941571239796,
+    "bboxBottom": 51.77573531296609,
+    "bboxLeft": 5.807181611403367,
+    "bboxRight": 5.898134426186989,
+    "bboxTop": 51.84776890041983,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "44 MW",
     "existingTransportCapacityWithdrawal": "32 MW",
@@ -65507,7 +65582,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "11 MW",
+    "queueInjection": "0.8 MW",
     "queueWithdrawal": "3.2 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "29 MW",
@@ -65524,8 +65599,8 @@
   "OS SLOTERMEER 10-1i": {
     "bboxBottom": 52.29655999081936,
     "bboxLeft": 4.763591647249656,
-    "bboxRight": 4.858377896064977,
-    "bboxTop": 52.385012841309106,
+    "bboxRight": 5.310126497270819,
+    "bboxTop": 52.389570718102846,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "50 MW",
     "existingTransportCapacityWithdrawal": "50 MW",
@@ -65955,8 +66030,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "12 MW",
-    "queueWithdrawal": "1.3 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "1.7 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "62 MW",
     "rnb": "Liander",
@@ -65965,7 +66040,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "12",
+    "uniqueRequestsWithdrawal": "16",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2033"
   },
@@ -66073,8 +66148,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "29 MW",
-    "queueWithdrawal": "13 MW",
+    "queueInjection": "5.3 MW",
+    "queueWithdrawal": "10 MW",
     "requiredTransportCapacityInjection": "37 MW",
     "requiredTransportCapacityWithdrawal": "44 MW",
     "rnb": "Liander",
@@ -66082,16 +66157,16 @@
     "tennetWithdrawalMax": 1.0,
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
-    "uniqueRequestsInjection": "19",
-    "uniqueRequestsWithdrawal": "29",
+    "uniqueRequestsInjection": "20",
+    "uniqueRequestsWithdrawal": "23",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2036"
   },
   "OS TEERSDIJK 10-1i": {
-    "bboxBottom": 51.756533932437826,
-    "bboxLeft": 5.643447847981366,
+    "bboxBottom": 51.792777686905325,
+    "bboxLeft": 5.6229457511288805,
     "bboxRight": 6.38431801814501,
-    "bboxTop": 51.8808088118464,
+    "bboxTop": 52.05225418195027,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "69 MW",
     "existingTransportCapacityWithdrawal": "55 MW",
@@ -66521,7 +66596,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "67 MW",
+    "queueInjection": "10.2 MW",
     "queueWithdrawal": "44 MW",
     "requiredTransportCapacityInjection": "41 MW",
     "requiredTransportCapacityWithdrawal": "49 MW",
@@ -66531,14 +66606,14 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "47",
-    "uniqueRequestsWithdrawal": "67",
+    "uniqueRequestsWithdrawal": "68",
     "yearSolvedInjection": "2030",
     "yearSolvedWithdrawal": "2029"
   },
   "OS TEERSDIJK 10-2i": {
     "bboxBottom": 51.752211958434515,
-    "bboxLeft": 5.543083023139087,
-    "bboxRight": 5.865842790652225,
+    "bboxLeft": 5.674103275372109,
+    "bboxRight": 5.893571479620401,
     "bboxTop": 51.895672652842535,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "65 MW",
@@ -66969,8 +67044,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "55 MW",
-    "queueWithdrawal": "23.9 MW",
+    "queueInjection": "5.6 MW",
+    "queueWithdrawal": "25.5 MW",
     "requiredTransportCapacityInjection": "65 MW",
     "requiredTransportCapacityWithdrawal": "50 MW",
     "rnb": "Liander",
@@ -66978,8 +67053,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "27",
-    "uniqueRequestsWithdrawal": "55",
+    "uniqueRequestsInjection": "26",
+    "uniqueRequestsWithdrawal": "57",
     "yearSolvedInjection": "2029",
     "yearSolvedWithdrawal": "2030"
   },
@@ -67492,8 +67567,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "25 MW",
-    "queueWithdrawal": "14.1 MW",
+    "queueInjection": "1.7 MW",
+    "queueWithdrawal": "14.7 MW",
     "requiredTransportCapacityInjection": "9 MW",
     "requiredTransportCapacityWithdrawal": "18 MW",
     "rnb": "Liander",
@@ -67502,15 +67577,15 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "18",
-    "uniqueRequestsWithdrawal": "25",
+    "uniqueRequestsWithdrawal": "28",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2028"
   },
   "OS TIEL 10-1i": {
-    "bboxBottom": 51.80967755103838,
+    "bboxBottom": 51.82880236014484,
     "bboxLeft": 5.327830766893441,
     "bboxRight": 5.553876974278389,
-    "bboxTop": 51.945536521700596,
+    "bboxTop": 51.94111992489943,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "77 MW",
     "existingTransportCapacityWithdrawal": "37 MW",
@@ -67940,8 +68015,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "52 MW",
-    "queueWithdrawal": "18.5 MW",
+    "queueInjection": "21.3 MW",
+    "queueWithdrawal": "18.6 MW",
     "requiredTransportCapacityInjection": "41 MW",
     "requiredTransportCapacityWithdrawal": "41 MW",
     "rnb": "Liander",
@@ -67950,14 +68025,14 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "44",
-    "uniqueRequestsWithdrawal": "52",
+    "uniqueRequestsWithdrawal": "53",
     "yearSolvedInjection": "2029",
     "yearSolvedWithdrawal": "2029"
   },
   "OS TIEL 10-2i": {
-    "bboxBottom": 51.83379324358366,
+    "bboxBottom": 51.80970872322124,
     "bboxLeft": 5.352424882845065,
-    "bboxRight": 6.2503774994744745,
+    "bboxRight": 5.618386078076451,
     "bboxTop": 51.98377678894117,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "83 MW",
@@ -68388,7 +68463,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "50 MW",
+    "queueInjection": "23.4 MW",
     "queueWithdrawal": "36 MW",
     "requiredTransportCapacityInjection": "29 MW",
     "requiredTransportCapacityWithdrawal": "31 MW",
@@ -68397,15 +68472,15 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "35",
-    "uniqueRequestsWithdrawal": "50",
+    "uniqueRequestsInjection": "36",
+    "uniqueRequestsWithdrawal": "53",
     "yearSolvedInjection": "2032",
     "yearSolvedWithdrawal": "2032"
   },
   "OS TIEL 20-4i": {
-    "bboxBottom": 51.903515328058454,
+    "bboxBottom": 51.8395601222731,
     "bboxLeft": 5.331717211017137,
-    "bboxRight": 5.51822213276476,
+    "bboxRight": 5.5216946500943624,
     "bboxTop": 51.98594752784307,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "181 MW",
@@ -68821,8 +68896,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "9 MW",
-    "queueWithdrawal": "17.6 MW",
+    "queueInjection": "48.2 MW",
+    "queueWithdrawal": "17.5 MW",
     "requiredTransportCapacityInjection": "27 MW",
     "requiredTransportCapacityWithdrawal": "7 MW",
     "rnb": "Liander",
@@ -68830,8 +68905,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "9",
-    "uniqueRequestsWithdrawal": "9",
+    "uniqueRequestsInjection": "8",
+    "uniqueRequestsWithdrawal": "8",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -69254,7 +69329,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "8 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "3.6 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
@@ -69270,9 +69345,9 @@
   },
   "OS UITGEEST 50-1i": {
     "bboxBottom": 52.46791348631286,
-    "bboxLeft": 4.616026197886473,
+    "bboxLeft": 4.648488147222427,
     "bboxRight": 4.757077428393033,
-    "bboxTop": 52.59026608126258,
+    "bboxTop": 52.58411018579388,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "-",
@@ -69822,8 +69897,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "30 MW",
-    "queueWithdrawal": "6.2 MW",
+    "queueInjection": "0.5 MW",
+    "queueWithdrawal": "6.5 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -69831,8 +69906,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "10",
-    "uniqueRequestsWithdrawal": "30",
+    "uniqueRequestsInjection": "8",
+    "uniqueRequestsWithdrawal": "33",
     "yearSolvedInjection": "2034",
     "yearSolvedWithdrawal": "2034"
   },
@@ -70255,7 +70330,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "17 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "6.9 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
@@ -70271,7 +70346,7 @@
   },
   "OS ULFT 10-1i": {
     "bboxBottom": 51.85382302023723,
-    "bboxLeft": 6.2771913471874665,
+    "bboxLeft": 6.248349361212747,
     "bboxRight": 6.5503646750187166,
     "bboxTop": 51.95412538190627,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -70688,8 +70763,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "30 MW",
-    "queueWithdrawal": "5.9 MW",
+    "queueInjection": "17.2 MW",
+    "queueWithdrawal": "6.1 MW",
     "requiredTransportCapacityInjection": "35 MW",
     "requiredTransportCapacityWithdrawal": "37 MW",
     "rnb": "Liander",
@@ -70705,7 +70780,7 @@
   "OS ULFT 20-3i": {
     "bboxBottom": 51.82726265344458,
     "bboxLeft": 6.276983693361729,
-    "bboxRight": 6.531772639722245,
+    "bboxRight": 6.512320151656197,
     "bboxTop": 51.95507635257561,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "46 MW",
@@ -71136,8 +71211,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "22 MW",
-    "queueWithdrawal": "71 MW",
+    "queueInjection": "123.4 MW",
+    "queueWithdrawal": "75.9 MW",
     "requiredTransportCapacityInjection": "68 MW",
     "requiredTransportCapacityWithdrawal": "13 MW",
     "rnb": "Liander",
@@ -71145,13 +71220,13 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "16",
-    "uniqueRequestsWithdrawal": "22",
+    "uniqueRequestsInjection": "15",
+    "uniqueRequestsWithdrawal": "23",
     "yearSolvedInjection": "2034",
     "yearSolvedWithdrawal": "2034"
   },
   "OS ULKESLUIS 10-1i": {
-    "bboxBottom": 52.80088994776673,
+    "bboxBottom": 52.79073137873939,
     "bboxLeft": 4.806632238057213,
     "bboxRight": 5.166762438698237,
     "bboxTop": 52.9998671889251,
@@ -71659,8 +71734,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "26 MW",
-    "queueWithdrawal": "5.8 MW",
+    "queueInjection": "4.8 MW",
+    "queueWithdrawal": "6.1 MW",
     "requiredTransportCapacityInjection": "25 MW",
     "requiredTransportCapacityWithdrawal": "14 MW",
     "rnb": "Liander",
@@ -71668,8 +71743,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "17",
-    "uniqueRequestsWithdrawal": "26",
+    "uniqueRequestsInjection": "18",
+    "uniqueRequestsWithdrawal": "28",
     "yearSolvedInjection": "2032",
     "yearSolvedWithdrawal": "-"
   },
@@ -72092,8 +72167,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "30 MW",
-    "queueWithdrawal": "6.6 MW",
+    "queueInjection": "3.3 MW",
+    "queueWithdrawal": "6.1 MW",
     "requiredTransportCapacityInjection": "28 MW",
     "requiredTransportCapacityWithdrawal": "34 MW",
     "rnb": "Liander",
@@ -72102,14 +72177,14 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "26",
-    "uniqueRequestsWithdrawal": "30",
+    "uniqueRequestsWithdrawal": "28",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS VELSEN 10-1i": {
-    "bboxBottom": 52.43785737056015,
+    "bboxBottom": 52.43294234675953,
     "bboxLeft": 4.542249942371267,
-    "bboxRight": 4.717218021315336,
+    "bboxRight": 4.7258996047930975,
     "bboxTop": 52.5459950349029,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "56 MW",
@@ -72600,8 +72675,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "40 MW",
-    "queueWithdrawal": "31.5 MW",
+    "queueInjection": "5.7 MW",
+    "queueWithdrawal": "32.3 MW",
     "requiredTransportCapacityInjection": "23 MW",
     "requiredTransportCapacityWithdrawal": "24 MW",
     "rnb": "Liander",
@@ -72609,8 +72684,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "14",
-    "uniqueRequestsWithdrawal": "40",
+    "uniqueRequestsInjection": "13",
+    "uniqueRequestsWithdrawal": "41",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -73033,8 +73108,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "15 MW",
-    "queueWithdrawal": "14.2 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "30.9 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "44 MW",
     "rnb": "Liander",
@@ -73043,7 +73118,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "15",
+    "uniqueRequestsWithdrawal": "14",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -73466,8 +73541,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "22 MW",
-    "queueWithdrawal": "22.1 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "6 MW",
     "requiredTransportCapacityInjection": "5 MW",
     "requiredTransportCapacityWithdrawal": "31 MW",
     "rnb": "Liander",
@@ -73476,13 +73551,13 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "22",
+    "uniqueRequestsWithdrawal": "26",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS VIJFHUIZEN 20-3i": {
     "bboxBottom": 52.315841734759246,
-    "bboxLeft": 4.631222548897148,
+    "bboxLeft": 4.635586113510932,
     "bboxRight": 4.772377231191525,
     "bboxTop": 52.406526411923856,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -73944,8 +74019,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "53 MW",
-    "queueWithdrawal": "8.7 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "9 MW",
     "requiredTransportCapacityInjection": "84 MW",
     "requiredTransportCapacityWithdrawal": "100 MW",
     "rnb": "Liander",
@@ -73954,7 +74029,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "53",
+    "uniqueRequestsWithdrawal": "54",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2032"
   },
@@ -74392,8 +74467,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "27 MW",
-    "queueWithdrawal": "8.5 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "8.7 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "36 MW",
     "rnb": "Liander",
@@ -74402,7 +74477,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "27",
+    "uniqueRequestsWithdrawal": "29",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2032"
   },
@@ -74825,7 +74900,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "24 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "4.7 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "54 MW",
@@ -74841,7 +74916,7 @@
   },
   "OS WAARDERPOLDER 10-2i": {
     "bboxBottom": 52.3811247444673,
-    "bboxLeft": 4.621670560248892,
+    "bboxLeft": 4.623080568235514,
     "bboxRight": 4.721983094012953,
     "bboxTop": 52.4554818611209,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -75258,8 +75333,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "49 MW",
-    "queueWithdrawal": "22 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "22.4 MW",
     "requiredTransportCapacityInjection": "7 MW",
     "requiredTransportCapacityWithdrawal": "39 MW",
     "rnb": "Liander",
@@ -75268,7 +75343,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "49",
+    "uniqueRequestsWithdrawal": "56",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -75286,7 +75361,7 @@
     "name": "OS WAGENINGEN 10-1i",
     "projects": [
       {
-        "dateString": "-",
+        "dateString": "2036 - Q3",
         "description": null,
         "endDate": null,
         "gridOperator": "Liander",
@@ -75294,11 +75369,11 @@
         "name": "Extra capaciteit op knooppunt OS WAGENINGEN 10-1i",
         "projectPhase": null,
         "projectUrl": null,
-        "quarter": "",
+        "quarter": "3",
         "scheduleDescription": "Eerste inschatting",
         "source": "Laatste Inzichten",
         "startDate": null,
-        "year": ""
+        "year": "2036"
       },
       {
         "dateString": "2038 - 2041",
@@ -75706,8 +75781,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "38 MW",
-    "queueWithdrawal": "9.2 MW",
+    "queueInjection": "4.3 MW",
+    "queueWithdrawal": "7.9 MW",
     "requiredTransportCapacityInjection": "19 MW",
     "requiredTransportCapacityWithdrawal": "28 MW",
     "rnb": "Liander",
@@ -75715,15 +75790,15 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "12",
-    "uniqueRequestsWithdrawal": "38",
+    "uniqueRequestsInjection": "13",
+    "uniqueRequestsWithdrawal": "37",
     "yearSolvedInjection": "-",
-    "yearSolvedWithdrawal": "-"
+    "yearSolvedWithdrawal": "2036"
   },
   "OS WARMENHUIZEN 10-1i": {
-    "bboxBottom": 52.45949206302541,
+    "bboxBottom": 51.96264372134215,
     "bboxLeft": 4.623029717381028,
-    "bboxRight": 4.833767398996703,
+    "bboxRight": 6.300131331082002,
     "bboxTop": 52.77721820491278,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "36 MW",
@@ -76229,7 +76304,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "25 MW",
+    "queueInjection": "9.8 MW",
     "queueWithdrawal": "15.9 MW",
     "requiredTransportCapacityInjection": "47 MW",
     "requiredTransportCapacityWithdrawal": "32 MW",
@@ -76238,16 +76313,16 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "27",
-    "uniqueRequestsWithdrawal": "25",
+    "uniqueRequestsInjection": "31",
+    "uniqueRequestsWithdrawal": "26",
     "yearSolvedInjection": "2032",
     "yearSolvedWithdrawal": "2032"
   },
   "OS WASSENAAR 10-1i": {
     "bboxBottom": 52.09296615409658,
     "bboxLeft": 4.30263667331846,
-    "bboxRight": 4.44084138360131,
-    "bboxTop": 52.18687382638779,
+    "bboxRight": 4.55848208389535,
+    "bboxTop": 52.258926978343936,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "49 MW",
     "existingTransportCapacityWithdrawal": "44 MW",
@@ -76422,8 +76497,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "10 MW",
-    "queueWithdrawal": "4.2 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "2.8 MW",
     "requiredTransportCapacityInjection": "4 MW",
     "requiredTransportCapacityWithdrawal": "22 MW",
     "rnb": "Liander",
@@ -76432,14 +76507,14 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2034",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "10",
+    "uniqueRequestsWithdrawal": "9",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS WATERGRAAFSMEER 10-2i": {
-    "bboxBottom": 52.334591987722405,
+    "bboxBottom": 52.328984143016434,
     "bboxLeft": 4.918344502200421,
-    "bboxRight": 4.960428536081116,
+    "bboxRight": 4.965507792005407,
     "bboxTop": 52.36596618433539,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "73 MW",
@@ -76855,8 +76930,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "21 MW",
-    "queueWithdrawal": "11 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "11.1 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "43 MW",
     "rnb": "Liander",
@@ -76865,13 +76940,13 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "21",
+    "uniqueRequestsWithdrawal": "24",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS WEESP 10-1i": {
     "bboxBottom": 52.21305293999141,
-    "bboxLeft": 5.017932845893998,
+    "bboxLeft": 5.011058566615242,
     "bboxRight": 5.182687222859424,
     "bboxTop": 52.33405033477764,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -77303,8 +77378,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "14 MW",
-    "queueWithdrawal": "1.6 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "1.7 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -77313,7 +77388,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "14",
+    "uniqueRequestsWithdrawal": "15",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2031"
   },
@@ -77751,8 +77826,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "7 MW",
-    "queueWithdrawal": "4.6 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "4.7 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -77761,13 +77836,13 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "7",
+    "uniqueRequestsWithdrawal": "8",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2031"
   },
   "OS WEESP 10-9i": {
-    "bboxBottom": 52.313498568425054,
-    "bboxLeft": 5.011058566615242,
+    "bboxBottom": 52.31646692225681,
+    "bboxLeft": 5.031415749156365,
     "bboxRight": 5.109101821471941,
     "bboxTop": 52.33981194901067,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -78199,7 +78274,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "5 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "1.3 MW",
     "requiredTransportCapacityInjection": "5 MW",
     "requiredTransportCapacityWithdrawal": "10 MW",
@@ -78707,8 +78782,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "59 MW",
-    "queueWithdrawal": "50.3 MW",
+    "queueInjection": "32.6 MW",
+    "queueWithdrawal": "49.8 MW",
     "requiredTransportCapacityInjection": "81 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
     "rnb": "Liander",
@@ -78716,13 +78791,13 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "60",
-    "uniqueRequestsWithdrawal": "59",
+    "uniqueRequestsInjection": "50",
+    "uniqueRequestsWithdrawal": "58",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS WESTHAVEN 10-1i": {
-    "bboxBottom": 52.396368610228855,
+    "bboxBottom": 52.389503822902235,
     "bboxLeft": 4.818871365584914,
     "bboxRight": 4.877770529512774,
     "bboxTop": 52.421073984423955,
@@ -79155,8 +79230,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "4 MW",
-    "queueWithdrawal": "0.3 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "0.8 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "35 MW",
     "rnb": "Liander",
@@ -79165,13 +79240,13 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "4",
+    "uniqueRequestsWithdrawal": "6",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2035"
   },
   "OS WESTHAVEN 10-2i": {
-    "bboxBottom": 52.3898924981377,
-    "bboxLeft": 4.847082650418532,
+    "bboxBottom": 52.3859060636243,
+    "bboxLeft": 4.8278527350432965,
     "bboxRight": 4.869713965401731,
     "bboxTop": 52.409351995584146,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -79637,7 +79712,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS WESTWOUD 10-4i",
-        "projectPhase": "inProgress",
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "1",
         "scheduleDescription": "Eerste inschatting",
@@ -80126,8 +80201,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "40 MW",
-    "queueWithdrawal": "32.9 MW",
+    "queueInjection": "27.3 MW",
+    "queueWithdrawal": "32.8 MW",
     "requiredTransportCapacityInjection": "38 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
     "rnb": "Liander",
@@ -80135,8 +80210,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "26",
-    "uniqueRequestsWithdrawal": "40",
+    "uniqueRequestsInjection": "24",
+    "uniqueRequestsWithdrawal": "43",
     "yearSolvedInjection": "2031",
     "yearSolvedWithdrawal": "2031"
   },
@@ -80574,8 +80649,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "38 MW",
-    "queueWithdrawal": "12.7 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "15.2 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "60 MW",
     "rnb": "Liander",
@@ -80584,7 +80659,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "38",
+    "uniqueRequestsWithdrawal": "49",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2029"
   },
@@ -81007,7 +81082,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "54 MW",
+    "queueInjection": "2.7 MW",
     "queueWithdrawal": "11.4 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "48 MW",
@@ -81440,8 +81515,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "13 MW",
-    "queueWithdrawal": "4.8 MW",
+    "queueInjection": "1.3 MW",
+    "queueWithdrawal": "6 MW",
     "requiredTransportCapacityInjection": "21 MW",
     "requiredTransportCapacityWithdrawal": "15 MW",
     "rnb": "Liander",
@@ -81450,7 +81525,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "9",
-    "uniqueRequestsWithdrawal": "13",
+    "uniqueRequestsWithdrawal": "14",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -81888,8 +81963,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "24 MW",
-    "queueWithdrawal": "14.4 MW",
+    "queueInjection": "0.7 MW",
+    "queueWithdrawal": "13.6 MW",
     "requiredTransportCapacityInjection": "8 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
     "rnb": "Liander",
@@ -81898,7 +81973,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "6",
-    "uniqueRequestsWithdrawal": "24",
+    "uniqueRequestsWithdrawal": "23",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2029"
   },
@@ -82321,8 +82396,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "50 MW",
-    "queueWithdrawal": "8.7 MW",
+    "queueInjection": "11.1 MW",
+    "queueWithdrawal": "8.1 MW",
     "requiredTransportCapacityInjection": "72 MW",
     "requiredTransportCapacityWithdrawal": "43 MW",
     "rnb": "Liander",
@@ -82330,7 +82405,7 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "34",
+    "uniqueRequestsInjection": "35",
     "uniqueRequestsWithdrawal": "50",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
@@ -82424,8 +82499,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "15 MW",
-    "queueWithdrawal": "6.6 MW",
+    "queueInjection": "17.3 MW",
+    "queueWithdrawal": "5.3 MW",
     "requiredTransportCapacityInjection": "50 MW",
     "requiredTransportCapacityWithdrawal": "29 MW",
     "rnb": "Liander",
@@ -82434,7 +82509,7 @@
     "tennetYearSolvedInjection": "2033",
     "tennetYearSolvedWithdrawal": "-",
     "uniqueRequestsInjection": "21",
-    "uniqueRequestsWithdrawal": "15",
+    "uniqueRequestsWithdrawal": "14",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -82932,7 +83007,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "8 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "2.3 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
@@ -82942,7 +83017,7 @@
     "tennetYearSolvedInjection": "2027",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "8",
+    "uniqueRequestsWithdrawal": "10",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -82950,7 +83025,7 @@
     "bboxBottom": 51.992007811519414,
     "bboxLeft": 5.98089551771804,
     "bboxRight": 6.116461210568855,
-    "bboxTop": 52.23887553612515,
+    "bboxTop": 52.237183837810456,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "109 MW",
     "existingTransportCapacityWithdrawal": "73 MW",
@@ -83380,8 +83455,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "24 MW",
-    "queueWithdrawal": "14.1 MW",
+    "queueInjection": "4.9 MW",
+    "queueWithdrawal": "12.5 MW",
     "requiredTransportCapacityInjection": "51 MW",
     "requiredTransportCapacityWithdrawal": "29 MW",
     "rnb": "Liander",
@@ -83390,7 +83465,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "14",
-    "uniqueRequestsWithdrawal": "24",
+    "uniqueRequestsWithdrawal": "22",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2032"
   },
@@ -83828,7 +83903,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "26 MW",
+    "queueInjection": "3.1 MW",
     "queueWithdrawal": "4.1 MW",
     "requiredTransportCapacityInjection": "25 MW",
     "requiredTransportCapacityWithdrawal": "29 MW",
@@ -84291,8 +84366,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "17 MW",
-    "queueWithdrawal": "2.1 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "2.2 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -84301,7 +84376,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "17",
+    "uniqueRequestsWithdrawal": "18",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2029"
   },
@@ -84309,7 +84384,7 @@
     "bboxBottom": 52.41853645101,
     "bboxLeft": 4.726099463195225,
     "bboxRight": 4.857177958898459,
-    "bboxTop": 52.447314484825206,
+    "bboxTop": 52.45333019867425,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "53 MW",
     "existingTransportCapacityWithdrawal": "53 MW",
@@ -84325,7 +84400,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS ZAANDAM WEST 10-1i",
-        "projectPhase": "scheduled",
+        "projectPhase": "inProgress",
         "projectUrl": null,
         "quarter": "4",
         "scheduleDescription": "Eerste inschatting",
@@ -84739,8 +84814,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "36 MW",
-    "queueWithdrawal": "37.2 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "37.3 MW",
     "requiredTransportCapacityInjection": "23 MW",
     "requiredTransportCapacityWithdrawal": "50 MW",
     "rnb": "Liander",
@@ -84749,14 +84824,14 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "36",
+    "uniqueRequestsWithdrawal": "37",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2028"
   },
   "OS ZALTBOMMEL 10-1i": {
     "bboxBottom": 51.73358070668233,
     "bboxLeft": 5.125709762904013,
-    "bboxRight": 5.451612577228835,
+    "bboxRight": 5.438252480666314,
     "bboxTop": 51.85296108049236,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "64 MW",
@@ -85187,8 +85262,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "78 MW",
-    "queueWithdrawal": "19.7 MW",
+    "queueInjection": "12.3 MW",
+    "queueWithdrawal": "20.9 MW",
     "requiredTransportCapacityInjection": "20 MW",
     "requiredTransportCapacityWithdrawal": "47 MW",
     "rnb": "Liander",
@@ -85196,8 +85271,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "42",
-    "uniqueRequestsWithdrawal": "78",
+    "uniqueRequestsInjection": "44",
+    "uniqueRequestsWithdrawal": "80",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2035"
   },
@@ -85620,8 +85695,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "26 MW",
-    "queueWithdrawal": "11.7 MW",
+    "queueInjection": "9.1 MW",
+    "queueWithdrawal": "13.4 MW",
     "requiredTransportCapacityInjection": "20 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
     "rnb": "Liander",
@@ -85629,14 +85704,14 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "26",
-    "uniqueRequestsWithdrawal": "26",
+    "uniqueRequestsInjection": "27",
+    "uniqueRequestsWithdrawal": "27",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS ZALTBOMMEL 20-4i": {
-    "bboxBottom": 51.78878895783571,
-    "bboxLeft": 5.078692836985859,
+    "bboxBottom": 51.795006706765314,
+    "bboxLeft": 5.2022738690701225,
     "bboxRight": 5.275206229534416,
     "bboxTop": 51.858823832307465,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -86053,7 +86128,7 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "17 MW",
+    "queueInjection": "18.4 MW",
     "queueWithdrawal": "33.1 MW",
     "requiredTransportCapacityInjection": "88 MW",
     "requiredTransportCapacityWithdrawal": "24 MW",
@@ -86919,8 +86994,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "33 MW",
-    "queueWithdrawal": "8.9 MW",
+    "queueInjection": "5.1 MW",
+    "queueWithdrawal": "8.1 MW",
     "requiredTransportCapacityInjection": "23 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
     "rnb": "Liander",
@@ -86929,15 +87004,15 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "22",
-    "uniqueRequestsWithdrawal": "33",
+    "uniqueRequestsWithdrawal": "32",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS ZEEWOLDE 20KV 20-7i": {
     "bboxBottom": 52.25261251562151,
-    "bboxLeft": 5.254669637118941,
+    "bboxLeft": 5.269498036690013,
     "bboxRight": 5.591699926255499,
-    "bboxTop": 52.49804415735502,
+    "bboxTop": 52.46651433715519,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "100 MW",
     "existingTransportCapacityWithdrawal": "100 MW",
@@ -87352,8 +87427,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "66 MW",
-    "queueWithdrawal": "57.2 MW",
+    "queueInjection": "64.8 MW",
+    "queueWithdrawal": "56.9 MW",
     "requiredTransportCapacityInjection": "68 MW",
     "requiredTransportCapacityWithdrawal": "67 MW",
     "rnb": "Liander",
@@ -87362,15 +87437,15 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "61",
-    "uniqueRequestsWithdrawal": "66",
+    "uniqueRequestsWithdrawal": "65",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS ZEEWOLDE 20KV 20-8i": {
     "bboxBottom": 52.30880529001686,
-    "bboxLeft": 5.301244499218822,
-    "bboxRight": 5.54522462189671,
-    "bboxTop": 52.44174353433582,
+    "bboxLeft": 5.346626857598564,
+    "bboxRight": 5.532702516696496,
+    "bboxTop": 52.393821803453456,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -87800,7 +87875,7 @@
     "yearSolvedWithdrawal": "-"
   },
   "OS ZEEWOLDE 20KV 20-9i": {
-    "bboxBottom": 52.32109791229783,
+    "bboxBottom": 52.3523047039469,
     "bboxLeft": 5.347883104755576,
     "bboxRight": 5.547160776284221,
     "bboxTop": 52.44467533485365,
@@ -88218,8 +88293,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "26 MW",
-    "queueWithdrawal": "70 MW",
+    "queueInjection": "45.7 MW",
+    "queueWithdrawal": "68.3 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -88228,15 +88303,15 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "12",
-    "uniqueRequestsWithdrawal": "26",
+    "uniqueRequestsWithdrawal": "23",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS ZEVENAAR 10-1i": {
-    "bboxBottom": 51.88531022081052,
+    "bboxBottom": 51.88407979899271,
     "bboxLeft": 5.988201792841625,
-    "bboxRight": 6.200801271822871,
-    "bboxTop": 51.99620308306105,
+    "bboxRight": 6.222689474599792,
+    "bboxTop": 52.00653775229579,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "128 MW",
     "existingTransportCapacityWithdrawal": "64 MW",
@@ -88651,8 +88726,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "58 MW",
-    "queueWithdrawal": "8.3 MW",
+    "queueInjection": "10.1 MW",
+    "queueWithdrawal": "8.2 MW",
     "requiredTransportCapacityInjection": "41 MW",
     "requiredTransportCapacityWithdrawal": "48 MW",
     "rnb": "Liander",
@@ -88660,8 +88735,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "33",
-    "uniqueRequestsWithdrawal": "58",
+    "uniqueRequestsInjection": "32",
+    "uniqueRequestsWithdrawal": "55",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -89099,8 +89174,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "69 MW",
-    "queueWithdrawal": "59.5 MW",
+    "queueInjection": "28 MW",
+    "queueWithdrawal": "61 MW",
     "requiredTransportCapacityInjection": "63 MW",
     "requiredTransportCapacityWithdrawal": "60 MW",
     "rnb": "Liander",
@@ -89109,15 +89184,15 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "48",
-    "uniqueRequestsWithdrawal": "69",
+    "uniqueRequestsWithdrawal": "68",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2029"
   },
   "OS ZEVENHUIZEN 10-1i": {
     "bboxBottom": 51.967614145132515,
-    "bboxLeft": 4.542954243737708,
+    "bboxLeft": 4.5463392752752805,
     "bboxRight": 4.630368872933276,
-    "bboxTop": 52.065540909290604,
+    "bboxTop": 52.04669079517028,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "30 MW",
     "existingTransportCapacityWithdrawal": "30 MW",
@@ -89292,7 +89367,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "7 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "7.7 MW",
     "requiredTransportCapacityInjection": "24 MW",
     "requiredTransportCapacityWithdrawal": "21 MW",
@@ -89308,7 +89383,7 @@
   },
   "OS ZEVENHUIZEN 10-2i": {
     "bboxBottom": 52.00764021884658,
-    "bboxLeft": 4.55641647256896,
+    "bboxLeft": 4.542954243737708,
     "bboxRight": 6.346977042780277,
     "bboxTop": 53.126195242062124,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -89500,8 +89575,8 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "11 MW",
-    "queueWithdrawal": "4 MW",
+    "queueInjection": "2.5 MW",
+    "queueWithdrawal": "3.8 MW",
     "requiredTransportCapacityInjection": "43 MW",
     "requiredTransportCapacityWithdrawal": "27 MW",
     "rnb": "Liander",
@@ -89510,14 +89585,14 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2034",
     "uniqueRequestsInjection": "10",
-    "uniqueRequestsWithdrawal": "11",
+    "uniqueRequestsWithdrawal": "10",
     "yearSolvedInjection": "2027",
     "yearSolvedWithdrawal": "2027"
   },
   "OS ZOETERWOUDE 10-2i": {
-    "bboxBottom": 52.04977979363974,
-    "bboxLeft": 4.467344093260084,
-    "bboxRight": 4.603990546501355,
+    "bboxBottom": 52.07577462624134,
+    "bboxLeft": 4.490906434458616,
+    "bboxRight": 4.598168739293757,
     "bboxTop": 52.16578067082205,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "30 MW",
@@ -89708,7 +89783,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "8 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "2.5 MW",
     "requiredTransportCapacityInjection": "15 MW",
     "requiredTransportCapacityWithdrawal": "28 MW",
@@ -89718,15 +89793,15 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2034",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "8",
+    "uniqueRequestsWithdrawal": "9",
     "yearSolvedInjection": "-",
-    "yearSolvedWithdrawal": "-"
+    "yearSolvedWithdrawal": "2033"
   },
   "OS ZORGVLIED 20-3i": {
-    "bboxBottom": 52.335024049665066,
-    "bboxLeft": 4.867568619828752,
+    "bboxBottom": 52.33508409998482,
+    "bboxLeft": 4.869416954083416,
     "bboxRight": 4.895785438002699,
-    "bboxTop": 52.34434637309888,
+    "bboxTop": 52.34104570492584,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "110 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -90141,8 +90216,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "15 MW",
-    "queueWithdrawal": "12.4 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "16.6 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "26 MW",
     "rnb": "Liander",
@@ -90151,7 +90226,7 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "15",
+    "uniqueRequestsWithdrawal": "16",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -90589,8 +90664,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "43 MW",
-    "queueWithdrawal": "15.9 MW",
+    "queueInjection": "-",
+    "queueWithdrawal": "16.7 MW",
     "requiredTransportCapacityInjection": "0 MW",
     "requiredTransportCapacityWithdrawal": "68 MW",
     "rnb": "Liander",
@@ -90599,12 +90674,12 @@
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "43",
+    "uniqueRequestsWithdrawal": "44",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2030"
   },
   "OS ZUIDBROEK 20-1i": {
-    "bboxBottom": 52.215056614940764,
+    "bboxBottom": 52.215841153456076,
     "bboxLeft": 5.881353743678566,
     "bboxRight": 6.040028603505863,
     "bboxTop": 52.27681325045647,
@@ -91022,8 +91097,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "58 MW",
-    "queueWithdrawal": "26 MW",
+    "queueInjection": "7.8 MW",
+    "queueWithdrawal": "25.9 MW",
     "requiredTransportCapacityInjection": "52 MW",
     "requiredTransportCapacityWithdrawal": "25 MW",
     "rnb": "Liander",
@@ -91032,13 +91107,13 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "34",
-    "uniqueRequestsWithdrawal": "58",
+    "uniqueRequestsWithdrawal": "56",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS ZUIDERVELD 10-1i": {
-    "bboxBottom": 52.444899536298294,
-    "bboxLeft": 5.405939101528388,
+    "bboxBottom": 52.384377410034936,
+    "bboxLeft": 5.254669637118941,
     "bboxRight": 5.65299481441901,
     "bboxTop": 52.549578417972995,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -91056,7 +91131,7 @@
         "gridOperator": "Liander",
         "gridOperatorType": "RNB",
         "name": "Extra capaciteit op knooppunt OS ZUIDERVELD 10-1i",
-        "projectPhase": "inProgress",
+        "projectPhase": "scheduled",
         "projectUrl": null,
         "quarter": "1",
         "scheduleDescription": "Eerste inschatting",
@@ -91470,8 +91545,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "95 MW",
-    "queueWithdrawal": "27.9 MW",
+    "queueInjection": "13 MW",
+    "queueWithdrawal": "28.2 MW",
     "requiredTransportCapacityInjection": "19 MW",
     "requiredTransportCapacityWithdrawal": "63 MW",
     "rnb": "Liander",
@@ -91479,16 +91554,16 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "40",
-    "uniqueRequestsWithdrawal": "95",
+    "uniqueRequestsInjection": "42",
+    "uniqueRequestsWithdrawal": "97",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2029"
   },
   "OS ZUILICHEM 20-1i": {
     "bboxBottom": 51.779070066887805,
-    "bboxLeft": 4.999934089803545,
-    "bboxRight": 5.229923683111688,
-    "bboxTop": 51.90169032892137,
+    "bboxLeft": 5.058995232029577,
+    "bboxRight": 5.163486562925273,
+    "bboxTop": 51.81264141824717,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "88 MW",
     "existingTransportCapacityWithdrawal": "88 MW",
@@ -91918,8 +91993,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "24 MW",
-    "queueWithdrawal": "59.2 MW",
+    "queueInjection": "54.6 MW",
+    "queueWithdrawal": "60.2 MW",
     "requiredTransportCapacityInjection": "33 MW",
     "requiredTransportCapacityWithdrawal": "49 MW",
     "rnb": "Liander",
@@ -91928,15 +92003,15 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "21",
-    "uniqueRequestsWithdrawal": "24",
+    "uniqueRequestsWithdrawal": "23",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2033"
   },
   "OS ZUTPHEN 10-1i": {
     "bboxBottom": 52.099146484224754,
-    "bboxLeft": 6.089920181200491,
+    "bboxLeft": 5.534206520233623,
     "bboxRight": 6.23769398044364,
-    "bboxTop": 52.185842620382886,
+    "bboxTop": 52.34675408208866,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
     "existingTransportCapacityInjection": "57 MW",
     "existingTransportCapacityWithdrawal": "57 MW",
@@ -91945,21 +92020,6 @@
     "information": "",
     "name": "OS ZUTPHEN 10-1i",
     "projects": [
-      {
-        "dateString": "2030 - Q1",
-        "description": null,
-        "endDate": null,
-        "gridOperator": "Liander",
-        "gridOperatorType": "RNB",
-        "name": "Extra capaciteit op knooppunt OS ZUTPHEN 10-1i",
-        "projectPhase": null,
-        "projectUrl": null,
-        "quarter": "1",
-        "scheduleDescription": "Eerste inschatting",
-        "source": "Laatste Inzichten",
-        "startDate": null,
-        "year": "2030"
-      },
       {
         "dateString": "2038 - 2041",
         "description": null,
@@ -92366,8 +92426,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "44 MW",
-    "queueWithdrawal": "12 MW",
+    "queueInjection": "4.4 MW",
+    "queueWithdrawal": "11.2 MW",
     "requiredTransportCapacityInjection": "25 MW",
     "requiredTransportCapacityWithdrawal": "30 MW",
     "rnb": "Liander",
@@ -92375,14 +92435,14 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
-    "uniqueRequestsInjection": "13",
-    "uniqueRequestsWithdrawal": "44",
-    "yearSolvedInjection": "2030",
+    "uniqueRequestsInjection": "12",
+    "uniqueRequestsWithdrawal": "36",
+    "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS ZUTPHEN 10-2i": {
-    "bboxBottom": 52.06133704640927,
-    "bboxLeft": 6.156078707465875,
+    "bboxBottom": 51.87966980969222,
+    "bboxLeft": 5.153757086884255,
     "bboxRight": 6.407053219371549,
     "bboxTop": 52.24536240504846,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -92799,8 +92859,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "33 MW",
-    "queueWithdrawal": "7.6 MW",
+    "queueInjection": "20.4 MW",
+    "queueWithdrawal": "6.5 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -92809,7 +92869,7 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "25",
-    "uniqueRequestsWithdrawal": "33",
+    "uniqueRequestsWithdrawal": "28",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
@@ -93232,8 +93292,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "20 MW",
-    "queueWithdrawal": "72.6 MW",
+    "queueInjection": "84.7 MW",
+    "queueWithdrawal": "71.9 MW",
     "requiredTransportCapacityInjection": "11 MW",
     "requiredTransportCapacityWithdrawal": "12 MW",
     "rnb": "Liander",
@@ -93242,13 +93302,13 @@
     "tennetYearSolvedInjection": "2035",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "17",
-    "uniqueRequestsWithdrawal": "20",
+    "uniqueRequestsWithdrawal": "19",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   },
   "OS Zaandijk 10kV totaal": {
     "bboxBottom": 52.42929121021181,
-    "bboxLeft": 4.674848021085254,
+    "bboxLeft": 4.724879190281206,
     "bboxRight": 4.874361690648849,
     "bboxTop": 52.487143776279616,
     "congestionUrl": "https://www.liander.nl/grootzakelijk/capaciteit-op-het-net/congestieonderzoeken",
@@ -93755,7 +93815,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "9 MW",
+    "queueInjection": "-",
     "queueWithdrawal": "7.1 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
@@ -94741,8 +94801,8 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "44 MW",
-    "queueWithdrawal": "6.9 MW",
+    "queueInjection": "1.6 MW",
+    "queueWithdrawal": "7 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -94750,8 +94810,8 @@
     "tennetWithdrawalMax": 3.0,
     "tennetYearSolvedInjection": "-",
     "tennetYearSolvedWithdrawal": "2036",
-    "uniqueRequestsInjection": "8",
-    "uniqueRequestsWithdrawal": "44",
+    "uniqueRequestsInjection": "5",
+    "uniqueRequestsWithdrawal": "45",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2034"
   },
@@ -94889,8 +94949,8 @@
         "year": "2038"
       }
     ],
-    "queueInjection": "45 MW",
-    "queueWithdrawal": "17.6 MW",
+    "queueInjection": "13.9 MW",
+    "queueWithdrawal": "17.3 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "-",
     "rnb": "Liander",
@@ -94899,7 +94959,7 @@
     "tennetYearSolvedInjection": "2036",
     "tennetYearSolvedWithdrawal": "2035",
     "uniqueRequestsInjection": "43",
-    "uniqueRequestsWithdrawal": "45",
+    "uniqueRequestsWithdrawal": "44",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "-"
   }

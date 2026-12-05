@@ -221,7 +221,7 @@
         "year": "2030"
       }
     ],
-    "queueInjection": "65 MW",
+    "queueInjection": "242 MW",
     "queueWithdrawal": "-",
     "requiredTransportCapacityInjection": "712 MW",
     "requiredTransportCapacityWithdrawal": "-",
@@ -242,10 +242,10 @@
     "bboxTop": 53.466012295630556,
     "congestionUrl": "https://www.tennet.eu/nl/de-elektriciteitsmarkt/congestiemanagement/onderzoeken-naar-congestiemanagement/congestieonderzoek-groningen",
     "existingTransportCapacityInjection": "-",
-    "existingTransportCapacityWithdrawal": "370 MW",
+    "existingTransportCapacityWithdrawal": "-",
     "history": null,
     "id": "Eemshaven Midden",
-    "information": "Congestie einddatum kan voor sommige delen in een voedingsgebied afwijken van verwacht moment van laatst benodigde netuitbreiding",
+    "information": "",
     "name": "Eemshaven Midden",
     "projects": [
       {
@@ -267,7 +267,7 @@
     "queueInjection": "-",
     "queueWithdrawal": "-",
     "requiredTransportCapacityInjection": "-",
-    "requiredTransportCapacityWithdrawal": "376 MW",
+    "requiredTransportCapacityWithdrawal": "-",
     "rnb": "TenneT",
     "tennetInjectionMax": null,
     "tennetWithdrawalMax": null,
@@ -276,7 +276,7 @@
     "uniqueRequestsInjection": "-",
     "uniqueRequestsWithdrawal": "-",
     "yearSolvedInjection": "-",
-    "yearSolvedWithdrawal": "2033"
+    "yearSolvedWithdrawal": "-"
   },
   "Enschede": {
     "bboxBottom": 52.15097342881974,
@@ -308,7 +308,7 @@
       }
     ],
     "queueInjection": "-",
-    "queueWithdrawal": "200 MW",
+    "queueWithdrawal": "449 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "299 MW",
     "rnb": "TenneT",
@@ -317,15 +317,15 @@
     "tennetYearSolvedInjection": null,
     "tennetYearSolvedWithdrawal": null,
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "-",
+    "uniqueRequestsWithdrawal": "3",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2035"
   },
   "Flevopolder, Utrecht en Gelderland": {
     "bboxBottom": 51.73358070668233,
-    "bboxLeft": 4.768444811316597,
+    "bboxLeft": 4.672002646872158,
     "bboxRight": 6.832801617279239,
-    "bboxTop": 52.8954707028805,
+    "bboxTop": 53.10611760405322,
     "congestionUrl": "https://www.tennet.eu/nl/de-elektriciteitsmarkt/congestiemanagement/onderzoeken-naar-congestiemanagement/congestieonderzoek-gelderland ",
     "existingTransportCapacityInjection": "2613 MW",
     "existingTransportCapacityWithdrawal": "3000 MW",
@@ -740,8 +740,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "2141 MW",
-    "queueWithdrawal": "1048 MW",
+    "queueInjection": "5033 MW",
+    "queueWithdrawal": "3932 MW",
     "requiredTransportCapacityInjection": "4654 MW",
     "requiredTransportCapacityWithdrawal": "4549 MW",
     "rnb": "TenneT",
@@ -749,13 +749,13 @@
     "tennetWithdrawalMax": null,
     "tennetYearSolvedInjection": null,
     "tennetYearSolvedWithdrawal": null,
-    "uniqueRequestsInjection": "6",
-    "uniqueRequestsWithdrawal": "12",
+    "uniqueRequestsInjection": "15",
+    "uniqueRequestsWithdrawal": "18",
     "yearSolvedInjection": "2035",
     "yearSolvedWithdrawal": "2035"
   },
   "Friesland": {
-    "bboxBottom": 52.72425637868713,
+    "bboxBottom": 51.95839074935985,
     "bboxLeft": 4.845011938649826,
     "bboxRight": 6.540086943456692,
     "bboxTop": 53.51735501772197,
@@ -843,7 +843,7 @@
         "year": "2035"
       }
     ],
-    "queueInjection": "-",
+    "queueInjection": "49 MW",
     "queueWithdrawal": "-",
     "requiredTransportCapacityInjection": "975 MW",
     "requiredTransportCapacityWithdrawal": "-",
@@ -1104,7 +1104,7 @@
         "year": "2033"
       }
     ],
-    "queueInjection": "319 MW",
+    "queueInjection": "235 MW",
     "queueWithdrawal": "-",
     "requiredTransportCapacityInjection": "524 MW",
     "requiredTransportCapacityWithdrawal": "-",
@@ -1253,7 +1253,7 @@
       }
     ],
     "queueInjection": "-",
-    "queueWithdrawal": "677 MW",
+    "queueWithdrawal": "792 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "919 MW",
     "rnb": "TenneT",
@@ -1262,7 +1262,7 @@
     "tennetYearSolvedInjection": null,
     "tennetYearSolvedWithdrawal": null,
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "3",
+    "uniqueRequestsWithdrawal": "10",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2032"
   },
@@ -1325,7 +1325,7 @@
         "year": "2027"
       }
     ],
-    "queueInjection": "80 MW",
+    "queueInjection": "470 MW",
     "queueWithdrawal": "-",
     "requiredTransportCapacityInjection": "710 MW",
     "requiredTransportCapacityWithdrawal": "-",
@@ -1334,7 +1334,7 @@
     "tennetWithdrawalMax": null,
     "tennetYearSolvedInjection": null,
     "tennetYearSolvedWithdrawal": null,
-    "uniqueRequestsInjection": "3",
+    "uniqueRequestsInjection": "4",
     "uniqueRequestsWithdrawal": "-",
     "yearSolvedInjection": "2036",
     "yearSolvedWithdrawal": "-"
@@ -1503,8 +1503,8 @@
         "year": "2031"
       }
     ],
-    "queueInjection": "1644 MW",
-    "queueWithdrawal": "1665 MW",
+    "queueInjection": "3298 MW",
+    "queueWithdrawal": "3479 MW",
     "requiredTransportCapacityInjection": "1368 MW",
     "requiredTransportCapacityWithdrawal": "2208 MW",
     "rnb": "TenneT",
@@ -1512,7 +1512,7 @@
     "tennetWithdrawalMax": null,
     "tennetYearSolvedInjection": null,
     "tennetYearSolvedWithdrawal": null,
-    "uniqueRequestsInjection": "9",
+    "uniqueRequestsInjection": "8",
     "uniqueRequestsWithdrawal": "9",
     "yearSolvedInjection": "2034",
     "yearSolvedWithdrawal": "2034"
@@ -1844,8 +1844,8 @@
         "year": "2036"
       }
     ],
-    "queueInjection": "299 MW",
-    "queueWithdrawal": "914 MW",
+    "queueInjection": "719 MW",
+    "queueWithdrawal": "2035 MW",
     "requiredTransportCapacityInjection": "2309 MW",
     "requiredTransportCapacityWithdrawal": "4260 MW",
     "rnb": "TenneT",
@@ -1853,15 +1853,15 @@
     "tennetWithdrawalMax": null,
     "tennetYearSolvedInjection": null,
     "tennetYearSolvedWithdrawal": null,
-    "uniqueRequestsInjection": "7",
-    "uniqueRequestsWithdrawal": "13",
+    "uniqueRequestsInjection": "6",
+    "uniqueRequestsWithdrawal": "19",
     "yearSolvedInjection": "2036",
     "yearSolvedWithdrawal": "2036"
   },
   "Noord-Holland": {
     "bboxBottom": 51.88354928497081,
     "bboxLeft": 4.493971128476394,
-    "bboxRight": 6.34400460339059,
+    "bboxRight": 6.452228682487304,
     "bboxTop": 53.185340051982365,
     "congestionUrl": "https://www.tennet.eu/nl/de-elektriciteitsmarkt/congestiemanagement/onderzoeken-naar-congestiemanagement/congestieonderzoek-noord-holland ",
     "existingTransportCapacityInjection": "-",
@@ -2278,7 +2278,7 @@
       }
     ],
     "queueInjection": "-",
-    "queueWithdrawal": "3001 MW",
+    "queueWithdrawal": "3442 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "6992 MW",
     "rnb": "TenneT",
@@ -2287,14 +2287,14 @@
     "tennetYearSolvedInjection": null,
     "tennetYearSolvedWithdrawal": null,
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "28",
+    "uniqueRequestsWithdrawal": "30",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2036"
   },
   "Noord-Holland Noord": {
-    "bboxBottom": 52.41512927254887,
+    "bboxBottom": 51.96264372134215,
     "bboxLeft": 4.532077898550851,
-    "bboxRight": 5.435955084351747,
+    "bboxRight": 6.452228682487304,
     "bboxTop": 53.185340051982365,
     "congestionUrl": "https://www.tennet.eu/nl/de-elektriciteitsmarkt/congestiemanagement/onderzoeken-naar-congestiemanagement/congestieonderzoek-noord-holland ",
     "existingTransportCapacityInjection": "240 MW",
@@ -2380,7 +2380,7 @@
         "year": "2026"
       }
     ],
-    "queueInjection": "990 MW",
+    "queueInjection": "1350 MW",
     "queueWithdrawal": "-",
     "requiredTransportCapacityInjection": "713 MW",
     "requiredTransportCapacityWithdrawal": "-",
@@ -2389,7 +2389,7 @@
     "tennetWithdrawalMax": null,
     "tennetYearSolvedInjection": null,
     "tennetYearSolvedWithdrawal": null,
-    "uniqueRequestsInjection": "4",
+    "uniqueRequestsInjection": "5",
     "uniqueRequestsWithdrawal": "-",
     "yearSolvedInjection": "2027",
     "yearSolvedWithdrawal": "-"
@@ -2398,7 +2398,7 @@
     "bboxBottom": 51.829614533845216,
     "bboxLeft": 4.196340551756235,
     "bboxRight": 6.346977042780277,
-    "bboxTop": 53.126195242062124,
+    "bboxTop": 53.17696210234786,
     "congestionUrl": "https://www.tennet.eu/nl/de-elektriciteitsmarkt/congestiemanagement/onderzoeken-naar-congestiemanagement/congestieonderzoek-zuid-holland",
     "existingTransportCapacityInjection": "-",
     "existingTransportCapacityWithdrawal": "2319 MW",
@@ -2574,7 +2574,7 @@
       }
     ],
     "queueInjection": "-",
-    "queueWithdrawal": "715 MW",
+    "queueWithdrawal": "1396 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "3195 MW",
     "rnb": "TenneT",
@@ -2583,7 +2583,7 @@
     "tennetYearSolvedInjection": null,
     "tennetYearSolvedWithdrawal": null,
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "7",
+    "uniqueRequestsWithdrawal": "10",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2034"
   },
@@ -3030,7 +3030,7 @@
       }
     ],
     "queueInjection": "-",
-    "queueWithdrawal": "340 MW",
+    "queueWithdrawal": "580 MW",
     "requiredTransportCapacityInjection": "-",
     "requiredTransportCapacityWithdrawal": "1283 MW",
     "rnb": "TenneT",
@@ -3039,7 +3039,7 @@
     "tennetYearSolvedInjection": null,
     "tennetYearSolvedWithdrawal": null,
     "uniqueRequestsInjection": "-",
-    "uniqueRequestsWithdrawal": "3",
+    "uniqueRequestsWithdrawal": "-",
     "yearSolvedInjection": "-",
     "yearSolvedWithdrawal": "2035"
   },
@@ -3132,7 +3132,7 @@
         "year": "2034"
       }
     ],
-    "queueInjection": "500 MW",
+    "queueInjection": "1850 MW",
     "queueWithdrawal": "-",
     "requiredTransportCapacityInjection": "851 MW",
     "requiredTransportCapacityWithdrawal": "-",
@@ -3141,7 +3141,7 @@
     "tennetWithdrawalMax": null,
     "tennetYearSolvedInjection": null,
     "tennetYearSolvedWithdrawal": null,
-    "uniqueRequestsInjection": "-",
+    "uniqueRequestsInjection": "3",
     "uniqueRequestsWithdrawal": "-",
     "yearSolvedInjection": "2036",
     "yearSolvedWithdrawal": "-"
