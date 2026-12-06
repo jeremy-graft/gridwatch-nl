@@ -1,26 +1,17 @@
 {
   "api_up": true,
-  "area_list_age_days": 3,
+  "area_list_age_days": 4,
   "area_list_generated_at": "2026-12-01T21:34:43Z",
   "areas_expected": 590,
   "areas_failed": 0,
-  "areas_missing": 2,
-  "areas_ok": 588,
+  "areas_missing": 0,
+  "areas_ok": 0,
   "failures": [],
-  "manifest_changed": true,
-  "missing": [
-    "OS LELYSTAD 20-3i",
-    "OS ZALTBOMMEL 20-5i"
-  ],
+  "manifest_changed": false,
+  "missing": [],
   "ok": true,
-  "per_bucket": {
-    "enexis": 118,
-    "liander": 248,
-    "other": 2,
-    "stedin": 207,
-    "tennet": 24
-  },
-  "run_at": "2026-12-05T12:16:17Z",
-  "sweep_reason": "manifest changed",
-  "swept": true
+  "per_bucket": {},
+  "run_at": "2026-12-06T12:13:50Z",
+  "sweep_reason": null,
+  "swept": false
 }
