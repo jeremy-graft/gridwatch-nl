@@ -12,7 +12,7 @@
         ],
         "kind": "slip",
         "last": 2035,
-        "n": 8,
+        "n": 11,
         "past_dated": false,
         "status": "persisted"
       },
@@ -27,7 +27,7 @@
         ],
         "kind": "slip",
         "last": 2036,
-        "n": 10,
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
@@ -42,7 +42,7 @@
         ],
         "kind": "slip",
         "last": 2027,
-        "n": 10,
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
@@ -57,7 +57,22 @@
         ],
         "kind": "pull",
         "last": 2026,
-        "n": 6,
+        "n": 9,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-11-16",
+        "confirmed": true,
+        "delta": 3,
+        "first": 2031,
+        "key": [
+          "OS ENKHUIZEN 10-1i",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2034,
+        "n": 7,
         "past_dated": false,
         "status": "persisted"
       },
@@ -72,7 +87,7 @@
         ],
         "kind": "slip",
         "last": 2038,
-        "n": 5,
+        "n": 8,
         "past_dated": false,
         "status": "persisted"
       },
@@ -87,7 +102,7 @@
         ],
         "kind": "pull",
         "last": 2027,
-        "n": 10,
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
@@ -102,7 +117,7 @@
         ],
         "kind": "pull",
         "last": 2029,
-        "n": 10,
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
@@ -117,7 +132,7 @@
         ],
         "kind": "pull",
         "last": 2029,
-        "n": 10,
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
@@ -132,7 +147,7 @@
         ],
         "kind": "pull",
         "last": 2028,
-        "n": 10,
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
@@ -147,7 +162,22 @@
         ],
         "kind": "pull",
         "last": 2028,
-        "n": 10,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-11-16",
+        "confirmed": true,
+        "delta": 5,
+        "first": 2027,
+        "key": [
+          "OS VLIEGENBOS 10-1i",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2032,
+        "n": 8,
         "past_dated": false,
         "status": "persisted"
       },
@@ -162,7 +192,157 @@
         ],
         "kind": "slip",
         "last": 2035,
-        "n": 10,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 3,
+        "first": 2026,
+        "key": [
+          "AMLM",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2029,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 2,
+        "first": 2028,
+        "key": [
+          "BD",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2030,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -3,
+        "first": 2029,
+        "key": [
+          "BEEK",
+          "afname"
+        ],
+        "kind": "pull",
+        "last": 2026,
+        "n": 8,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2031,
+        "key": [
+          "BLER",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2032,
+        "n": 12,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -1,
+        "first": 2029,
+        "key": [
+          "BT",
+          "afname"
+        ],
+        "kind": "pull",
+        "last": 2028,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -1,
+        "first": 2029,
+        "key": [
+          "BT",
+          "invoeding"
+        ],
+        "kind": "pull",
+        "last": 2028,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2026,
+        "key": [
+          "BUGG",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2027,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -4,
+        "first": 2030,
+        "key": [
+          "BXT",
+          "invoeding"
+        ],
+        "kind": "pull",
+        "last": 2026,
+        "n": 12,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -2,
+        "first": 2028,
+        "key": [
+          "DTO",
+          "afname"
+        ],
+        "kind": "pull",
+        "last": 2026,
+        "n": 8,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2028,
+        "key": [
+          "DTO",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2029,
+        "n": 8,
         "past_dated": false,
         "status": "persisted"
       },
@@ -177,7 +357,37 @@
         ],
         "kind": "slip",
         "last": 2029,
-        "n": 10,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2028,
+        "key": [
+          "DVTP",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2029,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2030,
+        "key": [
+          "EHVZ",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2031,
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
@@ -192,37 +402,577 @@
         ],
         "kind": "slip",
         "last": 2030,
-        "n": 4,
+        "n": 7,
         "past_dated": false,
         "status": "persisted"
       },
       {
-        "changed_at": "2026-08-10",
+        "changed_at": "2026-12-02",
         "confirmed": true,
-        "delta": 6,
-        "first": 2027,
+        "delta": 1,
+        "first": 2030,
         "key": [
-          "KELP",
+          "GLTK",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2031,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 2,
+        "first": 2031,
+        "key": [
+          "HELD",
           "invoeding"
         ],
         "kind": "slip",
         "last": 2033,
-        "n": 10,
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
       {
-        "changed_at": "2026-08-10",
+        "changed_at": "2026-12-02",
         "confirmed": true,
-        "delta": 2,
+        "delta": -1,
+        "first": 2029,
+        "key": [
+          "HGLW",
+          "afname"
+        ],
+        "kind": "pull",
+        "last": 2028,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -1,
+        "first": 2029,
+        "key": [
+          "HGLW",
+          "invoeding"
+        ],
+        "kind": "pull",
+        "last": 2028,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2026,
+        "key": [
+          "HGV",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2027,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -70,
+        "first": 2099,
+        "key": [
+          "HMZ",
+          "afname"
+        ],
+        "kind": "pull",
+        "last": 2029,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -70,
+        "first": 2099,
+        "key": [
+          "HMZ",
+          "invoeding"
+        ],
+        "kind": "pull",
+        "last": 2029,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2031,
+        "key": [
+          "HRST",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2032,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2031,
+        "key": [
+          "HRST",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2032,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2028,
+        "key": [
+          "HTN",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2029,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -1,
+        "first": 2027,
+        "key": [
+          "KELP",
+          "afname"
+        ],
+        "kind": "pull",
+        "last": 2026,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -3,
+        "first": 2029,
+        "key": [
+          "KP",
+          "afname"
+        ],
+        "kind": "pull",
+        "last": 2026,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 5,
+        "first": 2029,
+        "key": [
+          "KP",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2034,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 3,
+        "first": 2026,
+        "key": [
+          "KWD",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2029,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -1,
+        "first": 2027,
+        "key": [
+          "MDK",
+          "afname"
+        ],
+        "kind": "pull",
+        "last": 2026,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 4,
         "first": 2026,
         "key": [
           "MSBT",
           "afname"
         ],
         "kind": "slip",
+        "last": 2030,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 2,
+        "first": 2028,
+        "key": [
+          "MSBT",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2030,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2034,
+        "key": [
+          "OL",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2035,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2028,
+        "key": [
+          "OMD",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2029,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2028,
+        "key": [
+          "OMD",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2029,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2031,
+        "key": [
+          "OTD",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2032,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2031,
+        "key": [
+          "OTD",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2032,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 6,
+        "first": 2026,
+        "key": [
+          "SBRN",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2032,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -1,
+        "first": 2029,
+        "key": [
+          "TBN",
+          "afname"
+        ],
+        "kind": "pull",
         "last": 2028,
-        "n": 10,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -3,
+        "first": 2029,
+        "key": [
+          "TBN",
+          "invoeding"
+        ],
+        "kind": "pull",
+        "last": 2026,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2027,
+        "key": [
+          "TBZ",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2028,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2027,
+        "key": [
+          "TBZ",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2028,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -6,
+        "first": 2032,
+        "key": [
+          "VLH",
+          "afname"
+        ],
+        "kind": "pull",
+        "last": 2026,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -5,
+        "first": 2031,
+        "key": [
+          "VO",
+          "afname"
+        ],
+        "kind": "pull",
+        "last": 2026,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 5,
+        "first": 2026,
+        "key": [
+          "VVL10",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2031,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 5,
+        "first": 2026,
+        "key": [
+          "VVL10",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2031,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2028,
+        "key": [
+          "WDT",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2029,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2026,
+        "key": [
+          "WSMR",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2027,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2029,
+        "key": [
+          "WW",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2030,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2029,
+        "key": [
+          "WW",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2030,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": 2031,
+        "key": [
+          "ZLW",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2032,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -1,
+        "first": 2031,
+        "key": [
+          "ZLW",
+          "invoeding"
+        ],
+        "kind": "pull",
+        "last": 2030,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -4,
+        "first": 2030,
+        "key": [
+          "ZS",
+          "invoeding"
+        ],
+        "kind": "pull",
+        "last": 2026,
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
@@ -237,7 +987,7 @@
         ],
         "kind": "slip",
         "last": 2033,
-        "n": 10,
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
@@ -252,79 +1002,13 @@
         ],
         "kind": "pull",
         "last": 2030,
-        "n": 5,
-        "past_dated": false,
-        "status": "persisted"
-      }
-    ],
-    "counts": {
-      "confirmed_pull": 7,
-      "confirmed_slip": 10,
-      "insufficient": 761,
-      "stable": 413,
-      "unconfirmed_slip": 3
-    },
-    "reverted": [],
-    "this_cycle": [
-      {
-        "key": [
-          "OS ENKHUIZEN 10-1i",
-          "afname"
-        ],
-        "now": 2034,
-        "was": 2031
-      },
-      {
-        "key": [
-          "OS VLIEGENBOS 10-1i",
-          "afname"
-        ],
-        "now": 2032,
-        "was": 2027
-      },
-      {
-        "key": [
-          "OS NOORD PAPAVERWEG 10-1i",
-          "afname"
-        ],
-        "now": 2031,
-        "was": 2027
-      }
-    ],
-    "unconfirmed": [
-      {
-        "changed_at": "2026-11-16",
-        "confirmed": false,
-        "delta": 3,
-        "first": 2031,
-        "key": [
-          "OS ENKHUIZEN 10-1i",
-          "afname"
-        ],
-        "kind": "slip",
-        "last": 2034,
-        "n": 4,
+        "n": 8,
         "past_dated": false,
         "status": "persisted"
       },
       {
         "changed_at": "2026-11-16",
-        "confirmed": false,
-        "delta": 5,
-        "first": 2027,
-        "key": [
-          "OS VLIEGENBOS 10-1i",
-          "afname"
-        ],
-        "kind": "slip",
-        "last": 2032,
-        "n": 5,
-        "past_dated": false,
-        "status": "persisted"
-      },
-      {
-        "changed_at": "2026-11-16",
-        "confirmed": false,
+        "confirmed": true,
         "delta": 4,
         "first": 2027,
         "key": [
@@ -333,39 +1017,168 @@
         ],
         "kind": "slip",
         "last": 2031,
-        "n": 7,
+        "n": 10,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -4,
+        "first": 2030,
+        "key": [
+          "BORN",
+          "afname"
+        ],
+        "kind": "pull",
+        "last": 2026,
+        "n": 10,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -2,
+        "first": 2028,
+        "key": [
+          "AMLU",
+          "afname"
+        ],
+        "kind": "pull",
+        "last": 2026,
+        "n": 6,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-01",
+        "confirmed": true,
+        "delta": 4,
+        "first": 2030,
+        "key": [
+          "CM40",
+          "invoeding"
+        ],
+        "kind": "slip",
+        "last": 2034,
+        "n": 5,
+        "past_dated": false,
+        "status": "persisted"
+      }
+    ],
+    "counts": {
+      "confirmed_pull": 27,
+      "confirmed_slip": 44,
+      "insufficient": 696,
+      "reverted": 1,
+      "stable": 426,
+      "unconfirmed_slip": 2
+    },
+    "reverted": [
+      {
+        "excursion": [
+          2033
+        ],
+        "key": [
+          "KELP",
+          "invoeding"
+        ],
+        "n": 13,
+        "status": "reverted",
+        "year": 2027
+      }
+    ],
+    "this_cycle": [
+      {
+        "key": [
+          "OS HARSELAAR 20-3i",
+          "afname"
+        ],
+        "now": 2030,
+        "was": 2029
+      },
+      {
+        "key": [
+          "OS HEILOO 10-1i",
+          "afname"
+        ],
+        "now": 2033,
+        "was": 2032
+      }
+    ],
+    "unconfirmed": [
+      {
+        "changed_at": "2026-12-04",
+        "confirmed": false,
+        "delta": 1,
+        "first": 2029,
+        "key": [
+          "OS HARSELAAR 20-3i",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2030,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-04",
+        "confirmed": false,
+        "delta": 1,
+        "first": 2032,
+        "key": [
+          "OS HEILOO 10-1i",
+          "afname"
+        ],
+        "kind": "slip",
+        "last": 2033,
+        "n": 4,
         "past_dated": false,
         "status": "persisted"
       }
     ],
     "withdrawn": []
   },
-  "generated": "2026-11-16",
-  "inventory_changes": [],
+  "generated": "2026-12-04",
+  "inventory_changes": [
+    {
+      "added": 1,
+      "added_ids": [
+        "CM00/86"
+      ],
+      "ingest": "2026-12-01",
+      "retired": 1,
+      "retired_ids": [
+        "CM00"
+      ]
+    }
+  ],
   "latest_like_for_like": {
-    "areas": 295,
-    "from": "2026-10-30",
+    "areas": 589,
+    "from": "2026-12-02",
     "regional": {
       "after": {
-        "queue_injection_mw": 7610,
-        "queue_withdrawal_mw": 5743,
-        "requests_injection": 7323,
-        "requests_withdrawal": 15117
+        "queue_injection_mw": 6290,
+        "queue_withdrawal_mw": 7937,
+        "requests_injection": 8590,
+        "requests_withdrawal": 21839
       },
-      "areas": 273,
+      "areas": 567,
       "before": {
-        "queue_injection_mw": 5190,
-        "queue_withdrawal_mw": 5688,
-        "requests_injection": 7400,
-        "requests_withdrawal": 15022
+        "queue_injection_mw": 10574,
+        "queue_withdrawal_mw": 7884,
+        "requests_injection": 8640,
+        "requests_withdrawal": 21792
       }
     },
     "tennet": {
       "after": {
-        "queue_injection_mw": 6038,
-        "queue_withdrawal_mw": 8560,
-        "requests_injection": 32,
-        "requests_withdrawal": 75
+        "queue_injection_mw": 13246,
+        "queue_withdrawal_mw": 16105,
+        "requests_injection": 44,
+        "requests_withdrawal": 99
       },
       "areas": 22,
       "before": {
@@ -375,71 +1188,71 @@
         "requests_withdrawal": 75
       }
     },
-    "to": "2026-11-16"
+    "to": "2026-12-04"
   },
   "operator_freshness": [
     {
       "categories": {
-        "ATC": "2026-08-01",
-        "BTC": "2026-08-01",
-        "JC": "2026-08-01",
-        "KI": "2026-08-01",
-        "NU": "2026-08-01",
-        "WR": "2026-08-01"
+        "ATC": "2026-10-30",
+        "BTC": "2026-10-30",
+        "JC": "2026-11-24",
+        "KI": "2026-11-24",
+        "NU": "2026-10-30",
+        "WR": "2026-10-30"
       },
-      "days_old": 107,
-      "last_update": "2026-08-01",
+      "days_old": 10,
+      "last_update": "2026-11-24",
       "oldest_category": "ATC",
-      "oldest_date": "2026-08-01",
-      "operator": "Enexis",
-      "stale": true
-    },
-    {
-      "categories": {
-        "ATC": "2026-10-19",
-        "BTC": "2026-10-19",
-        "JC": "2026-10-19",
-        "KI": "2026-10-19",
-        "NU": "2026-10-19",
-        "WR": "2026-10-19"
-      },
-      "days_old": 28,
-      "last_update": "2026-10-19",
-      "oldest_category": "ATC",
-      "oldest_date": "2026-10-19",
-      "operator": "TenneT",
+      "oldest_date": "2026-10-30",
+      "operator": "Stedin",
       "stale": false
     },
     {
       "categories": {
-        "ATC": "2026-10-30",
-        "BTC": "2026-10-30",
-        "JC": "2026-10-30",
-        "KI": "2026-10-30",
-        "NU": "2026-10-30",
-        "WR": "2026-10-30"
+        "ATC": "2026-11-27",
+        "BTC": "2026-11-27",
+        "JC": "2026-11-27",
+        "KI": "2026-11-27",
+        "NU": "2026-11-27",
+        "WR": "2026-11-27"
       },
-      "days_old": 17,
-      "last_update": "2026-10-30",
+      "days_old": 7,
+      "last_update": "2026-11-27",
       "oldest_category": "ATC",
-      "oldest_date": "2026-10-30",
+      "oldest_date": "2026-11-27",
       "operator": "Liander",
       "stale": false
     },
     {
       "categories": {
-        "ATC": "2026-10-30",
-        "BTC": "2026-10-30",
-        "JC": "2026-10-30",
-        "KI": "2026-10-30",
-        "NU": "2026-10-30",
-        "WR": "2026-10-30"
+        "ATC": "2026-12-01",
+        "BTC": "2026-12-01",
+        "JC": "2026-12-01",
+        "KI": "2026-12-01",
+        "NU": "2026-12-01",
+        "WR": "2026-12-01"
       },
-      "days_old": 17,
-      "last_update": "2026-10-30",
+      "days_old": 3,
+      "last_update": "2026-12-01",
       "oldest_category": "ATC",
-      "oldest_date": "2026-10-30",
-      "operator": "Stedin",
+      "oldest_date": "2026-12-01",
+      "operator": "Enexis",
+      "stale": false
+    },
+    {
+      "categories": {
+        "ATC": "2026-12-04",
+        "BTC": "2026-12-04",
+        "JC": "2026-12-04",
+        "KI": "2026-12-04",
+        "NU": "2026-12-04",
+        "WR": "2026-12-04"
+      },
+      "days_old": 0,
+      "last_update": "2026-12-04",
+      "oldest_category": "ATC",
+      "oldest_date": "2026-12-04",
+      "operator": "TenneT",
       "stale": false
     }
   ],
@@ -448,22 +1261,22 @@
       "areas": 116,
       "breaks": [],
       "mw_first": 1691,
-      "mw_last": 1912,
+      "mw_last": 1916,
       "operator": "Liander",
       "requests_first": 3324,
-      "requests_last": 3621
+      "requests_last": 3603
     },
     {
       "areas": 101,
       "breaks": [],
       "mw_first": 2840,
-      "mw_last": 3028,
+      "mw_last": 3009,
       "operator": "Enexis",
       "requests_first": 5985,
-      "requests_last": 6770
+      "requests_last": 7119
     },
     {
-      "areas": 55,
+      "areas": 54,
       "breaks": [
         {
           "avg_mw_after": 0.22,
@@ -475,11 +1288,11 @@
           "requests_before": 706
         }
       ],
-      "mw_first": 994,
-      "mw_last": 883,
+      "mw_first": 979,
+      "mw_last": 868,
       "operator": "Stedin",
-      "requests_first": 952,
-      "requests_last": 4714
+      "requests_first": 932,
+      "requests_last": 4659
     },
     {
       "areas": 2,
@@ -515,7 +1328,163 @@
           4
         ],
         "last_s": "2029 Q4",
-        "n": 10,
+        "n": 12,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-11-16",
+        "confirmed": true,
+        "delta": -1,
+        "first": [
+          2032,
+          2032,
+          1
+        ],
+        "first_s": "2032 Q1",
+        "key": [
+          "OS SCHENKENSCHANS 10-1i",
+          "Liander",
+          "Extra capaciteit op knooppunt OS SCHENKENSCHANS 10-1i"
+        ],
+        "kind": "pull",
+        "last": [
+          2031,
+          2031,
+          4
+        ],
+        "last_s": "2031 Q4",
+        "n": 12,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-11-16",
+        "confirmed": true,
+        "delta": 5,
+        "first": [
+          2027,
+          2027,
+          2
+        ],
+        "first_s": "2027 Q2",
+        "key": [
+          "OS VLIEGENBOS 10-1i",
+          "Liander",
+          "Extra capaciteit op knooppunt OS VLIEGENBOS 10-1i"
+        ],
+        "kind": "slip",
+        "last": [
+          2032,
+          2032,
+          2
+        ],
+        "last_s": "2032 Q2",
+        "n": 8,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": [
+          2029,
+          2029,
+          0
+        ],
+        "first_s": "2029",
+        "key": [
+          "BEEK",
+          "Enexis",
+          "Extra capaciteit op Beek"
+        ],
+        "kind": "slip",
+        "last": [
+          2030,
+          2030,
+          0
+        ],
+        "last_s": "2030",
+        "n": 8,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": [
+          2026,
+          2031,
+          0
+        ],
+        "first_s": "2026–2031",
+        "key": [
+          "BLER",
+          "Enexis",
+          "Extra capaciteit op Blerick"
+        ],
+        "kind": "slip",
+        "last": [
+          2030,
+          2032,
+          0
+        ],
+        "last_s": "2030–2032",
+        "n": 12,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": [
+          2026,
+          2033,
+          0
+        ],
+        "first_s": "2026–2033",
+        "key": [
+          "BUGG",
+          "Enexis",
+          "Extra capaciteit op Buggenum"
+        ],
+        "kind": "slip",
+        "last": [
+          2027,
+          2033,
+          0
+        ],
+        "last_s": "2027–2033",
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": [
+          2030,
+          2099,
+          0
+        ],
+        "first_s": "2030–open",
+        "key": [
+          "EHVO",
+          "Enexis",
+          "Extra capaciteit op Eindhoven Oost"
+        ],
+        "kind": "slip",
+        "last": [
+          2031,
+          2099,
+          0
+        ],
+        "last_s": "2031–open",
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
@@ -541,7 +1510,59 @@
           0
         ],
         "last_s": "2030",
-        "n": 10,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 2,
+        "first": [
+          2028,
+          2028,
+          0
+        ],
+        "first_s": "2028",
+        "key": [
+          "ERD",
+          "Enexis",
+          "Extra capaciteit op Eerde"
+        ],
+        "kind": "slip",
+        "last": [
+          2030,
+          2030,
+          0
+        ],
+        "last_s": "2030",
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 4,
+        "first": [
+          2026,
+          2026,
+          0
+        ],
+        "first_s": "2026",
+        "key": [
+          "GNHU",
+          "Enexis",
+          "Extra capaciteit op Groningen Hunze"
+        ],
+        "kind": "slip",
+        "last": [
+          2030,
+          2030,
+          0
+        ],
+        "last_s": "2030",
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
@@ -567,7 +1588,137 @@
           0
         ],
         "last_s": "2029",
-        "n": 10,
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": [
+          2031,
+          2031,
+          0
+        ],
+        "first_s": "2031",
+        "key": [
+          "HPT",
+          "Enexis",
+          "Extra capaciteit op Hapert"
+        ],
+        "kind": "slip",
+        "last": [
+          2032,
+          2032,
+          0
+        ],
+        "last_s": "2032",
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": [
+          2031,
+          2031,
+          0
+        ],
+        "first_s": "2031",
+        "key": [
+          "HRST",
+          "Enexis",
+          "Extra capaciteit op Horst"
+        ],
+        "kind": "slip",
+        "last": [
+          2032,
+          2032,
+          0
+        ],
+        "last_s": "2032",
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -1,
+        "first": [
+          2030,
+          2030,
+          0
+        ],
+        "first_s": "2030",
+        "key": [
+          "KWD",
+          "Enexis",
+          "Extra capaciteit op Kropswolde"
+        ],
+        "kind": "pull",
+        "last": [
+          2029,
+          2029,
+          0
+        ],
+        "last_s": "2029",
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 2,
+        "first": [
+          2028,
+          2028,
+          0
+        ],
+        "first_s": "2028",
+        "key": [
+          "MSBT",
+          "Enexis",
+          "Extra capaciteit op Maasbracht"
+        ],
+        "kind": "slip",
+        "last": [
+          2030,
+          2030,
+          0
+        ],
+        "last_s": "2030",
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": -1,
+        "first": [
+          2030,
+          2030,
+          0
+        ],
+        "first_s": "2030",
+        "key": [
+          "MSKZ",
+          "Enexis",
+          "Extra capaciteit op Musselkanaal-Zandberg"
+        ],
+        "kind": "pull",
+        "last": [
+          2029,
+          2029,
+          0
+        ],
+        "last_s": "2029",
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
@@ -593,128 +1744,247 @@
           0
         ],
         "last_s": "2032–open",
-        "n": 10,
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
-      }
-    ],
-    "counts": {
-      "confirmed_slip": 4,
-      "insufficient": 3251,
-      "stable": 7018,
-      "unconfirmed_pull": 1,
-      "unconfirmed_slip": 2
-    },
-    "reverted": [],
-    "this_cycle": [
-      {
-        "key": [
-          "OS SCHENKENSCHANS 10-1i",
-          "Liander",
-          "Extra capaciteit op knooppunt OS SCHENKENSCHANS 10-1i"
-        ],
-        "now": [
-          2031,
-          2031,
-          4
-        ],
-        "was": [
-          2032,
-          2032,
-          1
-        ]
       },
       {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 3,
+        "first": [
+          2026,
+          2029,
+          0
+        ],
+        "first_s": "2026–2029",
         "key": [
-          "OS VLIEGENBOS 10-1i",
-          "Liander",
-          "Extra capaciteit op knooppunt OS VLIEGENBOS 10-1i"
+          "ODZ",
+          "Enexis",
+          "Extra capaciteit op Oldenzaal"
         ],
-        "now": [
-          2032,
-          2032,
-          2
+        "kind": "slip",
+        "last": [
+          2029,
+          2029,
+          0
         ],
-        "was": [
-          2027,
-          2027,
-          2
-        ]
+        "last_s": "2029",
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
       },
       {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": [
+          2018,
+          2028,
+          0
+        ],
+        "first_s": "2018–2028",
         "key": [
-          "OS NOORD PAPAVERWEG 10-1i",
-          "Liander",
-          "Extra capaciteit op knooppunt OS NOORD PAPAVERWEG 10-1i"
+          "OMD",
+          "Enexis",
+          "Extra capaciteit op Ommen Dante"
         ],
-        "now": [
-          2031,
-          2031,
-          1
+        "kind": "slip",
+        "last": [
+          2018,
+          2029,
+          0
         ],
-        "was": [
-          2027,
-          2027,
-          2
-        ]
-      }
-    ],
-    "unconfirmed": [
+        "last_s": "2018–2029",
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
       {
-        "changed_at": "2026-11-16",
-        "confirmed": false,
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 3,
+        "first": [
+          2030,
+          2030,
+          0
+        ],
+        "first_s": "2030",
+        "key": [
+          "OS",
+          "Enexis",
+          "Extra capaciteit op Oss"
+        ],
+        "kind": "slip",
+        "last": [
+          2033,
+          2033,
+          0
+        ],
+        "last_s": "2033",
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": [
+          2029,
+          2029,
+          0
+        ],
+        "first_s": "2029",
+        "key": [
+          "RSD",
+          "Enexis",
+          "Extra capaciteit op Roosendaal"
+        ],
+        "kind": "slip",
+        "last": [
+          2030,
+          2030,
+          0
+        ],
+        "last_s": "2030",
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 2,
+        "first": [
+          2031,
+          2031,
+          0
+        ],
+        "first_s": "2031",
+        "key": [
+          "UD",
+          "Enexis",
+          "Extra capaciteit op Uden"
+        ],
+        "kind": "slip",
+        "last": [
+          2031,
+          2033,
+          0
+        ],
+        "last_s": "2031–2033",
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 2,
+        "first": [
+          2029,
+          2029,
+          0
+        ],
+        "first_s": "2029",
+        "key": [
+          "VVL10",
+          "Enexis",
+          "Extra capaciteit op Vierverlaten"
+        ],
+        "kind": "slip",
+        "last": [
+          2029,
+          2031,
+          0
+        ],
+        "last_s": "2029–2031",
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 1,
+        "first": [
+          2029,
+          2029,
+          0
+        ],
+        "first_s": "2029",
+        "key": [
+          "WW",
+          "Enexis",
+          "Extra capaciteit op Waalwijk"
+        ],
+        "kind": "slip",
+        "last": [
+          2030,
+          2030,
+          0
+        ],
+        "last_s": "2030",
+        "n": 13,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
         "delta": -1,
         "first": [
-          2032,
-          2032,
-          1
+          2030,
+          2031,
+          0
         ],
-        "first_s": "2032 Q1",
+        "first_s": "2030–2031",
         "key": [
-          "OS SCHENKENSCHANS 10-1i",
-          "Liander",
-          "Extra capaciteit op knooppunt OS SCHENKENSCHANS 10-1i"
+          "ZLW",
+          "Enexis",
+          "Extra capaciteit op Zwolle Weteringkade"
         ],
         "kind": "pull",
         "last": [
-          2031,
-          2031,
-          4
+          2030,
+          2030,
+          0
         ],
-        "last_s": "2031 Q4",
-        "n": 9,
+        "last_s": "2030",
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
       {
-        "changed_at": "2026-11-16",
-        "confirmed": false,
-        "delta": 5,
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 3,
         "first": [
-          2027,
-          2027,
-          2
+          2029,
+          2029,
+          0
         ],
-        "first_s": "2027 Q2",
+        "first_s": "2029",
         "key": [
-          "OS VLIEGENBOS 10-1i",
-          "Liander",
-          "Extra capaciteit op knooppunt OS VLIEGENBOS 10-1i"
+          "ZS",
+          "Enexis",
+          "Extra capaciteit op Zwartsluis"
         ],
         "kind": "slip",
         "last": [
           2032,
           2032,
-          2
+          0
         ],
-        "last_s": "2032 Q2",
-        "n": 5,
+        "last_s": "2032",
+        "n": 13,
         "past_dated": false,
         "status": "persisted"
       },
       {
         "changed_at": "2026-11-16",
-        "confirmed": false,
+        "confirmed": true,
         "delta": 4,
         "first": [
           2027,
@@ -734,19 +2004,54 @@
           1
         ],
         "last_s": "2031 Q1",
-        "n": 7,
+        "n": 10,
+        "past_dated": false,
+        "status": "persisted"
+      },
+      {
+        "changed_at": "2026-12-02",
+        "confirmed": true,
+        "delta": 5,
+        "first": [
+          2024,
+          2029,
+          0
+        ],
+        "first_s": "2024–2029",
+        "key": [
+          "CALF",
+          "Enexis",
+          "Extra capaciteit op Californië"
+        ],
+        "kind": "slip",
+        "last": [
+          2029,
+          2029,
+          0
+        ],
+        "last_s": "2029",
+        "n": 4,
         "past_dated": false,
         "status": "persisted"
       }
     ],
+    "counts": {
+      "confirmed_pull": 4,
+      "confirmed_slip": 24,
+      "insufficient": 13,
+      "stable": 10254
+    },
+    "reverted": [],
+    "this_cycle": [],
+    "unconfirmed": [],
     "withdrawn": []
   },
   "promise_ledgers": [
     {
       "counts": {
-        "kept": 75,
-        "retired": 3,
-        "slipped": 5
+        "kept": 66,
+        "retired": 4,
+        "slipped": 13
       },
       "rows": [
         {
@@ -755,6 +2060,33 @@
             "afname"
           ],
           "now": 2035,
+          "promised": 2026,
+          "status": "slipped"
+        },
+        {
+          "key": [
+            "SBRN",
+            "afname"
+          ],
+          "now": 2032,
+          "promised": 2026,
+          "status": "slipped"
+        },
+        {
+          "key": [
+            "VVL10",
+            "afname"
+          ],
+          "now": 2031,
+          "promised": 2026,
+          "status": "slipped"
+        },
+        {
+          "key": [
+            "VVL10",
+            "invoeding"
+          ],
+          "now": 2031,
           "promised": 2026,
           "status": "slipped"
         },
@@ -769,6 +2101,24 @@
         },
         {
           "key": [
+            "MSBT",
+            "afname"
+          ],
+          "now": 2030,
+          "promised": 2026,
+          "status": "slipped"
+        },
+        {
+          "key": [
+            "AMLM",
+            "invoeding"
+          ],
+          "now": 2029,
+          "promised": 2026,
+          "status": "slipped"
+        },
+        {
+          "key": [
             "DVTB",
             "afname"
           ],
@@ -778,16 +2128,43 @@
         },
         {
           "key": [
-            "MSBT",
+            "KWD",
+            "invoeding"
+          ],
+          "now": 2029,
+          "promised": 2026,
+          "status": "slipped"
+        },
+        {
+          "key": [
+            "BUGG",
+            "invoeding"
+          ],
+          "now": 2027,
+          "promised": 2026,
+          "status": "slipped"
+        },
+        {
+          "key": [
+            "HGV",
             "afname"
           ],
-          "now": 2028,
+          "now": 2027,
           "promised": 2026,
           "status": "slipped"
         },
         {
           "key": [
             "OS DRUTEN 10-1i",
+            "invoeding"
+          ],
+          "now": 2027,
+          "promised": 2026,
+          "status": "slipped"
+        },
+        {
+          "key": [
+            "WSMR",
             "invoeding"
           ],
           "now": 2027,
@@ -823,12 +2200,12 @@
         },
         {
           "key": [
-            "AMLM",
+            "WEW",
             "invoeding"
           ],
           "now": 2026,
           "promised": 2026,
-          "status": "kept"
+          "status": "retired"
         },
         {
           "key": [
@@ -896,15 +2273,6 @@
         {
           "key": [
             "BOZ",
-            "invoeding"
-          ],
-          "now": 2026,
-          "promised": 2026,
-          "status": "kept"
-        },
-        {
-          "key": [
-            "BUGG",
             "invoeding"
           ],
           "now": 2026,
@@ -1129,15 +2497,6 @@
         },
         {
           "key": [
-            "HGV",
-            "afname"
-          ],
-          "now": 2026,
-          "promised": 2026,
-          "status": "kept"
-        },
-        {
-          "key": [
             "HMO",
             "afname"
           ],
@@ -1176,15 +2535,6 @@
           "key": [
             "ISM",
             "afname"
-          ],
-          "now": 2026,
-          "promised": 2026,
-          "status": "kept"
-        },
-        {
-          "key": [
-            "KWD",
-            "invoeding"
           ],
           "now": 2026,
           "promised": 2026,
@@ -1336,15 +2686,6 @@
         },
         {
           "key": [
-            "SBRN",
-            "afname"
-          ],
-          "now": 2026,
-          "promised": 2026,
-          "status": "kept"
-        },
-        {
-          "key": [
             "SW",
             "afname"
           ],
@@ -1408,24 +2749,6 @@
         },
         {
           "key": [
-            "VVL10",
-            "afname"
-          ],
-          "now": 2026,
-          "promised": 2026,
-          "status": "kept"
-        },
-        {
-          "key": [
-            "VVL10",
-            "invoeding"
-          ],
-          "now": 2026,
-          "promised": 2026,
-          "status": "kept"
-        },
-        {
-          "key": [
             "WDT",
             "invoeding"
           ],
@@ -1444,15 +2767,6 @@
         },
         {
           "key": [
-            "WEW",
-            "invoeding"
-          ],
-          "now": 2026,
-          "promised": 2026,
-          "status": "kept"
-        },
-        {
-          "key": [
             "WRTH",
             "afname"
           ],
@@ -1464,15 +2778,6 @@
           "key": [
             "WSMR",
             "afname"
-          ],
-          "now": 2026,
-          "promised": 2026,
-          "status": "kept"
-        },
-        {
-          "key": [
-            "WSMR",
-            "invoeding"
           ],
           "now": 2026,
           "promised": 2026,
@@ -1562,6 +2867,24 @@
       "ingest": "2026-11-16",
       "live_areas": 589,
       "sha": "364610d"
+    },
+    {
+      "captured": "2026-12-01",
+      "ingest": "2026-12-01",
+      "live_areas": 589,
+      "sha": "b0bcfa1"
+    },
+    {
+      "captured": "2026-12-04",
+      "ingest": "2026-12-02",
+      "live_areas": 589,
+      "sha": "57c90a2"
+    },
+    {
+      "captured": "2026-12-07",
+      "ingest": "2026-12-04",
+      "live_areas": 589,
+      "sha": "6bb6133"
     }
   ],
   "queue_trend": [
@@ -1794,26 +3117,95 @@
         "requests_injection": 32,
         "requests_withdrawal": 75
       }
+    },
+    {
+      "areas_with_withdrawal_queue": 441,
+      "ingest": "2026-12-01",
+      "live_areas": 590,
+      "queue_injection_mw": 16503,
+      "queue_withdrawal_mw": 16460,
+      "regional": {
+        "areas": 567,
+        "queue_injection_mw": 10465,
+        "queue_withdrawal_mw": 7900,
+        "requests_injection": 8666,
+        "requests_withdrawal": 21370
+      },
+      "requests_injection": 8698,
+      "requests_withdrawal": 21445,
+      "tennet": {
+        "areas": 23,
+        "queue_injection_mw": 6038,
+        "queue_withdrawal_mw": 8560,
+        "requests_injection": 32,
+        "requests_withdrawal": 75
+      }
+    },
+    {
+      "areas_with_withdrawal_queue": 441,
+      "ingest": "2026-12-02",
+      "live_areas": 590,
+      "queue_injection_mw": 16612,
+      "queue_withdrawal_mw": 16444,
+      "regional": {
+        "areas": 567,
+        "queue_injection_mw": 10574,
+        "queue_withdrawal_mw": 7884,
+        "requests_injection": 8640,
+        "requests_withdrawal": 21792
+      },
+      "requests_injection": 8672,
+      "requests_withdrawal": 21867,
+      "tennet": {
+        "areas": 23,
+        "queue_injection_mw": 6038,
+        "queue_withdrawal_mw": 8560,
+        "requests_injection": 32,
+        "requests_withdrawal": 75
+      }
+    },
+    {
+      "areas_with_withdrawal_queue": 440,
+      "ingest": "2026-12-04",
+      "live_areas": 590,
+      "queue_injection_mw": 19536,
+      "queue_withdrawal_mw": 24042,
+      "regional": {
+        "areas": 567,
+        "queue_injection_mw": 6290,
+        "queue_withdrawal_mw": 7937,
+        "requests_injection": 8590,
+        "requests_withdrawal": 21839
+      },
+      "requests_injection": 8634,
+      "requests_withdrawal": 21938,
+      "tennet": {
+        "areas": 23,
+        "queue_injection_mw": 13246,
+        "queue_withdrawal_mw": 16105,
+        "requests_injection": 44,
+        "requests_withdrawal": 99
+      }
     }
   ],
   "reliability_by_operator": [
     {
-      "confirmed": 3,
-      "moved": 3,
-      "moved_pct": 3.5,
+      "confirmed": 24,
+      "moved": 24,
+      "moved_pct": 27.0,
       "operator": "Enexis",
       "reverted": 0,
       "reverted_pct_of_moved": 0.0,
-      "tracked": 85
+      "tracked": 89
     },
     {
-      "confirmed": 1,
+      "confirmed": 4,
       "moved": 4,
-      "moved_pct": 2.9,
+      "moved_pct": 2.2,
       "operator": "Liander",
       "reverted": 0,
       "reverted_pct_of_moved": 0.0,
-      "tracked": 136
+      "tracked": 184
     },
     {
       "confirmed": 0,
@@ -1822,7 +3214,7 @@
       "operator": "TenneT",
       "reverted": 0,
       "reverted_pct_of_moved": null,
-      "tracked": 5997
+      "tracked": 9801
     },
     {
       "confirmed": 0,
@@ -1840,33 +3232,33 @@
       "operator": "Stedin",
       "reverted": 0,
       "reverted_pct_of_moved": null,
-      "tracked": 126
+      "tracked": 198
     }
   ],
   "since_first_like_for_like": {
-    "areas": 294,
+    "areas": 293,
     "from": "2026-07-17",
     "regional": {
       "after": {
-        "queue_injection_mw": 7410,
-        "queue_withdrawal_mw": 5824,
-        "requests_injection": 7191,
-        "requests_withdrawal": 15105
+        "queue_injection_mw": 5432,
+        "queue_withdrawal_mw": 5793,
+        "requests_injection": 7113,
+        "requests_withdrawal": 15381
       },
-      "areas": 274,
+      "areas": 273,
       "before": {
-        "queue_injection_mw": 6946,
-        "queue_withdrawal_mw": 5524,
-        "requests_injection": 7096,
-        "requests_withdrawal": 10261
+        "queue_injection_mw": 6929,
+        "queue_withdrawal_mw": 5510,
+        "requests_injection": 7086,
+        "requests_withdrawal": 10241
       }
     },
     "tennet": {
       "after": {
-        "queue_injection_mw": 6038,
-        "queue_withdrawal_mw": 8360,
-        "requests_injection": 32,
-        "requests_withdrawal": 75
+        "queue_injection_mw": 13246,
+        "queue_withdrawal_mw": 15656,
+        "requests_injection": 44,
+        "requests_withdrawal": 96
       },
       "areas": 20,
       "before": {
@@ -1876,6 +3268,6 @@
         "requests_withdrawal": 110
       }
     },
-    "to": "2026-11-16"
+    "to": "2026-12-04"
   }
 }
