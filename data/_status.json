@@ -1,6 +1,6 @@
 {
   "api_up": true,
-  "area_list_age_days": 12,
+  "area_list_age_days": 14,
   "area_list_generated_at": "2026-12-01T21:34:43Z",
   "areas_expected": 590,
   "areas_failed": 0,
@@ -11,7 +11,7 @@
   "missing": [],
   "ok": true,
   "per_bucket": {},
-  "run_at": "2026-12-14T19:41:14Z",
+  "run_at": "2026-12-15T23:28:33Z",
   "sweep_reason": null,
   "swept": false
 }
